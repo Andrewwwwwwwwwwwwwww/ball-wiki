@@ -1,0 +1,16 @@
+---
+title: The Journey
+description: Rewards for every fifth stage, free for everybody, with a second row for the Journey Pass.
+---
+
+import Pay from '~/components/Pay.astro';
+import { game } from '~/lib/game';
+
+The Journey has a reward for **every fifth stage** and for ten bosses of the Endless Road. You find it in the Shop under Featured, from stage 2-1 on. Everything you have already passed is waiting for you there.
+
+The free row is for everybody. The [Journey Pass](/passes/) adds the second row, also for steps that are already behind you.
+
+<div class="scroll"><table>
+	<thead><tr><th>Beat stage</th><th>Free</th><th>Journey Pass</th></tr></thead>
+	<tbody>{game.journey.map((step) => <tr><td><b>{step.at}</b></td><td><Pay gives={step.free} /></td><td><Pay gives={step.pass} /></td></tr>)}</tbody>
+</table></div>

@@ -1,0 +1,37 @@
+---
+title: The Shop
+description: Everything gems and coins can buy, every day and every week.
+---
+
+import Px from '~/components/Px.astro';
+import { game, num } from '~/lib/game';
+
+export const parts = [['', 'Always there'], ['day', 'Once a day'], ['week', 'Once a week']];
+
+The Shop opens at **2-1**. This page is about gems and coins. Everything for Robux is on [Passes and packs](/passes/).
+
+{parts.map(([every, title]) => (
+	<>
+		<h2 id={title.toLowerCase().replace(/ /g, '-')}>{title}</h2>
+		<div class="scroll"><table>
+			<thead><tr><th></th><th>Offer</th><th class="n">Gems</th><th>From stage</th></tr></thead>
+			<tbody>{game.shop.offers.filter((offer) => offer.every === every).map((offer) => (
+				<tr><td class="pic"><Px art={offer.sprite} size={2} /></td><td><b>{offer.least ? `Coins, at least ${num(offer.least)}` : offer.name}</b></td><td class="n">{offer.cost}</td><td>{offer.at}</td></tr>
+			))}</tbody>
+		</table></div>
+	</>
+))}
+
+The amount of coins grows with what your items are worth, so it stays useful later on.
+
+## For coins
+
+You can buy more [dungeon](/dungeons/#more-tickets) tickets with coins, up to three a day for every dungeon except the Gold Mine.
+
+## Where gems come from
+
+- The [daily gift](/daily/) and the [Smith's Chest](/daily/#smiths-chest)
+- The [Crystal Cave](/dungeons/#crystal-cave)
+- [The Journey](/journey/)
+- [PvP seasons](/pvp/#season-rewards), the [Colossus](/guilds/#the-colossus) and [guild wars](/wars/)
+- The [Endless Road](/worlds/#the-endless-road)

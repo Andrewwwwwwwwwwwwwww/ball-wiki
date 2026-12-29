@@ -1,0 +1,39 @@
+---
+title: Research
+description: All three research trees, what every upgrade gives, and what it costs in potions and time.
+---
+
+import Px from '~/components/Px.astro';
+import { game, num, time } from '~/lib/game';
+
+Research opens at **{game.research.stage}** in Upgrades, with {game.research.welcome} potions to start with. It has three trees, and everything in them lasts forever.
+
+- Only **one research at a time**. It keeps going while you are away.
+- Every upgrade has {game.research.levels} levels, and comes back in all {game.research.tiers} tiers of its tree.
+- You need at least one level of what comes before it. The next tier shows up once you have started the one before.
+- Potions come from the [Potion Cellar](/dungeons/#potion-cellar), the shop, league prizes and guilds.
+
+## Costs and time
+
+They only depend on the tier and the level, not on the upgrade. The first number is the potions, the second is the time.
+
+<div class="scroll tight"><table>
+	<thead><tr><th>Tier</th>{[1, 2, 3, 4, 5].map((level) => <th>Level {level}</th>)}</tr></thead>
+	<tbody>{game.research.costs.map((row) => (
+		<tr><td><b>{row.tier}</b></td>{row.steps.map((step) => <td><Px art="Potion" size={1} /> {num(step.potions)}<br /><small>{time(step.minutes)}</small></td>)}</tr>
+	))}</tbody>
+</table></div>
+
+"Busy Scholars" and [VIP](/vip/) make research faster, and "Thrifty Scholars" makes it cheaper. Skipping costs one gem for every {game.research.skip} minutes that are left, so start the long ones before you leave.
+
+{game.research.trees.map((tree) => (
+	<>
+		<h2 id={tree.name.toLowerCase()}>{tree.name}</h2>
+		<div class="scroll"><table>
+			<thead><tr><th></th><th>Upgrade</th><th>One level</th><th>All five tiers</th></tr></thead>
+			<tbody>{tree.list.map((each) => (
+				<tr><td class="pic"><Px art={each.icon} size={1.75} /></td><td><b>{each.name}</b></td><td class="wrap">{each.one}</td><td class="wrap">{each.all}</td></tr>
+			))}</tbody>
+		</table></div>
+	</>
+))}

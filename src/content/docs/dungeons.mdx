@@ -1,0 +1,43 @@
+---
+title: Dungeons
+description: What every dungeon pays, when it opens, how strong you should be, and how tickets work.
+---
+
+import Pay from '~/components/Pay.astro';
+import { game, num } from '~/lib/game';
+
+Dungeons are short fights that pay what you need for everything else. The first one opens at **2-5**.
+
+- Every dungeon gives you **{game.dungeons.tickets} tickets a day**, back at midnight UTC.
+- **A ticket is only used up when you win.** If you fall or leave, you keep it.
+- Every win opens the next level, up to {game.dungeons.most}. Higher levels pay more.
+- **Sweep** takes the reward of the last level you beat, without a fight. It costs a ticket too.
+
+## Which one for what?
+
+<div class="scroll"><table>
+	<thead><tr><th>Dungeon</th><th>Opens at</th><th class="n">Waves</th><th>Pays at level 1</th></tr></thead>
+	<tbody>{game.dungeons.list.map((each) => (
+		<tr><td><a href={`#${each.name.toLowerCase().replace(/'/g, '').replace(/[^a-z]+/g, '-')}`}><b>{each.name}</b></a></td><td>{each.at}</td><td class="n">{each.waves}</td><td><Pay gives={each.levels[0].gives} /></td></tr>
+	))}</tbody>
+</table></div>
+
+## More tickets
+
+- **For coins:** up to three more a day for every dungeon except the Gold Mine. The second costs twice as much as the first, the third three times as much. The price grows with you.
+- **For gems:** "+1 of every ticket" is in the [Shop](/shop/) once a day.
+- **With VIP:** from level 7 on, some dungeons give one more ticket a day. See [VIP](/vip/).
+
+## Rewards and power
+
+The power is what a ball without a class or fans needs to win about four out of five fights. With good skills and perks you need less.
+
+{game.dungeons.list.map((each) => (
+	<>
+		<h3 id={each.name.toLowerCase().replace(/'/g, '').replace(/[^a-z]+/g, '-')}>{each.name}</h3>
+		<div class="scroll"><table>
+			<thead><tr><th>Level</th><th class="n">Suggested power</th><th>Pays</th></tr></thead>
+			<tbody>{each.levels.map((row) => <tr><td><b>{row.level}</b></td><td class="n">{num(row.power)}</td><td><Pay gives={row.gives} /></td></tr>)}</tbody>
+		</table></div>
+	</>
+))}

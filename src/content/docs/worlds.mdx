@@ -1,0 +1,51 @@
+---
+title: Worlds and bosses
+description: The five worlds, their bosses, what stages pay, and the Endless Road behind them.
+---
+
+import Px from '~/components/Px.astro';
+import Pay from '~/components/Pay.astro';
+import { game, num } from '~/lib/game';
+
+The road has {game.road.stages} stages in five worlds. Every stage has {game.road.waves} waves, and at the end of each world a boss waits in the last wave.
+
+<div class="cards">{game.worlds.map((world, index) => (
+	<div class="tile plain">
+		<span class="art"><Px art={world.art} size={2} alt={world.boss} /></span>
+		<b>{world.boss}</b>
+		<small>World {index + 1}: {world.name}</small>
+		<small>at {world.at}, {num(world.bossHp)} health</small>
+	</div>
+))}</div>
+
+<div class="scroll"><table>
+	<thead><tr><th>World</th><th>Name</th><th class="n">Stages</th><th>Boss</th><th>The boss stage pays</th></tr></thead>
+	<tbody>{game.worlds.map((world, index) => (
+		<tr><td><b>{index + 1}</b></td><td>{world.name}</td><td class="n">{world.stages}</td><td>{world.boss}</td><td><Pay gives={{ keys: world.keys, coins: world.coins }} /></td></tr>
+	))}</tbody>
+</table></div>
+
+## What a stage pays
+
+- Every wave gives **1 key**, also when you fall later in the same stage.
+- Finishing a stage gives **{game.road.keys} keys** on top, and coins: {game.road.firstCoins} at 1-1, a little more with every stage, up to {game.road.lastCoins} at 5-19.
+- A boss stage gives **{game.road.bossKeys} keys** instead.
+- From 2-15 on, every stage also gives {game.classLevels.stage} Class Exp.
+
+A stage pays once. On the way back up from a [checkpoint](/checkpoints/) you only get the keys of the waves.
+
+<img class="shot" src="/boss.webp" width="1200" height="675" alt="A boss fight in the arena" />
+
+## The Endless Road
+
+Whoever beats Emberjaw at 5-20 walks on along the Endless Road. It never ends, and every stage is a bit harder than the one before. A boss waits at every tenth stage, and the look of the world changes behind it.
+
+<div class="scroll"><table>
+	<thead><tr><th>Stage</th><th>Pays</th></tr></thead>
+	<tbody>
+		<tr><td>Endless 1</td><td><Pay gives={game.road.endless} /></td></tr>
+		<tr><td>Endless 10, the first boss</td><td><Pay gives={game.road.endlessBossPays} /></td></tr>
+	</tbody>
+</table></div>
+
+The coins grow by {num((game.road.endlessBossPays.coins - game.road.endless.coins) / (game.road.endlessBoss - 1))} with every stage.

@@ -1,0 +1,62 @@
+---
+title: Gem Stones
+description: Drawing stones, cracking them open, every gem, and what bonuses they can have.
+---
+
+import Px from '~/components/Px.astro';
+import { game, num, percent, time, rarities } from '~/lib/game';
+
+Gem Stones open at **{game.gems.stage}** in Upgrades. You draw stones with shards, crack them open on a rock, and wear the gem inside. You get {game.gems.welcome} shards to start with, enough for three stones.
+
+These are not the gems you spend in the shop.
+
+## All gems
+
+The numbers are for level 1. On top of them, every gem has one random bonus.
+
+<div class="cards">{game.gems.kinds.map((gem) => (
+	<div class={`tile r${gem.rarity}`}>
+		<span class="art"><Px art={gem.art} size={4} alt={gem.name} /></span>
+		<b>{gem.name}</b>
+		<small>{rarities[gem.rarity - 1]}</small>
+		<small>+{num(gem.damage)} damage<br />+{num(gem.health)} health</small>
+	</div>
+))}</div>
+
+## Bonuses
+
+<div class="scroll"><table>
+	<thead><tr><th>Bonus</th>{rarities.slice(0, 4).map((name) => <th class="n">{name}</th>)}</tr></thead>
+	<tbody>{game.gems.perks.map((perk) => <tr><td><b>{perk.name}</b></td>{perk.ranges.map(([low, high]) => <td class="n">{num(low)}-{num(high)}%</td>)}</tr>)}</tbody>
+</table></div>
+
+## Places to wear them
+
+<div class="scroll"><table>
+	<thead><tr><th>Place</th><th>Opens at</th></tr></thead>
+	<tbody>{game.gems.slots.map((at, index) => <tr><td><b>{index + 1}</b></td><td>{at}</td></tr>)}</tbody>
+</table></div>
+
+**Wear Best** puts on the gems that help you the most.
+
+## Drawing and cracking stones
+
+A stone costs {game.gems.cost} shards. Shards come from the [Stone Quarry](/dungeons/#stone-quarry), the shop, league prizes and guilds. The more you draw, the higher your **stone level**, and the better the chances:
+
+<div class="scroll"><table>
+	<thead><tr><th>Stone level</th>{rarities.slice(0, 4).map((name) => <th class="n">{name}</th>)}</tr></thead>
+	<tbody>{game.gems.odds.map((row) => <tr><td><b>{row.level}</b></td>{row.odds.map((chance) => <td class="n">{percent(chance)}</td>)}</tr>)}</tbody>
+</table></div>
+
+You have {game.gems.rocks} rocks, so two stones can crack at the same time, also while you are away:
+
+<div class="scroll"><table>
+	<thead><tr>{rarities.slice(0, 4).map((name) => <th>{name}</th>)}</tr></thead>
+	<tbody><tr>{game.gems.minutes.map((minutes) => <td>{time(minutes)}</td>)}</tr></tbody>
+</table></div>
+
+Your very first stone only takes {game.gems.first} minute. Skipping costs one gem for every {game.gems.skip} minutes that are left.
+
+## Merging
+
+Merging raises a gem by one level and **uses up your weakest spare gem of the same rarity**. Gems you wear or lock are never used up. A level adds 10% damage and health and makes the bonus a bit bigger. The highest level is {game.gems.most}, and your bag holds {game.gems.bag} gems.

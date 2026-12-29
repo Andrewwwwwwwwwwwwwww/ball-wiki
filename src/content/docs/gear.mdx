@@ -1,0 +1,58 @@
+---
+title: Gear
+description: Slots, rarities, item levels and every item in the game with its numbers.
+---
+
+import Px from '~/components/Px.astro';
+import Rarity from '~/components/Rarity.astro';
+import { game, num, rarities } from '~/lib/game';
+
+You wear eight items. Four give damage: **Weapon, Gloves, Amulet and Ring**. The other four give health: **Helmet, Armor, Boots and Belt**. All of them come out of [the chest](/chest/).
+
+## Rarities
+
+Every rarity is **four times as strong** as the one before. A level adds only about 1%, so a better rarity is almost always worth it.
+
+<div class="scroll"><table>
+	<thead><tr><th>Rarity</th><th class="n">Strength</th><th class="n">Sells for</th><th class="n">Class Exp when sold</th></tr></thead>
+	<tbody>{game.rarities.map((each, index) => (
+		<tr><td><Rarity of={index + 1} /></td><td class="n">x{each.times}</td><td class="n">{each.sell} to {each.sellTop} coins</td><td class="n">{each.exp}</td></tr>
+	))}</tbody>
+</table></div>
+
+Sold items give Class Exp from 2-15 on, when [classes](/classes/) open. Bonuses to the sell price come on top.
+
+## Item levels
+
+Items have levels from 1 to {game.levels.most}. How high they drop depends on **how many items of that rarity you have found**: every find raises the highest possible level by one. So the first Rare items are low, and get better the more of them you open. An item can be up to {game.levels.spread} levels below the highest.
+
+[Research](/research/) can raise the limit above {game.levels.most}.
+
+## All items
+
+The numbers are for level 1 and level {game.levels.most}. Without any gear you have {game.base.damage} damage and {game.base.health} health.
+
+{game.gear.map((slot) => (
+	<>
+		<h3 id={slot.slot.toLowerCase()}>{slot.slot}</h3>
+		<div class="scroll"><table>
+			<thead><tr><th></th><th>Item</th><th class="n">{slot.damage ? 'Damage' : 'Health'} at level 1</th><th class="n">at level {game.levels.most}</th></tr></thead>
+			<tbody>{slot.items.map((item) => (
+				<tr>
+					<td class={`pic item r${item.rarity}`}><Px art={item.art} size={2} /></td>
+					<td><b>{item.name}</b><br /><small>{rarities[item.rarity - 1]}{slot.slot === 'Weapon' && (item.ranged ? ', ranged' : ', melee')}</small></td>
+					<td class="n">{num(item.value)}</td>
+					<td class="n">{num(item.top)}</td>
+				</tr>
+			))}</tbody>
+		</table></div>
+	</>
+))}
+
+## Melee or ranged?
+
+Both hit equally hard. Melee weapons swing around your ball, bows shoot arrows. If you have a class, it decides for you: the Knight needs a melee weapon for the skills and the Archer needs a bow.
+
+## The bag
+
+From **5-1** on you have a bag with one place, for an item you want to keep for later. [VIP](/vip/) adds more places.

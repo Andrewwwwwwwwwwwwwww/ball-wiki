@@ -1,0 +1,9 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro';
+import { game } from '../lib/game';
+---
+<Default><slot /></Default>
+<p class="wiki-foot">
+	The wiki of the Roblox game <a href="https://www.roblox.com/games/127742646198063">[Medieval] Ball Incremental</a>.
+	The numbers are from version {game.version}. This site is not run by Roblox.
+</p>

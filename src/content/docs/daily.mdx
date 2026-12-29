@@ -1,0 +1,51 @@
+---
+title: Every day
+description: A checklist of everything that comes back every day, every twelve hours and every week.
+---
+
+import Px from '~/components/Px.astro';
+import Pay from '~/components/Pay.astro';
+import LaunchWeek from '~/components/LaunchWeek.astro';
+import { game, num, rarities } from '~/lib/game';
+
+New days start at midnight UTC. If you only have a few minutes, do these:
+
+<div class="lines">
+	<div class="line"><span class="art"><Px art="Gift" size={2.5} /></span><p><b>Daily gift:</b> <Pay gives={game.shop.gift} /> for free, in the Shop under Daily</p></div>
+	<div class="line"><span class="art"><Px art="Medal" size={2.5} /></span><p><b>VIP points</b> for visiting, for everybody. They bring free days of <a href="/vip/">VIP</a>.</p></div>
+	<div class="line"><span class="art"><Px art="Ticket" size={2.5} /></span><p><b>Dungeons:</b> {game.dungeons.tickets} tickets for <a href="/dungeons/">each one</a>. Sweep the ones you do not want to fight.</p></div>
+	<div class="line"><span class="art"><Px art="DuelTicket" size={2.5} /></span><p><b>Duels:</b> {game.duels.tickets} tickets for <a href="/pvp/">PvP</a>, your best source of Class Exp.</p></div>
+	<div class="line"><span class="art"><Px art="Hammer" size={2.5} /></span><p><b>Smith's Rush:</b> one is free. For {game.shop.rush.minutes} minutes, Auto opens {game.shop.rush.keys} more chests at a time and items sell for {game.shop.rush.sell}% more.</p></div>
+	<div class="line"><span class="art"><Px art="GuildCoin" size={3} /></span><p><b>Guild:</b> the free gift for the temple, one fight against the Colossus, and the <a href="/guilds/">guild shop</a>.</p></div>
+</div>
+
+<LaunchWeek />
+
+## Smith's Chest
+
+A free chest, every {game.shop.smith.hours} hours. It shows up at **{game.shop.smith.at}**, and the first one only takes {game.shop.smith.first} minutes.
+
+It starts out Common, and you hit it with {game.shop.smith.hammers} hammers. Every hit can raise it by one rarity:
+
+<div class="scroll"><table>
+	<thead><tr><th>From</th><th class="n">Chance per hammer</th></tr></thead>
+	<tbody>{game.shop.smith.chances.map((chance, index) => <tr><td>{rarities[index]} to {rarities[index + 1]}</td><td class="n">{chance}%</td></tr>)}</tbody>
+</table></div>
+
+Inside is one kind of prize: keys, coins or gems, and later also fan tokens, skill books, shards, potions or feathers. The rarity decides how much:
+
+<div class="scroll"><table>
+	<thead><tr><th></th>{rarities.slice(0, 4).map((name) => <th class="n">{name}</th>)}</tr></thead>
+	<tbody>
+		<tr><td>Amount</td>{game.shop.smith.times.map((times) => <td class="n">x{times}</td>)}</tr>
+		<tr><td>Keys, for example</td>{game.shop.smith.keys.map((keys) => <td class="n">{keys}</td>)}</tr>
+		<tr><td>Gems, for example</td>{game.shop.smith.gems.map((gems) => <td class="n">{gems}</td>)}</tr>
+	</tbody>
+</table></div>
+
+## Every week
+
+- The **PvP season** ends on Monday, and your reward is waiting.
+- The **Colossus loot** of your guild is ready on Monday.
+- The **weekly offers** in the Shop are new on Monday.
+- **Guild wars** start on Monday and Thursday.

@@ -1,0 +1,39 @@
+---
+title: Fan traits
+description: What traits do, what each one can roll, chances at every trait level, and locking.
+---
+
+import { game, num, percent, rarities } from '~/lib/game';
+
+Traits are extra bonuses for a fan. They count while the fan has a seat. They open at **{game.traits.stage}**, and you get {game.traits.welcome} crystal balls to start with. More come from the [Seer's Tent](/dungeons/#seers-tent).
+
+## How it works
+
+1. Tap a fan and change its traits. Every place gets a new random trait.
+2. **Lock** the ones you like. They stay when you change the others, but every lock makes it more expensive.
+3. Everything you spend raises the **trait level**, which counts for all fans. Higher levels bring more places and better chances.
+
+A fan never has the same trait twice.
+
+<div class="scroll"><table>
+	<thead><tr><th>Locked traits</th>{game.traits.costs.map((_, index) => <th class="n">{index}</th>)}</tr></thead>
+	<tbody><tr><td>Crystal balls per change</td>{game.traits.costs.map((cost) => <td class="n">{num(cost)}</td>)}</tr></tbody>
+</table></div>
+
+## Trait levels
+
+<div class="scroll tight"><table>
+	<thead><tr><th>Level</th><th class="n">Traits</th>{rarities.map((name) => <th class="n">{name}</th>)}<th class="n">To the next level</th></tr></thead>
+	<tbody>{game.traits.levels.map((row) => (
+		<tr><td><b>{row.level}</b></td><td class="n">{row.slots}</td>{row.odds.map((chance) => <td class="n">{percent(chance)}</td>)}<td class="n">{row.cost ? num(row.cost) : '-'}</td></tr>
+	))}</tbody>
+</table></div>
+
+## What you can roll
+
+<div class="scroll tight"><table>
+	<thead><tr><th>Trait</th>{rarities.map((name) => <th class="n">{name}</th>)}</tr></thead>
+	<tbody>{game.traits.kinds.map((kind) => <tr><td><b>{kind.name}</b></td>{kind.ranges.map(([low, high]) => <td class="n">{num(low)}-{num(high)}%</td>)}</tr>)}</tbody>
+</table></div>
+
+"Damage to Knights" and the other three only count in [duels](/pvp/) and [guild wars](/wars/). "Boss Damage" counts against bosses.

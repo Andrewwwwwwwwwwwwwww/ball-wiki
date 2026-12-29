@@ -1,0 +1,43 @@
+---
+title: Wings
+description: All fifteen pairs of wings, chances, and how to level them up.
+---
+
+import Px from '~/components/Px.astro';
+import Ball from '~/components/Ball.astro';
+import { game, num, percent, rarities } from '~/lib/game';
+
+Wings open at **{game.wings.stage}**, in the slot beside your gear. You wear one pair, and it gives damage and health. Everybody can see it, also in duels. You get {game.wings.welcome} feathers to start with, enough for three draws, and the first pair is always at least Uncommon.
+
+## All wings
+
+The numbers are for level 1. Every level adds {game.wings.growth}% of that.
+
+<div class="cards">{game.wings.kinds.map((wing) => (
+	<div class={`tile r${wing.rarity}`}>
+		<span class="art"><Ball wings={wing.art} size={48} face="FaceSmile" /></span>
+		<b>{wing.name}</b>
+		<small>{rarities[wing.rarity - 1]}</small>
+		<small>+{num(wing.damage)} damage<br />+{num(wing.health)} health</small>
+	</div>
+))}</div>
+
+## Drawing wings
+
+One draw costs {game.wings.cost} feathers. You draw {game.wings.amounts.join(', ').replace(/, (\d+)$/, ' or $1')} at once. Feathers come from league prizes, [guild wars](/wars/), the guild shop, the shop and the bosses of the Endless Road.
+
+Drawing raises the **draw level**:
+
+<div class="scroll"><table>
+	<thead><tr><th>Draw level</th>{rarities.map((name) => <th class="n">{name}</th>)}</tr></thead>
+	<tbody>{game.wings.odds.map((row) => <tr><td><b>{row.level}</b></td>{row.odds.map((chance) => <td class="n">{percent(chance)}</td>)}</tr>)}</tbody>
+</table></div>
+
+## Merging
+
+Copies of a pair are merged into it to raise its level, up to {game.wings.most}:
+
+<div class="scroll"><table>
+	<thead><tr><th>From level</th>{game.wings.copies.map((each) => <th class="n">{each.level}</th>)}</tr></thead>
+	<tbody><tr><td>Copies you need</td>{game.wings.copies.map((each) => <td class="n">{each.copies}</td>)}</tr></tbody>
+</table></div>

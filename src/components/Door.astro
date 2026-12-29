@@ -1,0 +1,7 @@
+---
+import Px from './Px.astro';
+import { path } from '../lib/game';
+interface Props { to: string; art: string; size?: number; title: string; text: string }
+const { to, art, size = 2, title, text } = Astro.props;
+---
+<a class="door" href={path(to)}><span class="art"><Px art={art} size={size} /></span><span><b>{title}</b><small>{text}</small></span></a>

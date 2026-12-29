@@ -1,0 +1,9 @@
+---
+import { path, sizes } from '../lib/game';
+interface Props { art: string; size?: number; alt?: string; class?: string }
+const { art, size = 2, alt = '', class: more } = Astro.props;
+const known = sizes[art];
+if (!known) throw new Error(`There is no picture called ${art}`);
+const [width, height] = known;
+---
+<img class:list={['px', more]} src={path(`/art/${art}.png`)} width={width * size} height={height * size} alt={alt} loading="lazy" decoding="async" />

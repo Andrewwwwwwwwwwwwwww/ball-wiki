@@ -1,0 +1,51 @@
+---
+title: Fans
+description: Every fan with damage, health and perk, and how drawing, upgrading and seats work.
+---
+
+import Px from '~/components/Px.astro';
+import Rarity from '~/components/Rarity.astro';
+import { game, num, percent, rarities } from '~/lib/game';
+
+Fans sit above the arena and cheer for you. A seated fan gives you its damage, its health and a perk. They open at **{game.fanDraws.seats[0]}**, together with {game.fanDraws.welcome} fan tokens for your first draw.
+
+<img class="shot" src="/fans.webp" width="1200" height="675" alt="Three fans in their seats above the arena" />
+
+## All fans
+
+The numbers are for level 1. Every level adds 1% to damage and health. The perk stays the same.
+
+<div class="cards">{game.fans.map((fan) => (
+	<div class={`tile r${fan.rarity}`}>
+		<span class="art"><Px art={fan.art} size={4} alt={fan.name} /></span>
+		<b>{fan.name}</b>
+		<small>{rarities[fan.rarity - 1]}</small>
+		<small>+{num(fan.damage)} damage<br />+{num(fan.health)} health<br />+{fan.amount}% {fan.perk}</small>
+	</div>
+))}</div>
+
+## Seats
+
+<div class="scroll"><table>
+	<thead><tr><th>Seat</th><th>Opens at</th></tr></thead>
+	<tbody>{game.fanDraws.seats.map((at, index) => <tr><td><b>{index + 1}</b></td><td>{at}</td></tr>)}</tbody>
+</table></div>
+
+**Seat Best** fills them with the fans that help you the most, their perks and [traits](/traits/) included.
+
+## Drawing fans
+
+One fan costs {game.fanDraws.cost} fan tokens. You draw {game.fanDraws.amounts.join(', ').replace(/, (\d+)$/, ' or $1')} at once. Your very first draw always has at least one Uncommon fan in it. Tokens come from the [Town Fair](/dungeons/#town-fair), the shop, league prizes and guilds.
+
+Drawing raises the **draw level**, which makes rare fans more likely:
+
+<div class="scroll"><table>
+	<thead><tr><th>Draw level</th>{rarities.slice(0, 4).map((name) => <th class="n">{name}</th>)}</tr></thead>
+	<tbody>{game.fanDraws.odds.map((row) => <tr><td><b>{row.level}</b></td>{row.odds.map((chance) => <td class="n">{percent(chance)}</td>)}</tr>)}</tbody>
+</table></div>
+
+## Upgrading
+
+Drawing a fan you already have gives you a copy. The first upgrade takes 2 copies, the next one 3, then 4, and so on. The highest level is {game.fanDraws.most}.
+
+**Every level counts, also for fans without a seat:** for every {game.fanDraws.every} levels of all your fans together, you get {game.fanDraws.bonus}% more damage and health. So upgrade everybody, not only your favorites.

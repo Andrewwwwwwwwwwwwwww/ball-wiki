@@ -1,0 +1,31 @@
+---
+import Px from './Px.astro';
+import { game, num, path } from '../lib/game';
+interface Props { name: string; part: 'levels' | 'skills' | 'passives' }
+const { name, part } = Astro.props;
+const found = game.classes.find((each) => each.name === name);
+if (!found) throw new Error(`There is no class called ${name}`);
+const weapon: Record<string, string> = { melee: 'Needs a melee weapon', ranged: 'Needs a bow', '': 'Works with any weapon' };
+---
+{part === 'levels' && <div class="cards">
+	<div class="tile plain"><span class="art"><Px art={found.art} size={3} /></span><b>{weapon[found.needs]}</b><small>for the skills</small></div>
+	<div class="tile plain"><span class="art"><Px art="Fist" size={4} /></span><b>+{found.damage} damage</b><small>with every class level</small></div>
+	<div class="tile plain"><span class="art"><Px art="BadgeHeart" size={5} /></span><b>+{num(found.health)} health</b><small>with every class level</small></div>
+</div>}
+
+{part === 'skills' && found.skills.map((skill) => (
+	<>
+		<h3 id={skill.name.toLowerCase().replace(/[^a-z]+/g, '-')}><Px art={skill.icon} size={2} /> {skill.name}</h3>
+		<p>{skill.first} Opens at class level <b>{skill.level}</b> and is ready again after <b>{skill.rest}s</b>.</p>
+		<div class="scroll"><table>
+			<thead><tr><th>Skill level</th>{[1, 2, 3, 4, 5, 6].map((level) => <th class="n">{level}</th>)}</tr></thead>
+			<tbody>{skill.rows.map((row) => <tr><td>{row.name}</td>{row.values.map((value) => <td class="n">{value}{row.unit}</td>)}</tr>)}</tbody>
+		</table></div>
+		<p><b>At level 6:</b> {skill.top}</p>
+	</>
+))}
+
+{part === 'passives' && <div class="scroll"><table>
+	<thead><tr><th>Class level</th><th>What it does</th></tr></thead>
+	<tbody>{found.passives.map((passive) => <tr><td><b>{passive.level}</b></td><td class="wrap">{passive.words}</td></tr>)}</tbody>
+</table></div>}

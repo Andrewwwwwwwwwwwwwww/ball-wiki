@@ -1,0 +1,57 @@
+---
+title: The chest and Auto
+description: What is in the chest at every level, what upgrades cost, and how Auto Chest works.
+---
+
+import Px from '~/components/Px.astro';
+import { game, num, percent, time, rarities } from '~/lib/game';
+
+Every item comes out of your chest, and one key opens it once. The higher the level of the chest, the better the items.
+
+## Chances at every level
+
+<div class="scroll"><table>
+	<thead><tr><th>Level</th>{rarities.map((name) => <th class="n">{name}</th>)}</tr></thead>
+	<tbody>{game.chest.map((each, index) => <tr><td><b>{index + 1}</b></td>{each.odds.map((chance) => <td class="n">{percent(chance)}</td>)}</tr>)}</tbody>
+</table></div>
+
+## What the upgrades cost
+
+<div class="scroll"><table>
+	<thead><tr><th>To level</th><th class="n">Coins</th><th class="n">Time</th></tr></thead>
+	<tbody>{game.chest.slice(1).map((each, index) => <tr><td><b>{index + 2}</b></td><td class="n">{num(each.cost)}</td><td class="n">{time(each.minutes)}</td></tr>)}</tbody>
+</table></div>
+
+Upgrades start at stage **1-2** and keep running while you are away. You can skip the wait with gems: about {game.skip.minute} gem for the last minute and {game.skip.hour} gems for an hour. [Research](/research/) and [VIP](/vip/) make upgrades faster, and research also makes them cheaper.
+
+## Auto Chest
+
+From **1-4** on, Auto opens the chest for you. It goes on while you look at other pages. Before it starts, you choose what it does:
+
+- **Only keep upgrades:** it sells everything that is not better than what you wear, and stops when it finds something that is.
+- **Keep rarity:** it stops for everything of that rarity and above, whether it is better or not.
+- **Sell everything:** it never stops, and sells upgrades too. Be careful with this one.
+- **Skip weapons my class can't use:** shows up once you can have a class.
+
+Auto stops when you run out of keys. With the [Auto Equip pass](/passes/) it puts on upgrades by itself and waits for new keys.
+
+### Keys per open
+
+Auto can open several items at once, and each one costs a key. If one of them is worth keeping it stops there, so the other keys are not lost.
+
+<div class="scroll"><table>
+	<thead><tr><th>Where it comes from</th><th class="n">Keys per open</th></tr></thead>
+	<tbody>
+		<tr><td>From the start</td><td class="n">1</td></tr>
+		<tr><td>Reach 3-1</td><td class="n">+1</td></tr>
+		<tr><td>Reach 5-1</td><td class="n">+1</td></tr>
+		<tr><td><a href="/research/">Research</a>, once per tier</td><td class="n">up to +{game.research.tiers}</td></tr>
+		<tr><td><a href="/guilds/">Guild</a> levels 1, 5 and 10</td><td class="n">up to +3</td></tr>
+		<tr><td><a href="/vip/">VIP</a></td><td class="n">+2 to +6</td></tr>
+		<tr><td>Smith's Rush, for {game.shop.rush.minutes} minutes</td><td class="n">+{game.shop.rush.keys}</td></tr>
+	</tbody>
+</table></div>
+
+More than {game.auto.most} at once is not possible.
+
+<img class="shot" src="/chest.webp" width="1200" height="675" alt="A new item next to the one being worn" />

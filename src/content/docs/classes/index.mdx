@@ -1,0 +1,56 @@
+---
+title: How classes work
+description: Picking and switching classes, Class Exp, skill books, and how the four compare.
+---
+
+import Px from '~/components/Px.astro';
+import { game, num, path } from '~/lib/game';
+
+At stage **2-15** you pick a class. It gives you three skills, six passives, and more damage and health with every class level.
+
+<div class="cards">{game.classes.map((each) => (
+	<a class="tile plain" href={path(`/classes/${each.name.toLowerCase()}/`)} style="text-decoration:none">
+		<span class="art"><Px art={each.art} size={3} /></span>
+		<b>{each.name}</b>
+		<small>{each.skills.map((skill) => skill.name).join(', ')}</small>
+	</a>
+))}</div>
+
+## Compared
+
+<div class="scroll"><table>
+	<thead><tr><th>Class</th><th class="n">Damage per level</th><th class="n">Health per level</th><th>Weapon</th></tr></thead>
+	<tbody>{game.classes.map((each) => (
+		<tr><td><b>{each.name}</b></td><td class="n">+{each.damage}</td><td class="n">+{each.health}</td><td>{each.needs === 'melee' ? 'Melee' : each.needs === 'ranged' ? 'Bow' : 'Any'}</td></tr>
+	))}</tbody>
+</table></div>
+
+The Knight lasts the longest, the Rogue hits the hardest, and the Archer and the Wizard are in between.
+
+## Switching
+
+You can switch whenever you like, and it costs nothing. Every class keeps its own level, but they all share the same Class Exp and skill books. If you change your mind, **resetting** a class gives back everything you put into it.
+
+## Class Exp
+
+Class Exp raises the class level, up to {game.classLevels.most}. Most of it comes from [duels](/pvp/) and the [Training Hall](/dungeons/#training-hall). Stages give {game.classLevels.stage}, and every item you sell gives 1 to 4.
+
+<div class="scroll"><table>
+	<thead><tr><th>From level</th><th class="n">Next level costs</th><th class="n">Spent so far</th></tr></thead>
+	<tbody>{game.classLevels.costs.map((each) => <tr><td><b>{each.level}</b></td><td class="n">{num(each.cost)}</td><td class="n">{num(each.spent)}</td></tr>)}</tbody>
+</table></div>
+
+## Skill books
+
+Skill books raise a skill, up to level 6. You get {game.classLevels.welcome} when classes open, enough for one level. More come from the Training Hall, the shop, league prizes and guilds.
+
+<div class="scroll"><table>
+	<thead><tr><th>Skill level</th><th class="n">Skill books</th></tr></thead>
+	<tbody>{game.classLevels.books.map((cost, index) => <tr><td><b>{index + 1} to {index + 2}</b></td><td class="n">{cost}</td></tr>)}</tbody>
+</table></div>
+
+That is {num(game.classLevels.books.reduce((sum, cost) => sum + cost, 0))} books for one skill from start to finish.
+
+## Using skills
+
+Tap a skill to use it, or press <kbd>Q</kbd>, <kbd>E</kbd> and <kbd>R</kbd>. With the button next to them, skills fire by themselves as soon as they are ready.

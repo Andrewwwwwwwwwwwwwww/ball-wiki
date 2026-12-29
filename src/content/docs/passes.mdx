@@ -1,0 +1,55 @@
+---
+title: Passes and packs
+description: What the passes and packs for Robux do and what is in them.
+---
+
+import Px from '~/components/Px.astro';
+import Pay from '~/components/Pay.astro';
+import { game, num, path } from '~/lib/game';
+
+export const limits = { once: 'Once', day: 'Once a day', week: 'Once a week' };
+
+You do not need any of this to get far. The passes save time or change how you look, and none of them gives damage or health. There are no pop-up ads in the game.
+
+## Passes
+
+Bought once, yours for good.
+
+<div class="scroll"><table>
+	<thead><tr><th></th><th>Pass</th><th>What it does</th><th class="n">Robux</th></tr></thead>
+	<tbody>{game.passes.map((pass) => <tr><td class="pic"><Px art={pass.sprite} size={2} /></td><td><b>{pass.name}</b></td><td class="wrap">{pass.words}</td><td class="n">{pass.robux}</td></tr>)}</tbody>
+</table></div>
+
+- **Auto Equip** works while Auto Chest only keeps upgrades. It also waits for new keys instead of stopping, and never puts on a weapon your class can't use.
+- **Royal Wardrobe** has every color, pattern and face that costs gems. The ones for members of the community are not part of it.
+- **Journey Pass** also pays for the steps you have already passed. All rewards are on [The Journey](/journey/).
+
+## Packs
+
+<div class="scroll"><table>
+	<thead><tr><th></th><th>Pack</th><th>What is inside</th><th>How often</th><th class="n">Robux</th></tr></thead>
+	<tbody>{game.packs.map((pack) => (
+		<tr>
+			<td class="pic"><Px art={pack.sprite} size={2} /></td>
+			<td><b>{pack.name}</b></td>
+			<td class="wrap">{pack.name === '30 days of VIP' ? <>All <a href={path('/vip/')}>VIP</a> perks, and {num(pack.points)} VIP points</> : pack.sprite === 'Hammer' ? `${game.shop.rush.minutes} more minutes of the rush` : <Pay gives={pack.gives} />}</td>
+			<td>{limits[pack.limit] ?? 'Any time'}</td>
+			<td class="n">{pack.robux}</td>
+		</tr>
+	))}</tbody>
+</table></div>
+
+The Starter Pack is there for {game.starterDays} days after you reach the Shop. The Weekly Sack is sold from {game.packs.find((pack) => pack.name === 'Weekly Sack').at} on and the Royal Crate from {game.packs.find((pack) => pack.name === 'Royal Crate').at} on.
+
+## Gems
+
+The first time you buy each size, you get **twice as many**.
+
+<div class="scroll"><table>
+	<thead><tr><th>Gems</th><th class="n">First time</th><th class="n">Robux</th></tr></thead>
+	<tbody>{game.gemPacks.map((pack) => <tr><td><Pay gives={pack.gives} /></td><td class="n">{num(pack.gives.gems * 2)}</td><td class="n">{num(pack.robux)}</td></tr>)}</tbody>
+</table></div>
+
+Every purchase also gives [VIP](/vip/) points, about one for every {game.vip.robux} Robux.
+
+Some countries do not allow paid random items. There, packs that can end up in a random draw are not for sale.

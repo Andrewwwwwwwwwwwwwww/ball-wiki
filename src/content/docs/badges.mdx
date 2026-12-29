@@ -1,0 +1,23 @@
+---
+title: Badges
+description: Every badge of the game and how to earn it.
+---
+
+import { game, path } from '~/lib/game';
+
+export const how = {
+	Weapon: 'Open your first chest and put on the weapon inside.',
+	Boss1: 'Beat Old Mossbeard, the boss of the Village Green, at stage 1-10.',
+	Class: 'Pick your class: Knight, Archer, Rogue or Wizard. Classes open at stage 2-15.',
+	Boss2: 'Beat the Black Knight, the boss of the Castle Road, at stage 2-20.',
+	Boss3: 'Beat the Pumpkin King, the boss of the Black Forest, at stage 3-20.',
+};
+
+Badges show up on your Roblox profile. You get them by playing, and each one only once.
+
+<div class="lines">{game.badges.map((badge) => {
+	if (!how[badge.id]) throw new Error(`Nobody says how to get the badge ${badge.name}`);
+	return <div class="line wide"><span class="art"><img src={path(`/badges/${badge.id}.png`)} width="88" height="88" alt="" loading="lazy" /></span><p><b>{badge.name}</b><br />{how[badge.id]}</p></div>;
+})}</div>
+
+If you did something before there was a badge for it, you get the badge the next time you play.

@@ -1,0 +1,6 @@
+---
+import { rarities } from '../lib/game';
+interface Props { of: number }
+const { of } = Astro.props;
+---
+<span class={`rarity r${of}`}>{rarities[of - 1]}</span>

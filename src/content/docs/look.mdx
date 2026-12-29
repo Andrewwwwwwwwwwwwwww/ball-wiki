@@ -1,0 +1,46 @@
+---
+title: My Look
+description: Every color, pattern, face and weapon skin, and how to get them.
+---
+
+import Px from '~/components/Px.astro';
+import Ball from '~/components/Ball.astro';
+import { game } from '~/lib/game';
+
+export const price = (each) => (each.member ? 'For community members' : each.cost ? `${each.cost} gems` : 'Free');
+
+From **1-3** on, the button with the ball opens My Look. Looks change nothing about how strong you are. What you buy is yours for good.
+
+<img class="shot" src="/look.webp" width="1200" height="675" alt="Balls with different colors, patterns and faces" />
+
+## Colors
+
+<div class="cards small">{game.looks.color.map((each) => (
+	<div class="tile plain"><span class="art"><Ball color={each.hex} art={each.art} size={64} /></span><b>{each.name}</b><small>{price(each)}</small></div>
+))}</div>
+
+Red is missing on purpose: that is the color of your enemies.
+
+## Patterns
+
+<div class="cards small">{game.looks.pattern.map((each) => (
+	<div class="tile plain"><span class="art"><Ball color="5aa9f2" pattern={each.art} size={64} /></span><b>{each.name}</b><small>{price(each)}</small></div>
+))}</div>
+
+## Faces
+
+<div class="cards small">{game.looks.face.map((each) => (
+	<div class="tile plain"><span class="art"><Ball color="f7cf3e" face={each.art} size={64} /></span><b>{each.name}</b><small>{price(each)}</small></div>
+))}</div>
+
+## Weapon skins
+
+Weapon skins are earned, not bought. They go on whatever weapon you are holding.
+
+<div class="cards small">{game.skins.map((skin) => (
+	<div class="tile plain"><span class="art"><Px art={skin.art} size={4} /></span><b>{skin.name}</b><small>{skin.member ? 'For community members' : skin.goal || 'From the start'}</small></div>
+))}</div>
+
+## For community members
+
+Four looks are for members of the game's [Roblox community](https://www.roblox.com/communities/959335696): the color Treasure, the pattern Our Castle, the face Tin Can and the weapon skin Dragonglass. Joining is free. You can do it right in My Look or in the Settings.

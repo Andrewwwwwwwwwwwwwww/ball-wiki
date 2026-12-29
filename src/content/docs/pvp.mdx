@@ -1,0 +1,45 @@
+---
+title: PvP and leagues
+description: How duels work, trophies, the six leagues, and what each place pays.
+---
+
+import Pay from '~/components/Pay.astro';
+import { game, num } from '~/lib/game';
+
+PvP opens at **2-10**. You fight other players' balls, exactly as they last saved them, with all their gear, skills, fans and wings. The gates open for everybody once {game.duels.players} players have joined the game.
+
+## A duel
+
+- You get **{game.duels.tickets} tickets a day**, and can buy one more for {game.duels.ticketGems} gems.
+- You choose one of up to five opponents. The strongest is a little above your own power, the weakest well below.
+- A duel lasts up to {game.duels.seconds} seconds. If nobody has fallen by then, whoever has more of their health left wins.
+- A win gives trophies, more for a stronger opponent. A loss takes none away, but the ticket is gone either way.
+
+<div class="scroll"><table>
+	<thead><tr><th>Opponent</th><th>Strongest</th><th>2nd</th><th>3rd</th><th>4th</th><th>Weakest</th></tr></thead>
+	<tbody><tr><td>Trophies for a win</td>{game.duels.points.map((points) => <td>{points}</td>)}</tr></tbody>
+</table></div>
+
+## Leagues
+
+A season lasts one week and ends on Monday at midnight UTC. Everybody starts it with no trophies. With **{game.duels.promotion} trophies** at the end, you start the next season one league higher. You never drop down.
+
+Duels are also the best source of Class Exp, and every league pays more:
+
+<div class="scroll"><table>
+	<thead><tr><th>League</th><th class="n">Season rewards</th><th class="n">Class Exp for a win</th><th class="n">for a loss</th></tr></thead>
+	<tbody>{game.duels.leagues.map((league) => (
+		<tr><td><b>{league.name}</b></td><td class="n">x{league.times}</td><td class="n">{num(league.win)}</td><td class="n">{num(league.loss)}</td></tr>
+	))}</tbody>
+</table></div>
+
+## Season rewards
+
+These are for the Bronze league. Higher leagues multiply them, as in the table above.
+
+<div class="scroll"><table>
+	<thead><tr><th>Place</th><th>What you get</th></tr></thead>
+	<tbody>{game.duels.prizes.map((prize) => (
+		<tr><td><b>{prize.from === prize.to ? prize.to : `${prize.from} to ${prize.to}`}</b></td><td class="wrap"><Pay gives={prize.gives} /></td></tr>
+	))}</tbody>
+</table></div>

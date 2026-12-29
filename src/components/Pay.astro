@@ -1,0 +1,10 @@
+---
+import Px from './Px.astro';
+import { kinds, num } from '../lib/game';
+interface Props { gives: Record<string, number>; coin?: string }
+const { gives, coin = 'coins' } = Astro.props;
+const list = Object.entries(kinds).filter(([kind]) => gives[kind] > 0);
+---
+<span class="pay">{list.map(([kind, [art, words]]) => (
+	<span class="chip" title={kind === 'coins' ? coin : words}><Px art={kind === 'coins' && coin !== 'coins' ? 'GuildCoin' : art} size={1.5} alt={kind === 'coins' ? coin : words} />{num(gives[kind])}</span>
+))}</span>

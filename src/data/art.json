@@ -1,0 +1,842 @@
+{
+ "Amulet": [
+  16,
+  16
+ ],
+ "Amulet1": [
+  16,
+  16
+ ],
+ "Amulet2": [
+  16,
+  16
+ ],
+ "Amulet4": [
+  16,
+  17
+ ],
+ "Amulet5": [
+  16,
+  17
+ ],
+ "Armor1": [
+  16,
+  15
+ ],
+ "Armor2": [
+  16,
+  15
+ ],
+ "Armor3": [
+  16,
+  16
+ ],
+ "Armor4": [
+  16,
+  16
+ ],
+ "Armor5": [
+  16,
+  16
+ ],
+ "BadgeHeart": [
+  9,
+  9
+ ],
+ "BadgeStar": [
+  9,
+  9
+ ],
+ "BallTreasure": [
+  14,
+  14
+ ],
+ "Banner": [
+  12,
+  20
+ ],
+ "Barrel": [
+  12,
+  14
+ ],
+ "Belt": [
+  16,
+  16
+ ],
+ "Belt1": [
+  16,
+  13
+ ],
+ "Belt2": [
+  19,
+  9
+ ],
+ "Belt4": [
+  19,
+  11
+ ],
+ "Belt5": [
+  19,
+  11
+ ],
+ "Boots": [
+  16,
+  16
+ ],
+ "Boots1": [
+  16,
+  12
+ ],
+ "Boots2": [
+  16,
+  15
+ ],
+ "Boots4": [
+  16,
+  14
+ ],
+ "Boots5": [
+  16,
+  14
+ ],
+ "BossColossus": [
+  41,
+  36
+ ],
+ "BossDragon": [
+  38,
+  39
+ ],
+ "BossKnight": [
+  38,
+  39
+ ],
+ "BossPumpkin": [
+  38,
+  39
+ ],
+ "BossTroll": [
+  38,
+  39
+ ],
+ "BossYeti": [
+  38,
+  39
+ ],
+ "Bush": [
+  16,
+  9
+ ],
+ "Castle": [
+  72,
+  52
+ ],
+ "ChestClosed": [
+  24,
+  20
+ ],
+ "ChestOpen": [
+  24,
+  20
+ ],
+ "ClassExp": [
+  12,
+  13
+ ],
+ "Clock": [
+  11,
+  11
+ ],
+ "Cloud": [
+  28,
+  11
+ ],
+ "Coin": [
+  10,
+  10
+ ],
+ "CoinBag": [
+  15,
+  15
+ ],
+ "Crate": [
+  16,
+  15
+ ],
+ "Crown": [
+  14,
+  10
+ ],
+ "CrystalBall": [
+  13,
+  14
+ ],
+ "Cudgel": [
+  22,
+  8
+ ],
+ "Dagger": [
+  17,
+  8
+ ],
+ "Dragonfang": [
+  27,
+  11
+ ],
+ "DuelTicket": [
+  17,
+  14
+ ],
+ "Dummy": [
+  21,
+  24
+ ],
+ "EmberMaul": [
+  23,
+  14
+ ],
+ "FaceAngry": [
+  14,
+  9
+ ],
+ "FaceCat": [
+  14,
+  7
+ ],
+ "FaceDerp": [
+  14,
+  10
+ ],
+ "FaceFancy": [
+  14,
+  8
+ ],
+ "FaceLaugh": [
+  14,
+  8
+ ],
+ "FaceShades": [
+  14,
+  8
+ ],
+ "FaceShock": [
+  14,
+  9
+ ],
+ "FaceSide": [
+  14,
+  7
+ ],
+ "FaceSmile": [
+  14,
+  8
+ ],
+ "FaceUwU": [
+  14,
+  6
+ ],
+ "FaceVisor": [
+  14,
+  8
+ ],
+ "FalconBow": [
+  12,
+  22
+ ],
+ "FanBaker": [
+  18,
+  18
+ ],
+ "FanBard": [
+  18,
+  18
+ ],
+ "FanCount": [
+  18,
+  18
+ ],
+ "FanDragon": [
+  18,
+  18
+ ],
+ "FanDrummer": [
+  18,
+  18
+ ],
+ "FanFarmer": [
+  18,
+  18
+ ],
+ "FanFisher": [
+  18,
+  18
+ ],
+ "FanGuard": [
+  18,
+  18
+ ],
+ "FanJester": [
+  18,
+  18
+ ],
+ "FanKing": [
+  18,
+  18
+ ],
+ "FanMonk": [
+  18,
+  18
+ ],
+ "FanPrincess": [
+  18,
+  18
+ ],
+ "FanToken": [
+  13,
+  15
+ ],
+ "FanWitch": [
+  18,
+  18
+ ],
+ "Feather": [
+  15,
+  16
+ ],
+ "Fist": [
+  13,
+  12
+ ],
+ "Flag": [
+  14,
+  17
+ ],
+ "Gem": [
+  9,
+  11
+ ],
+ "GemChest": [
+  18,
+  14
+ ],
+ "GemSack": [
+  15,
+  15
+ ],
+ "Gift": [
+  15,
+  14
+ ],
+ "Gloves": [
+  16,
+  16
+ ],
+ "Gloves1": [
+  15,
+  14
+ ],
+ "Gloves2": [
+  16,
+  16
+ ],
+ "Gloves4": [
+  16,
+  16
+ ],
+ "Gloves5": [
+  16,
+  16
+ ],
+ "GuildBanner": [
+  28,
+  33
+ ],
+ "GuildCave": [
+  52,
+  40
+ ],
+ "GuildCoin": [
+  12,
+  12
+ ],
+ "GuildHall": [
+  66,
+  47
+ ],
+ "GuildShop": [
+  40,
+  34
+ ],
+ "GuildTemple": [
+  44,
+  37
+ ],
+ "Hammer": [
+  14,
+  16
+ ],
+ "Helmet": [
+  16,
+  16
+ ],
+ "Helmet1": [
+  16,
+  12
+ ],
+ "Helmet2": [
+  16,
+  13
+ ],
+ "Helmet4": [
+  16,
+  16
+ ],
+ "Helmet5": [
+  16,
+  16
+ ],
+ "Hourglass": [
+  12,
+  16
+ ],
+ "House": [
+  34,
+  30
+ ],
+ "HuntBow": [
+  10,
+  22
+ ],
+ "Igloo": [
+  36,
+  30
+ ],
+ "IronMace": [
+  24,
+  10
+ ],
+ "Key": [
+  12,
+  12
+ ],
+ "KingLance": [
+  28,
+  10
+ ],
+ "KnightBlade": [
+  26,
+  11
+ ],
+ "Lantern": [
+  12,
+  17
+ ],
+ "Medal": [
+  14,
+  16
+ ],
+ "MilitiaSword": [
+  23,
+  9
+ ],
+ "Oak": [
+  24,
+  28
+ ],
+ "PatCamo": [
+  14,
+  14
+ ],
+ "PatCastle": [
+  14,
+  14
+ ],
+ "PatChecks": [
+  14,
+  14
+ ],
+ "PatCross": [
+  14,
+  14
+ ],
+ "PatDots": [
+  14,
+  14
+ ],
+ "PatFlames": [
+  14,
+  14
+ ],
+ "PatHalf": [
+  14,
+  14
+ ],
+ "PatHoops": [
+  14,
+  14
+ ],
+ "PatStar": [
+  14,
+  14
+ ],
+ "PatStripes": [
+  14,
+  14
+ ],
+ "PatSwirl": [
+  14,
+  14
+ ],
+ "PatTarget": [
+  14,
+  14
+ ],
+ "People": [
+  15,
+  12
+ ],
+ "PhoenixBow": [
+  12,
+  22
+ ],
+ "Pickaxe": [
+  16,
+  16
+ ],
+ "Pine": [
+  16,
+  26
+ ],
+ "Pitchfork": [
+  23,
+  10
+ ],
+ "Portrait": [
+  20,
+  20
+ ],
+ "Potion": [
+  11,
+  15
+ ],
+ "RangerBow": [
+  11,
+  22
+ ],
+ "Ring": [
+  16,
+  16
+ ],
+ "Ring1": [
+  16,
+  14
+ ],
+ "Ring2": [
+  16,
+  14
+ ],
+ "Ring4": [
+  16,
+  16
+ ],
+ "Ring5": [
+  16,
+  17
+ ],
+ "RoughStone": [
+  18,
+  16
+ ],
+ "RoyalAxe": [
+  23,
+  14
+ ],
+ "Scroll": [
+  14,
+  14
+ ],
+ "Seat": [
+  17,
+  15
+ ],
+ "Shard": [
+  15,
+  12
+ ],
+ "Skill": [
+  16,
+  16
+ ],
+ "SkillBook": [
+  14,
+  17
+ ],
+ "SkillBounce": [
+  16,
+  15
+ ],
+ "SkillEagle": [
+  17,
+  16
+ ],
+ "SkillFury": [
+  17,
+  15
+ ],
+ "SkillGravity": [
+  15,
+  15
+ ],
+ "SkillHoly": [
+  15,
+  17
+ ],
+ "SkillOrb": [
+  15,
+  13
+ ],
+ "SkillPoison": [
+  17,
+  14
+ ],
+ "SkillPush": [
+  17,
+  17
+ ],
+ "SkillStars": [
+  18,
+  17
+ ],
+ "SkillTwin": [
+  15,
+  12
+ ],
+ "SkillVanish": [
+  17,
+  16
+ ],
+ "SkyDragon1": [
+  42,
+  39
+ ],
+ "Snowman": [
+  16,
+  18
+ ],
+ "Squire": [
+  20,
+  19
+ ],
+ "Staff": [
+  24,
+  10
+ ],
+ "TabClass": [
+  16,
+  16
+ ],
+ "TabDungeons": [
+  14,
+  14
+ ],
+ "TabGuild": [
+  14,
+  14
+ ],
+ "TabLock": [
+  14,
+  14
+ ],
+ "TabPvP": [
+  16,
+  16
+ ],
+ "TabShop": [
+  16,
+  12
+ ],
+ "TabUpgrades": [
+  16,
+  13
+ ],
+ "Target": [
+  18,
+  22
+ ],
+ "Tent": [
+  34,
+  32
+ ],
+ "Tick": [
+  12,
+  10
+ ],
+ "Ticket": [
+  15,
+  10
+ ],
+ "Torch": [
+  8,
+  14
+ ],
+ "Trophy": [
+  12,
+  12
+ ],
+ "Volcano": [
+  38,
+  18
+ ],
+ "Wardrobe": [
+  18,
+  19
+ ],
+ "WingAngel": [
+  20,
+  24
+ ],
+ "WingBat": [
+  21,
+  18
+ ],
+ "WingDragon": [
+  21,
+  22
+ ],
+ "WingFairy": [
+  21,
+  22
+ ],
+ "WingFalcon": [
+  19,
+  21
+ ],
+ "WingFrost": [
+  18,
+  18
+ ],
+ "WingGargoyle": [
+  21,
+  21
+ ],
+ "WingGoose": [
+  18,
+  21
+ ],
+ "WingIron": [
+  20,
+  17
+ ],
+ "WingLeaf": [
+  16,
+  19
+ ],
+ "WingMoth": [
+  19,
+  21
+ ],
+ "WingPhoenix": [
+  20,
+  24
+ ],
+ "WingStar": [
+  19,
+  25
+ ],
+ "WingStraw": [
+  16,
+  18
+ ],
+ "WingTinker": [
+  22,
+  18
+ ],
+ "WoodAxe": [
+  23,
+  10
+ ],
+ "YewBow": [
+  10,
+  22
+ ],
+ "gem-Amber": [
+  14,
+  14
+ ],
+ "gem-Amethyst": [
+  14,
+  15
+ ],
+ "gem-BlueAgate": [
+  14,
+  14
+ ],
+ "gem-DragonEye": [
+  15,
+  15
+ ],
+ "gem-Emerald": [
+  14,
+  14
+ ],
+ "gem-Garnet": [
+  14,
+  14
+ ],
+ "gem-Jade": [
+  14,
+  14
+ ],
+ "gem-Moonstone": [
+  14,
+  14
+ ],
+ "gem-RoseQuartz": [
+  14,
+  15
+ ],
+ "gem-Sapphire": [
+  14,
+  15
+ ],
+ "gem-Sunstone": [
+  15,
+  15
+ ],
+ "skin-Dragonglass": [
+  26,
+  11
+ ],
+ "skin-Ember": [
+  26,
+  11
+ ],
+ "skin-Emerald": [
+  26,
+  11
+ ],
+ "skin-Frost": [
+  26,
+  11
+ ],
+ "skin-Golden": [
+  26,
+  11
+ ],
+ "skin-Plain": [
+  26,
+  11
+ ],
+ "skin-Rose": [
+  26,
+  11
+ ],
+ "skin-Royal": [
+  26,
+  11
+ ],
+ "skin-Shadow": [
+  26,
+  11
+ ]
+}

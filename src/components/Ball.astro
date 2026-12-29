@@ -1,0 +1,17 @@
+---
+import { path, sizes } from '../lib/game';
+interface Props { color?: string; art?: string; pattern?: string; face?: string; wings?: string; size?: number }
+const { color = '5fd35f', art = '', pattern = '', face = '', wings = '', size = 72 } = Astro.props;
+const [w, h] = wings ? sizes[wings] : [0, 0];
+const faceSize = face ? sizes[face] : [1, 1];
+---
+<span class="ball-holder" style={`--size:${size}px`}>
+	{wings && ['left', 'right'].map((side) => (
+		<img class={`px wing ${side}`} src={path(`/art/${wings}.png`)} width={w * 2} height={h * 2} alt="" loading="lazy" />
+	))}
+	<span class="ball" style={`background-color:#${color}`}>
+		{art && <img class="px cover" src={path(`/art/${art}.png`)} alt="" loading="lazy" />}
+		{pattern && <img class="px cover" src={path(`/art/${pattern}.png`)} alt="" loading="lazy" />}
+		{face && <img class="px face" src={path(`/art/${face}.png`)} style={`aspect-ratio:${faceSize[0]}/${faceSize[1]}`} alt="" loading="lazy" />}
+	</span>
+</span>

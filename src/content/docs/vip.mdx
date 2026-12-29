@@ -1,0 +1,44 @@
+---
+title: VIP
+description: How to get VIP points for free, what every VIP level brings, and the daily VIP gift.
+---
+
+import Pay from '~/components/Pay.astro';
+import { game, num } from '~/lib/game';
+
+VIP has two parts: your **level**, which comes from points and never goes down, and your **time**. The perks only work while you have time left.
+
+## Getting there for free
+
+You get points for visiting, one time each day, VIP or not. The more days in a row, the more points. If you miss a day, it starts over.
+
+<div class="scroll"><table>
+	<thead><tr><th>Days in a row</th>{game.vip.daily.map((_, index) => <th class="n">{index + 1}{index === game.vip.daily.length - 1 ? ' and more' : ''}</th>)}</tr></thead>
+	<tbody><tr><td>Points</td>{game.vip.daily.map((points) => <td class="n">{points}</td>)}</tr></tbody>
+</table></div>
+
+**Every new level gives {game.vip.free} free days of VIP.** So you reach level 1 within a week just by visiting. [30 days of VIP](/passes/#packs) bring {game.vip.bonus} points on top.
+
+## What every level brings
+
+Everything here comes on top of what you already have.
+
+<div class="scroll tight"><table>
+	<thead><tr><th>VIP level</th>{game.vip.levels.map((row) => <th class="n">{row.level}</th>)}</tr></thead>
+	<tbody>
+		{game.vip.rows.map((row) => <tr><td><b>{row.name}</b></td>{row.values.map((value) => <td class="n">{value === 0 ? '-' : `${value}${row.whole ? '' : '%'}`}</td>)}</tr>)}
+	</tbody>
+</table></div>
+
+Higher levels also give one more dungeon ticket a day: {game.vip.tickets.map((each) => `${each.name} from level ${each.level}`).join(', ')}.
+
+VIP never gives damage or health, so nobody can buy a duel.
+
+## Points and the daily gift
+
+While VIP is active, there is a gift for you every day. It grows with your level.
+
+<div class="scroll"><table>
+	<thead><tr><th>VIP level</th><th class="n">Points you need</th><th>Daily gift</th></tr></thead>
+	<tbody>{game.vip.levels.map((row) => <tr><td><b>{row.level}</b></td><td class="n">{num(row.points)}</td><td><Pay gives={row.gift} /></td></tr>)}</tbody>
+</table></div>

@@ -1,0 +1,17 @@
+---
+title: What opens when
+description: Every feature of the game and the stage that opens it.
+---
+
+import { game } from '~/lib/game';
+
+A lot of the game opens up as you climb. This is all of it, in order. A stage counts as soon as you **reach** it.
+
+<div class="scroll"><table>
+	<thead><tr><th>Stage</th><th>What opens</th></tr></thead>
+	<tbody>{game.opens.map((each) => <tr><td><b>{each.at}</b></td><td>{each.what}</td></tr>)}</tbody>
+</table></div>
+
+Two things also wait for enough people: PvP opens once **{game.duels.players} players** have joined the game, and [guild wars](/wars/) start at **{game.wars.players} players**. That counts everybody who has ever played, not just who is online.
+
+Behind 5-20 comes the [Endless Road](/worlds/#the-endless-road).

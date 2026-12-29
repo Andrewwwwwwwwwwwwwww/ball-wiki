@@ -1,0 +1,55 @@
+---
+title: Guild wars
+description: When wars start, how attacks and stars work, and what winning pays.
+---
+
+import Pay from '~/components/Pay.astro';
+import { game, num } from '~/lib/game';
+
+export const outcomes = [['win', 'Win'], ['draw', 'Draw'], ['loss', 'Loss']];
+
+Two guilds of about the same strength attack each other's balls, and the guild with more stars wins. Guild wars start once {game.wars.players} players have joined the game.
+
+## When
+
+There are two wars every week. All times are midnight UTC.
+
+<div class="scroll"><table>
+	<thead><tr><th></th><th>Signing up</th><th>Fighting</th></tr></thead>
+	<tbody>
+		<tr><td><b>First war</b></td><td>Monday</td><td>Tuesday and Wednesday</td></tr>
+		<tr><td><b>Second war</b></td><td>Thursday</td><td>Friday to Sunday</td></tr>
+	</tbody>
+</table></div>
+
+If the number of guilds is odd, one of them waits and meets the next guild that comes along. Who joins a guild after its war has begun can take part in the next one.
+
+## Attacks and stars
+
+Every member has **{game.wars.attacks} attacks** in a war. In a guild that is much bigger than the other one, everybody has only one. You fight a saved copy of the other ball, as in a [duel](/pvp/).
+
+<div class="scroll"><table>
+	<thead><tr><th>Stars</th><th>What it takes</th></tr></thead>
+	<tbody>
+		<tr><td><b>1</b></td><td>Take at least half of their health</td></tr>
+		<tr><td><b>2</b></td><td>Beat them</td></tr>
+		<tr><td><b>3</b></td><td>Beat them with at least half of your own health left</td></tr>
+	</tbody>
+</table></div>
+
+- Only the **best attack** on each ball counts. So look for one that nobody has three stars on yet.
+- If both guilds have the same number of stars, the damage decides.
+- Both guilds defend with the same number of balls, their strongest ones. Everybody else still attacks.
+- Every star gives you {game.wars.star} guild coins right away.
+
+## Rewards
+
+Everybody who is in the guild gets these when the war is over:
+
+<div class="scroll"><table>
+	<thead><tr><th>Result</th><th>For you</th><th class="n">Guild exp</th></tr></thead>
+	<tbody>{outcomes.map(([id, name]) => {
+		const { exp, ...loot } = game.wars.loot[id];
+		return <tr><td><b>{name}</b></td><td class="wrap"><Pay gives={loot} coin="guild coins" /></td><td class="n">{num(exp)}</td></tr>;
+	})}</tbody>
+</table></div>

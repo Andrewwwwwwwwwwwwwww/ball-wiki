@@ -1,0 +1,56 @@
+---
+title: Getting started
+description: How the game works, what to do in your first minutes, and the controls.
+---
+
+import Px from '~/components/Px.astro';
+import { game, num } from '~/lib/game';
+
+Your ball bounces and swings its weapon by itself. Your job is everything else: you open chests, choose the better gear and decide what to upgrade next.
+
+<img class="shot" src="/title.png" width="1200" height="675" alt="A green ball with a crown, sunglasses and a sword on a castle wall" />
+
+## Your first minutes
+
+1. **Open the chest.** It costs one key, and the first thing inside is always a weapon.
+2. **Win waves.** Every stage has {game.road.waves} waves. Each wave gives a key, and finishing the stage gives {game.road.keys} more and some coins.
+3. **Choose what to wear.** The chest shows you the new item next to the one you have. Green numbers mean it is better. Sell the rest for coins.
+4. **Upgrade the chest at 1-2.** It takes {num(game.chest[1].cost)} coins and {game.chest[1].minutes} minutes, and better chests hold better items. This is the most important upgrade at the start.
+5. **Turn on Auto at 1-4.** It opens chests for you and only stops when it finds something better.
+6. **Type in the [codes](/codes/).** They give you keys and coins right away.
+
+Then beat the first boss at 1-10. The next world opens the [Shop](/shop/), [dungeons](/dungeons/) and a lot more. [What opens when](/unlocks/) has the whole list.
+
+## Keys, coins and the rest
+
+<div class="lines">
+	<div class="line"><span class="art"><Px art="Key" size={3} /></span><p><b>Keys</b> open the chest. They come from waves, the Key Vault and offline time.</p></div>
+	<div class="line"><span class="art"><Px art="Coin" size={3} /></span><p><b>Coins</b> upgrade the chest and buy dungeon tickets. You mostly get them by selling items.</p></div>
+	<div class="line"><span class="art"><Px art="Gem" size={3} /></span><p><b>Gems</b> buy things in the [Shop](/shop/), skip waiting times and pay for looks. The daily gift, the Crystal Cave and the [Journey](/journey/) give them for free.</p></div>
+</div>
+
+## If you fall
+
+Nothing is lost: you keep your gear, keys and coins. You go back to your last [checkpoint](/checkpoints/) and try again. If a stage is too hard, open more chests, upgrade the chest, or look at what else you can level up.
+
+## While you are away
+
+You earn keys and coins while you are offline, for up to {game.offline.hours} hours. That is {game.offline.keysHour} keys an hour, and between {num(game.offline.coinsFirst)} and {num(game.offline.coinsLast)} coins an hour depending on how far you are. You need to be gone for at least {game.offline.least} minutes.
+
+## What your power means
+
+The number with the fist is your power: **your damage times 10, plus your health**. It is a quick way to compare yourself with others and with what a dungeon asks for.
+
+## Controls
+
+Everything works with taps and clicks. On a keyboard there are shortcuts too:
+
+<div class="scroll"><table>
+	<thead><tr><th>Key</th><th>What it does</th></tr></thead>
+	<tbody>
+		<tr><td><kbd>Space</kbd></td><td class="wrap">Opens the chest. With an item waiting, it equips it if it is better and sells it if it is not.</td></tr>
+		<tr><td><kbd>Q</kbd></td><td>Uses your first class skill</td></tr>
+		<tr><td><kbd>E</kbd></td><td>Uses your second class skill</td></tr>
+		<tr><td><kbd>R</kbd></td><td>Uses your third class skill</td></tr>
+	</tbody>
+</table></div>
