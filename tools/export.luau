@@ -77,7 +77,7 @@ assert(Stages.reward(Stages.count() - 1).keys == plain.keys)
 -- what opens when
 local opens = {
 	{ Stages.UpgradeUnlock, "Chest upgrades" },
-	{ Stages.ButtonsUnlock, "My Look" },
+	{ Stages.ButtonsUnlock, "The button for offline rewards" },
 	{ Stages.AutoUnlock, "Auto Chest" },
 	{ Shop.ChestStage, "Smith's Chest" },
 }
@@ -568,6 +568,7 @@ do
 	}
 end
 
+out.guide = { gems = Session.GuideGems }
 out.clearly = round((Session.Clearly - 1) * 100)
 out.launch = { ends = Launch.Starts + Launch.Days * 86400, bonuses = {} }
 for _, bonus in Launch.Bonuses do
