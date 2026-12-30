@@ -205,7 +205,7 @@ for _, id in Classes.Order do
 		passives = passives,
 	})
 end
-out.classLevels = { most = Classes.MaxLevel, books = Classes.Books, welcome = Classes.WelcomeBooks, stage = Session.StageExp, costs = {} }
+out.classLevels = { most = Classes.MaxLevel, books = Classes.Books, welcome = Classes.WelcomeBooks, stage = Session.StageExp, reset = Classes.ResetCost, costs = {} }
 for _, level in { 1, 10, 20, 30, 40, 50, 60, 75, 90, 99 } do
 	table.insert(out.classLevels.costs, { level = level, cost = Classes.cost(level), spent = Classes.spent(level) })
 end
@@ -376,7 +376,7 @@ do
 end
 
 -- dungeons
-out.dungeons = { tickets = Dungeons.Tickets, most = Dungeons.MaxLevel, list = {} }
+out.dungeons = { tickets = Dungeons.Tickets, chest = round(Dungeons.ChestChance * 100), most = Dungeons.MaxLevel, list = {} }
 for _, id in Dungeons.Order do
 	local dungeon = Dungeons.List[id]
 	local rewards, powers = {}, {}
