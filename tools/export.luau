@@ -557,23 +557,18 @@ end
 -- offline
 do
 	local function away(best, minutes)
-		local data = fresh({ best = best, lastSeen = 1e9 })
-		local session = Session.new(data, math.random, function()
-			return 0
-		end, 1e9 + minutes * 60)
-		return session.offline
+		return shared("Offline").of(fresh({ best = best, squiresSince = 1e9 }), 1e9 + minutes * 60)
 	end
 	local day, hour = away(1, 1440), away(1, 60)
-	assert(away(1, 4) == nil and away(1, 5) ~= nil)
 	out.offline = {
 		hours = day.minutes / 60,
-		least = 5,
 		keysHour = hour.keys,
 		coinsFirst = hour.coins,
 		coinsLast = away(Stages.count(), 60).coins,
 	}
 end
 
+out.clearly = round((Session.Clearly - 1) * 100)
 out.launch = { ends = Launch.Starts + Launch.Days * 86400, bonuses = {} }
 for _, bonus in Launch.Bonuses do
 	table.insert(out.launch.bonuses, { icon = bonus.icon, words = bonus.words })

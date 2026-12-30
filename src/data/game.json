@@ -872,6 +872,7 @@
       ]
     }
   ],
+  "clearly": 5,
   "duels": {
     "leagues": [
       {
@@ -3391,8 +3392,7 @@
     "coinsFirst": 180,
     "coinsLast": 2880,
     "hours": 8,
-    "keysHour": 60,
-    "least": 5
+    "keysHour": 60
   },
   "opens": [
     {
@@ -5353,7 +5353,7 @@
     "stage": "4-8",
     "welcome": 300
   },
-  "version": "1.0.14",
+  "version": "1.0.15",
   "vip": {
     "bonus": 500,
     "daily": [

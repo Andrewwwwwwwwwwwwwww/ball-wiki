@@ -8,14 +8,13 @@ import Pay from '~/components/Pay.astro';
 import LaunchWeek from '~/components/LaunchWeek.astro';
 import { game, num, rarities } from '~/lib/game';
 
-New days start at midnight UTC. If you only have a few minutes, do these:
+New days start at midnight in New York, which is 9 PM in Los Angeles. If you only have a few minutes, do these:
 
 <div class="lines">
 	<div class="line"><span class="art"><Px art="Gift" size={2.5} /></span><p><b>Daily gift:</b> <Pay gives={game.shop.gift} /> for free, in the Shop under Daily</p></div>
 	<div class="line"><span class="art"><Px art="Medal" size={2.5} /></span><p><b>VIP points</b> for visiting, for everybody. They bring free days of <a href="/vip/">VIP</a>.</p></div>
-	<div class="line"><span class="art"><Px art="Ticket" size={2.5} /></span><p><b>Dungeons:</b> {game.dungeons.tickets} tickets for <a href="/dungeons/">each one</a>. Sweep the ones you do not want to fight.</p></div>
+	<div class="line"><span class="art"><Px art="Ticket" size={2.5} /></span><p><b>Dungeons:</b> {game.dungeons.tickets} tickets for <a href="/dungeons/">each one</a>, and again after 12 hours. Sweep the ones you do not want to fight.</p></div>
 	<div class="line"><span class="art"><Px art="DuelTicket" size={2.5} /></span><p><b>Duels:</b> {game.duels.tickets} tickets for <a href="/pvp/">PvP</a>, your best source of Class Exp.</p></div>
-	<div class="line"><span class="art"><Px art="Hammer" size={2.5} /></span><p><b>Smith's Rush:</b> one is free. For {game.shop.rush.minutes} minutes, Auto opens {game.shop.rush.keys} more chests at a time and items sell for {game.shop.rush.sell}% more.</p></div>
 	<div class="line"><span class="art"><Px art="GuildCoin" size={3} /></span><p><b>Guild:</b> the free gift for the temple, one fight against the Colossus, and the <a href="/guilds/">guild shop</a>.</p></div>
 </div>
 

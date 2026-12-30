@@ -32,7 +32,7 @@ Bought once, yours for good.
 		<tr>
 			<td class="pic"><Px art={pack.sprite} size={2} /></td>
 			<td><b>{pack.name}</b></td>
-			<td class="wrap">{pack.name === '30 days of VIP' ? <>All <a href={path('/vip/')}>VIP</a> perks, and {num(pack.points)} VIP points</> : pack.sprite === 'Hammer' ? `${game.shop.rush.minutes} more minutes of the rush` : <Pay gives={pack.gives} />}</td>
+			<td class="wrap">{pack.name === '30 days of VIP' ? <>All <a href={path('/vip/')}>VIP</a> perks, and {num(pack.points)} VIP points</> : pack.sprite === 'Hammer' ? `For ${game.shop.rush.minutes} minutes, Auto opens ${game.shop.rush.keys} more chests at a time and items sell for ${game.shop.rush.sell}% more` : <Pay gives={pack.gives} />}</td>
 			<td>{limits[pack.limit] ?? 'Any time'}</td>
 			<td class="n">{pack.robux}</td>
 		</tr>
