@@ -75,7 +75,15 @@ Every wave gives **1 key**, also when you fall later in the same stage. This is 
 
 - In Worlds 1 to 5 the coins grow a little with every stage. The table shows the first stage of each world.
 - From 2-15 on, every stage also gives {game.classLevels.stage} Class Exp.
-- A stage pays once. On the way back up from a [checkpoint](/checkpoints/) you only get the keys of the waves.
+
+### Stages you have beaten before
+
+A stage pays in full once. When you beat it again, for example on the way back up from a [checkpoint](/checkpoints/), it gives half the keys of a normal stage, but no coins, gems or Class Exp. Together with its waves that makes:
+
+<div class="scroll tight"><table>
+	<thead><tr><th>World</th><th class="n">1 to 5</th>{game.worlds.slice(5).map((_, index) => <th class="n">{index + 6}</th>)}</tr></thead>
+	<tbody><tr><td>Keys for a stage</td>{game.worlds.slice(4).map((world) => <td class="n">{game.road.waves + world.again.keys}</td>)}</tr></tbody>
+</table></div>
 
 <img class="shot" src="/boss.webp" width="1200" height="675" alt="A boss fight in the arena" />
 

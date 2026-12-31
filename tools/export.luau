@@ -62,6 +62,7 @@ for index, world in Stages.Worlds do
 		twist = Stages.Twists[index] or "",
 		rarity = math.min(index, Items.Drawn),
 		first = gives(Stages.reward(Stages.index(index, 1))),
+		again = { keys = Stages.againKeys(Stages.index(index, 1)) },
 		boss = {
 			name = boss.name,
 			art = boss.art,
@@ -517,6 +518,7 @@ out.race = {
 	shown = Race.Shown,
 	stage = gives(Race.Stage),
 	boss = gives(Race.Boss),
+	again = { keys = math.floor(Race.Stage.keys * Stages.Again) },
 	prizes = {},
 }
 do

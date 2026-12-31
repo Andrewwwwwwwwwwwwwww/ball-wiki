@@ -30,14 +30,14 @@ Everybody who beats at least one new stage in a week gets a prize. The board sho
 
 ## What a stage pays
 
-The **first time** you ever beat a stage pays the most. If you beat it again in a later week, you get a smaller reward, once a week.
+The **first time** you ever beat a stage pays the most. If you beat it again in a later week, you get a smaller reward, once a week. After that it still gives a few keys.
 
 <div class="scroll"><table>
-	<thead><tr><th></th><th>First time ever</th><th>First time this week</th></tr></thead>
+	<thead><tr><th></th><th>First time ever</th><th>First time this week</th><th>After that</th></tr></thead>
 	<tbody>
-		<tr><td><b>Stage 1</b></td><td><Pay gives={game.road.endless} /></td><td><Pay gives={game.race.stage} /></td></tr>
-		<tr><td><b>Stage 10</b>, the first boss</td><td><Pay gives={game.road.endlessBossPays} /></td><td><Pay gives={game.race.boss} /></td></tr>
+		<tr><td><b>Stage 1</b></td><td><Pay gives={game.road.endless} /></td><td><Pay gives={game.race.stage} /></td><td><Pay gives={game.race.again} /></td></tr>
+		<tr><td><b>Stage 10</b>, the first boss</td><td><Pay gives={game.road.endlessBossPays} /></td><td><Pay gives={game.race.boss} /></td><td><Pay gives={game.race.again} /></td></tr>
 	</tbody>
 </table></div>
 
-The coins grow by {num((game.road.endlessBossPays.coins - game.road.endless.coins) / (game.road.endlessBoss - 1))} with every stage. Every wave also gives 1 key, each time.
+The coins grow by {num((game.road.endlessBossPays.coins - game.road.endless.coins) / (game.road.endlessBoss - 1))} with every stage. Every wave also gives 1 key on top, each time.
