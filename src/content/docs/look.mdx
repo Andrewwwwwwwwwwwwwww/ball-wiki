@@ -1,6 +1,6 @@
 ---
 title: My Look
-description: Every color, pattern, face, costume and weapon skin, and how to get them.
+description: Every color, pattern, face, costume, weapon skin and profile picture, and how to get them.
 ---
 
 import Px from '~/components/Px.astro';
@@ -48,6 +48,14 @@ Weapon skins are earned, not bought. They go on whatever weapon you are holding,
 
 <div class="cards">{game.skins.map((skin) => (
 	<div class="tile plain"><span class="art"><Px art={skin.art} size={3} /></span><b>{skin.name}</b><small>{skin.member ? 'For community members' : skin.goal || 'From the start'}</small><small class="soft">{skin.line}</small></div>
+))}</div>
+
+## Profile pictures
+
+Your profile picture is next to your name in the top left corner. Tap it to open the Settings and pick another one. All {game.portraits.length} are free, from the start. Other players see it in duels and in your guild.
+
+<div class="cards small">{game.portraits.map((each) => (
+	<div class="tile plain"><span class="portrait" style={`background:#${each.back}`}><Px art={each.sprite} size={2} /></span><b>{each.name}</b></div>
 ))}</div>
 
 ## For community members

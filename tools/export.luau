@@ -720,6 +720,11 @@ for _, skin in Skins.List do
 end
 fs.writeFile("src/data/skins.json", serde.encode("json", drawings, true) .. "\n")
 
+out.portraits = {}
+for _, portrait in shared("Portraits").List do
+	table.insert(out.portraits, { name = portrait.name, sprite = portrait.fine, back = portrait.back })
+end
+
 out.badges = {}
 for _, badge in shared("Badges").List do
 	if badge.asset ~= 0 then

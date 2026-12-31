@@ -5463,6 +5463,128 @@
       "words": "A second, bigger reward at every step of the road."
     }
   ],
+  "portraits": [
+    {
+      "back": "ffc400",
+      "name": "Sir Rowan",
+      "sprite": "Face01"
+    },
+    {
+      "back": "7cc96a",
+      "name": "Sir Barnaby",
+      "sprite": "Face02"
+    },
+    {
+      "back": "b98be8",
+      "name": "Sir Morrow",
+      "sprite": "Face03"
+    },
+    {
+      "back": "5fb8ea",
+      "name": "Dame Sunny",
+      "sprite": "Face04"
+    },
+    {
+      "back": "ff9cc4",
+      "name": "Dame Rosie",
+      "sprite": "Face05"
+    },
+    {
+      "back": "ff9c3f",
+      "name": "Old Bram",
+      "sprite": "Face06"
+    },
+    {
+      "back": "d9bd8c",
+      "name": "Hush",
+      "sprite": "Face07"
+    },
+    {
+      "back": "8fd0b0",
+      "name": "Wise Wilbur",
+      "sprite": "Face08"
+    },
+    {
+      "back": "c9b4f2",
+      "name": "Queen Maud",
+      "sprite": "Face09"
+    },
+    {
+      "back": "7fb3d9",
+      "name": "Big Ulf",
+      "sprite": "Face10"
+    },
+    {
+      "back": "c5d96a",
+      "name": "Old Meg",
+      "sprite": "Face11"
+    },
+    {
+      "back": "5fc9b8",
+      "name": "King Osric",
+      "sprite": "Face12"
+    },
+    {
+      "back": "ffe08a",
+      "name": "Pip",
+      "sprite": "Face13"
+    },
+    {
+      "back": "e8917f",
+      "name": "Doctor Crow",
+      "sprite": "Face14"
+    },
+    {
+      "back": "a9d8f5",
+      "name": "Wren",
+      "sprite": "Face15"
+    },
+    {
+      "back": "ffb45e",
+      "name": "Iron Tom",
+      "sprite": "Face16"
+    },
+    {
+      "back": "9fd98f",
+      "name": "Princess Lily",
+      "sprite": "Face17"
+    },
+    {
+      "back": "c79be0",
+      "name": "Grub",
+      "sprite": "Face18"
+    },
+    {
+      "back": "e8706a",
+      "name": "Dame Hilda",
+      "sprite": "Face19"
+    },
+    {
+      "back": "f2e3b0",
+      "name": "Brother Ben",
+      "sprite": "Face20"
+    },
+    {
+      "back": "62c4e0",
+      "name": "Captain Finn",
+      "sprite": "Face21"
+    },
+    {
+      "back": "6a74c8",
+      "name": "King Bones",
+      "sprite": "Face22"
+    },
+    {
+      "back": "b5e07a",
+      "name": "Lark",
+      "sprite": "Face23"
+    },
+    {
+      "back": "8fe0d8",
+      "name": "Sparky",
+      "sprite": "Face24"
+    }
+  ],
   "race": {
     "boss": {
       "gems": 5,
@@ -7352,7 +7474,7 @@
     "stage": "4-8",
     "welcome": 300
   },
-  "version": "1.2.2",
+  "version": "1.2.3",
   "vip": {
     "bonus": 500,
     "daily": [

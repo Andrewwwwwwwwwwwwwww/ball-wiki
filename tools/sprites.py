@@ -21,7 +21,7 @@ MORE = (
     "Key Coin Gem FanToken Shard Potion SkillBook ClassExp Feather CrystalBall GuildCoin Scroll Ticket DuelTicket Hourglass "
     "ChestClosed ChestOpen Crown Fist Medal Flag Trophy People Gift Hammer Clock TabLock Tick BadgeStar BadgeHeart RoughStone Seat Pickaxe "
     "CoinBag GuildBanner GuildHall GuildTemple GuildShop GuildCave Tent BossColossus Castle House Oak Pine Bush Cloud Torch Banner "
-    "Ore Dust Errand Anvil Igloo Snowman Volcano SkyDragon1 TabPvP TabClass TabUpgrades TabGuild TabShop TabDungeons Barrel Dummy Target Squire Portrait"
+    "Ore Dust Errand Anvil Igloo Snowman Volcano SkyDragon1 TabPvP TabClass TabUpgrades TabGuild TabShop TabDungeons Barrel Dummy Target Squire"
 ).split()
 
 
