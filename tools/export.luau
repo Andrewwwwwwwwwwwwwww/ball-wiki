@@ -664,6 +664,9 @@ out.looks = {}
 for _, kind in Balls.Kinds do
 	out.looks[kind] = {}
 	for _, option in Balls.Options[kind] do
+		if option.cost == 0 and not option.member and not Balls.owns(fresh(), kind, option) then
+			continue
+		end
 		table.insert(out.looks[kind], {
 			name = option.name,
 			cost = option.cost,

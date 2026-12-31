@@ -1085,7 +1085,7 @@
         {
           "first": "Extra blades swing around you for 3 seconds. Each of them deals 50% of your damage.",
           "icon": "Skill",
-          "last": "Extra blades swing around you for 6 seconds. Each of them deals 100% of your damage.",
+          "last": "Extra blades swing around you for 6 seconds. Each of them deals 70% of your damage.",
           "level": 1,
           "name": "Whirlwind",
           "needs": "melee",
@@ -1109,10 +1109,10 @@
               "values": [
                 "2",
                 "2",
-                "2",
-                "2",
-                "2",
-                "3"
+                "3",
+                "3",
+                "4",
+                "5"
               ]
             },
             {
@@ -1120,15 +1120,15 @@
               "unit": "",
               "values": [
                 "50%",
-                "60%",
-                "70%",
-                "80%",
-                "90%",
-                "100%"
+                "52%",
+                "54%",
+                "56%",
+                "58%",
+                "70%"
               ]
             }
           ],
-          "top": "Every hit makes it last 0.15s longer."
+          "top": "Every hit makes it last up to 0.15s longer."
         },
         {
           "first": "You attack 80% faster for 4 seconds.",
@@ -1164,7 +1164,7 @@
               ]
             }
           ],
-          "top": "You also move 20% faster, and every hit makes it last 0.15s longer."
+          "top": "You also move 20% faster, and every hit makes it last up to 0.15s longer."
         },
         {
           "first": "Your weapon glows for 3 seconds. Its blows deal 180% of your damage instead of 100%.",
@@ -7477,7 +7477,7 @@
     "stage": "4-8",
     "welcome": 300
   },
-  "version": "1.2.4",
+  "version": "1.2.6",
   "vip": {
     "bonus": 500,
     "daily": [
