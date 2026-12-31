@@ -6,7 +6,15 @@ const { name, part } = Astro.props;
 const found = game.classes.find((each) => each.name === name);
 if (!found) throw new Error(`There is no class called ${name}`);
 const weapon: Record<string, string> = { melee: 'Needs a melee weapon', ranged: 'Needs a bow', '': 'Works with any weapon' };
+const looks: Record<string, string> = {
+	Knight: 'A red ball with a plumed helmet, a cape, a shield and a sword',
+	Archer: 'A green ball with a feathered hat and a quiver draws a bow',
+	Rogue: 'A purple ball in a dark hood and a red scarf swings a dagger',
+	Wizard: 'A blue ball with a pointed hat, a spell book and a crystal staff',
+};
 ---
+{part === 'levels' && <div class="class-art"><Px art={found.sprite} size={3} alt={looks[name]} /></div>}
+
 {part === 'levels' && <div class="cards">
 	<div class="tile plain"><span class="art"><Px art={found.art} size={3} /></span><b>{weapon[found.needs]}</b><small>for the skills</small></div>
 	<div class="tile plain"><span class="art"><Px art="Fist" size={4} /></span><b>+{found.damage} damage</b><small>with every class level</small></div>

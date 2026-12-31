@@ -39,6 +39,7 @@ export default defineConfig({
 					items: [
 						{ label: 'Worlds and bosses', slug: 'worlds' },
 						{ label: 'Checkpoints', slug: 'checkpoints' },
+						{ label: 'Crowns', slug: 'crowns' },
 						{ label: 'The Journey', slug: 'journey' },
 						{ label: 'Badges', slug: 'badges' },
 					],
@@ -63,6 +64,7 @@ export default defineConfig({
 						{ label: 'Gem Stones', slug: 'gems' },
 						{ label: 'Research', slug: 'research' },
 						{ label: 'Wings', slug: 'wings' },
+						{ label: 'The Forge', slug: 'forge' },
 					],
 				},
 				{
@@ -70,6 +72,8 @@ export default defineConfig({
 					items: [
 						{ label: 'Every day', slug: 'daily' },
 						{ label: 'Dungeons', slug: 'dungeons' },
+						{ label: 'The Endless Race', slug: 'race' },
+						{ label: 'Boss Rush and relics', slug: 'bossrush' },
 						{ label: 'PvP and leagues', slug: 'pvp' },
 						{ label: 'Guilds', slug: 'guilds' },
 						{ label: 'Guild wars', slug: 'wars' },

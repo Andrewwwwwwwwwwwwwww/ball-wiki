@@ -7,6 +7,10 @@
   16,
   16
  ],
+ "Amulet10": [
+  16,
+  17
+ ],
  "Amulet2": [
   16,
   16
@@ -19,9 +23,33 @@
   16,
   17
  ],
+ "Amulet6": [
+  16,
+  17
+ ],
+ "Amulet7": [
+  16,
+  17
+ ],
+ "Amulet8": [
+  16,
+  17
+ ],
+ "Amulet9": [
+  16,
+  17
+ ],
+ "Anvil": [
+  16,
+  13
+ ],
  "Armor1": [
   16,
   15
+ ],
+ "Armor10": [
+  16,
+  17
  ],
  "Armor2": [
   16,
@@ -36,6 +64,22 @@
   16
  ],
  "Armor5": [
+  16,
+  16
+ ],
+ "Armor6": [
+  16,
+  16
+ ],
+ "Armor7": [
+  16,
+  16
+ ],
+ "Armor8": [
+  16,
+  17
+ ],
+ "Armor9": [
   16,
   16
  ],
@@ -67,6 +111,10 @@
   16,
   13
  ],
+ "Belt10": [
+  19,
+  10
+ ],
  "Belt2": [
   19,
   9
@@ -79,6 +127,22 @@
   19,
   11
  ],
+ "Belt6": [
+  19,
+  11
+ ],
+ "Belt7": [
+  19,
+  11
+ ],
+ "Belt8": [
+  19,
+  11
+ ],
+ "Belt9": [
+  19,
+  10
+ ],
  "Boots": [
   16,
   16
@@ -86,6 +150,10 @@
  "Boots1": [
   16,
   12
+ ],
+ "Boots10": [
+  16,
+  14
  ],
  "Boots2": [
   16,
@@ -99,11 +167,51 @@
   16,
   14
  ],
+ "Boots6": [
+  16,
+  14
+ ],
+ "Boots7": [
+  16,
+  14
+ ],
+ "Boots8": [
+  16,
+  14
+ ],
+ "Boots9": [
+  16,
+  14
+ ],
+ "BossBones": [
+  38,
+  39
+ ],
  "BossColossus": [
   41,
   36
  ],
+ "BossCrab": [
+  38,
+  39
+ ],
  "BossDragon": [
+  38,
+  39
+ ],
+ "BossEclipse": [
+  38,
+  39
+ ],
+ "BossGhost": [
+  38,
+  39
+ ],
+ "BossGolem": [
+  38,
+  39
+ ],
+ "BossGriffin": [
   38,
   39
  ],
@@ -111,11 +219,31 @@
   38,
   39
  ],
+ "BossKraken": [
+  38,
+  39
+ ],
  "BossPumpkin": [
   38,
   39
  ],
+ "BossScarab": [
+  38,
+  39
+ ],
+ "BossSlime": [
+  38,
+  39
+ ],
+ "BossSpider": [
+  38,
+  39
+ ],
  "BossTroll": [
+  38,
+  39
+ ],
+ "BossWorm": [
   38,
   39
  ],
@@ -139,9 +267,25 @@
   24,
   20
  ],
+ "ClassArcher": [
+  112,
+  62
+ ],
  "ClassExp": [
   12,
   13
+ ],
+ "ClassKnight": [
+  112,
+  62
+ ],
+ "ClassRogue": [
+  112,
+  62
+ ],
+ "ClassWizard": [
+  112,
+  62
  ],
  "Clock": [
   11,
@@ -151,6 +295,10 @@
   28,
   11
  ],
+ "CloudBow": [
+  12,
+  22
+ ],
  "Coin": [
   10,
   10
@@ -158,6 +306,18 @@
  "CoinBag": [
   15,
   15
+ ],
+ "CostumeFrog": [
+  28,
+  28
+ ],
+ "CostumeKing": [
+  28,
+  28
+ ],
+ "CostumeMimic": [
+  28,
+  28
  ],
  "Crate": [
   16,
@@ -167,21 +327,25 @@
   14,
   10
  ],
+ "CrownOne": [
+  16,
+  9
+ ],
+ "CrownThree": [
+  16,
+  11
+ ],
+ "CrownTwo": [
+  16,
+  10
+ ],
  "CrystalBall": [
   13,
   14
  ],
- "Cudgel": [
-  22,
-  8
- ],
  "Dagger": [
   17,
   8
- ],
- "Dragonfang": [
-  27,
-  11
  ],
  "DuelTicket": [
   17,
@@ -191,9 +355,21 @@
   21,
   24
  ],
- "EmberMaul": [
-  23,
-  14
+ "DuneBow": [
+  12,
+  22
+ ],
+ "Dust": [
+  14,
+  12
+ ],
+ "DwarfCrossbow": [
+  10,
+  19
+ ],
+ "Errand": [
+  16,
+  15
  ],
  "FaceAngry": [
   14,
@@ -339,6 +515,10 @@
   15,
   14
  ],
+ "Gloves10": [
+  16,
+  16
+ ],
  "Gloves2": [
   16,
   16
@@ -348,6 +528,22 @@
   16
  ],
  "Gloves5": [
+  16,
+  16
+ ],
+ "Gloves6": [
+  16,
+  16
+ ],
+ "Gloves7": [
+  16,
+  16
+ ],
+ "Gloves8": [
+  16,
+  16
+ ],
+ "Gloves9": [
   16,
   16
  ],
@@ -387,6 +583,10 @@
   16,
   12
  ],
+ "Helmet10": [
+  18,
+  17
+ ],
  "Helmet2": [
   16,
   13
@@ -396,6 +596,22 @@
   16
  ],
  "Helmet5": [
+  16,
+  16
+ ],
+ "Helmet6": [
+  16,
+  16
+ ],
+ "Helmet7": [
+  16,
+  17
+ ],
+ "Helmet8": [
+  14,
+  17
+ ],
+ "Helmet9": [
   16,
   16
  ],
@@ -411,21 +627,101 @@
   10,
   22
  ],
+ "IconAnchorMaul": [
+  20,
+  20
+ ],
+ "IconBoneFlail": [
+  20,
+  19
+ ],
+ "IconCrystalPick": [
+  14,
+  14
+ ],
+ "IconCudgel": [
+  17,
+  17
+ ],
+ "IconDagger": [
+  13,
+  13
+ ],
+ "IconDawnBlade": [
+  20,
+  21
+ ],
+ "IconDragonfang": [
+  20,
+  19
+ ],
+ "IconEmberMaul": [
+  20,
+  21
+ ],
+ "IconGraveScythe": [
+  18,
+  21
+ ],
+ "IconIronMace": [
+  19,
+  19
+ ],
+ "IconKingLance": [
+  20,
+  21
+ ],
+ "IconKnightBlade": [
+  20,
+  20
+ ],
+ "IconMilitiaSword": [
+  18,
+  18
+ ],
+ "IconPitchfork": [
+  20,
+  20
+ ],
+ "IconRoyalAxe": [
+  19,
+  19
+ ],
+ "IconRuneHammer": [
+  20,
+  20
+ ],
+ "IconScarabMace": [
+  20,
+  20
+ ],
+ "IconSkyLance": [
+  20,
+  20
+ ],
+ "IconStaff": [
+  18,
+  18
+ ],
+ "IconSunBlade": [
+  19,
+  19
+ ],
+ "IconTideTrident": [
+  21,
+  21
+ ],
+ "IconWoodAxe": [
+  20,
+  17
+ ],
  "Igloo": [
   36,
   30
  ],
- "IronMace": [
-  24,
-  10
- ],
  "Key": [
   12,
   12
- ],
- "KingLance": [
-  28,
-  10
  ],
  "KnightBlade": [
   26,
@@ -439,13 +735,13 @@
   14,
   16
  ],
- "MilitiaSword": [
-  23,
-  9
- ],
  "Oak": [
   24,
   28
+ ],
+ "Ore": [
+  16,
+  12
  ],
  "PatCamo": [
   14,
@@ -511,10 +807,6 @@
   16,
   26
  ],
- "Pitchfork": [
-  23,
-  10
- ],
  "Portrait": [
   20,
   20
@@ -527,6 +819,46 @@
   11,
   22
  ],
+ "RelicBeetle": [
+  16,
+  14
+ ],
+ "RelicCandle": [
+  14,
+  17
+ ],
+ "RelicCap": [
+  16,
+  13
+ ],
+ "RelicEclipse": [
+  16,
+  15
+ ],
+ "RelicEye": [
+  18,
+  15
+ ],
+ "RelicFang": [
+  14,
+  15
+ ],
+ "RelicGeode": [
+  18,
+  14
+ ],
+ "RelicHeart": [
+  18,
+  15
+ ],
+ "RelicLantern": [
+  16,
+  14
+ ],
+ "RelicVisor": [
+  16,
+  15
+ ],
  "Ring": [
   16,
   16
@@ -534,6 +866,10 @@
  "Ring1": [
   16,
   14
+ ],
+ "Ring10": [
+  16,
+  17
  ],
  "Ring2": [
   16,
@@ -547,13 +883,25 @@
   16,
   17
  ],
+ "Ring6": [
+  16,
+  15
+ ],
+ "Ring7": [
+  16,
+  16
+ ],
+ "Ring8": [
+  16,
+  16
+ ],
+ "Ring9": [
+  16,
+  16
+ ],
  "RoughStone": [
   18,
   16
- ],
- "RoyalAxe": [
-  23,
-  14
  ],
  "Scroll": [
   14,
@@ -566,6 +914,10 @@
  "Shard": [
   15,
   12
+ ],
+ "SirenBow": [
+  12,
+  22
  ],
  "Skill": [
   16,
@@ -596,8 +948,8 @@
   17
  ],
  "SkillOrb": [
-  15,
-  13
+  17,
+  17
  ],
  "SkillPoison": [
   17,
@@ -755,9 +1107,9 @@
   22,
   18
  ],
- "WoodAxe": [
-  23,
-  10
+ "WraithBow": [
+  12,
+  22
  ],
  "YewBow": [
   10,
@@ -807,9 +1159,21 @@
   15,
   15
  ],
+ "skin-Blizzard": [
+  27,
+  18
+ ],
+ "skin-Crystal": [
+  26,
+  22
+ ],
  "skin-Dragonglass": [
   26,
   11
+ ],
+ "skin-Eclipse": [
+  26,
+  19
  ],
  "skin-Ember": [
   26,
@@ -823,9 +1187,21 @@
   26,
   11
  ],
+ "skin-Ghost": [
+  28,
+  21
+ ],
  "skin-Golden": [
   26,
   11
+ ],
+ "skin-Harvest": [
+  29,
+  19
+ ],
+ "skin-Inferno": [
+  28,
+  19
  ],
  "skin-Plain": [
   26,
@@ -842,5 +1218,13 @@
  "skin-Shadow": [
   26,
   11
+ ],
+ "skin-Sunfire": [
+  26,
+  21
+ ],
+ "skin-Tide": [
+  27,
+  16
  ]
 }

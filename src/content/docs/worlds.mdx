@@ -1,51 +1,84 @@
 ---
 title: Worlds and bosses
-description: The five worlds, their bosses, what stages pay, and the Endless Road behind them.
+description: All ten worlds, their bosses, what makes the later ones special, and what stages pay.
 ---
 
 import Px from '~/components/Px.astro';
 import Pay from '~/components/Pay.astro';
-import { game, num } from '~/lib/game';
+import { game, num, short } from '~/lib/game';
 
-The road has {game.road.stages} stages in five worlds. Every stage has {game.road.waves} waves, and at the end of each world a boss waits in the last wave.
+export const twists = {
+	bubble: ['Bubbles', 'Enemies start inside a bubble. It takes the first 3 hits, however hard they are.'],
+	heat: ['Heat', 'You heal 35% less.'],
+	split: ['Splinters', 'A beaten enemy bursts into two small ones with 40% of its health each.'],
+	rise: ['Second life', 'Every enemy gets up once more, with 60% of its health.'],
+	guard: ['Royal guards', 'Every enemy has a class and uses its first skill.'],
+};
+export const tricks = {
+	bubble: 'Start with 8 bubbles. Every 9 seconds they are back to 6, and a small helper comes along.',
+	heat: 'Every 9 seconds they take only a quarter of your damage, for 3 seconds.',
+	split: 'Throw off two splinters every 10 seconds.',
+	rise: 'Call a skeleton every 8 seconds.',
+	guard: 'Fight with a class and all three of its skills.',
+};
+export const late = game.worlds.map((world, index) => ({ ...world, number: index + 1 })).filter((world) => world.twist);
+
+The road has {game.road.stages} stages in ten worlds. Every stage has {game.road.waves} waves, and at the end of each world a boss waits in the last wave. Worlds with 30 stages have a second boss halfway, at stage {game.road.middle}.
 
 <div class="cards">{game.worlds.map((world, index) => (
 	<div class="tile plain">
-		<span class="art"><Px art={world.art} size={2} alt={world.boss} /></span>
-		<b>{world.boss}</b>
+		<span class="art"><Px art={world.boss.art} size={2} alt={world.boss.name} /></span>
+		<b>{world.boss.name}</b>
 		<small>World {index + 1}: {world.name}</small>
-		<small>at {world.at}, {num(world.bossHp)} health</small>
+		<small>at {world.boss.at}, {short(world.boss.hp)} health</small>
 	</div>
 ))}</div>
 
+The letters are the same as in the game: m is a million, b is a billion.
+
+## The bosses halfway
+
+<div class="cards">{game.worlds.filter((world) => world.middle).map((world) => (
+	<div class="tile plain">
+		<span class="art"><Px art={world.middle.art} size={2} alt={world.middle.name} /></span>
+		<b>{world.middle.name}</b>
+		<small>at {world.middle.at}</small>
+		<small>{short(world.middle.hp)} health</small>
+	</div>
+))}</div>
+
+They are weaker than the boss at the end of the same world.
+
+## What is special about Worlds 6 to 10
+
+Each of these worlds has a rule of its own, and both of its bosses have a trick.
+
 <div class="scroll"><table>
-	<thead><tr><th>World</th><th>Name</th><th class="n">Stages</th><th>Boss</th><th>The boss stage pays</th></tr></thead>
-	<tbody>{game.worlds.map((world, index) => (
-		<tr><td><b>{index + 1}</b></td><td>{world.name}</td><td class="n">{world.stages}</td><td>{world.boss}</td><td><Pay gives={{ keys: world.keys, coins: world.coins }} /></td></tr>
+	<thead><tr><th>World</th><th>Its rule</th><th>Its bosses</th></tr></thead>
+	<tbody>{late.map((world) => (
+		<tr><td><b>{world.number}. {world.name}</b></td><td class="wrap"><b>{twists[world.twist][0]}.</b> {twists[world.twist][1]}</td><td class="wrap">{tricks[world.twist]}</td></tr>
 	))}</tbody>
 </table></div>
 
+The first time you beat the final boss of Worlds 6 to 10, it drops a piece of that world's [gear](/gear/). It is for the slot that needs it the most. If it is not better than what you wear, it is sold.
+
 ## What a stage pays
 
-- Every wave gives **1 key**, also when you fall later in the same stage.
-- Finishing a stage gives **{game.road.keys} keys** on top, and coins: {game.road.firstCoins} at 1-1, a little more with every stage, up to {game.road.lastCoins} at 5-19.
-- A boss stage gives **{game.road.bossKeys} keys** instead.
-- From 2-15 on, every stage also gives {game.classLevels.stage} Class Exp.
+Every wave gives **1 key**, also when you fall later in the same stage. This is what comes on top for finishing it:
 
-A stage pays once. On the way back up from a [checkpoint](/checkpoints/) you only get the keys of the waves.
+<div class="scroll"><table>
+	<thead><tr><th>World</th><th>A normal stage</th><th>The boss halfway</th><th>The final boss</th></tr></thead>
+	<tbody>{game.worlds.map((world, index) => (
+		<tr><td><b>{index + 1}</b></td><td><Pay gives={world.first} /></td><td>{world.middle ? <Pay gives={world.middle.gives} /> : '-'}</td><td><Pay gives={world.boss.gives} /></td></tr>
+	))}</tbody>
+</table></div>
+
+- In Worlds 1 to 5 the coins grow a little with every stage. The table shows the first stage of each world.
+- From 2-15 on, every stage also gives {game.classLevels.stage} Class Exp.
+- A stage pays once. On the way back up from a [checkpoint](/checkpoints/) you only get the keys of the waves.
 
 <img class="shot" src="/boss.webp" width="1200" height="675" alt="A boss fight in the arena" />
 
-## The Endless Road
+## And then?
 
-Whoever beats Emberjaw at 5-20 walks on along the Endless Road. It never ends, and every stage is a bit harder than the one before. A boss waits at every tenth stage, and the look of the world changes behind it.
-
-<div class="scroll"><table>
-	<thead><tr><th>Stage</th><th>Pays</th></tr></thead>
-	<tbody>
-		<tr><td>Endless 1</td><td><Pay gives={game.road.endless} /></td></tr>
-		<tr><td>Endless 10, the first boss</td><td><Pay gives={game.road.endlessBossPays} /></td></tr>
-	</tbody>
-</table></div>
-
-The coins grow by {num((game.road.endlessBossPays.coins - game.road.endless.coins) / (game.road.endlessBoss - 1))} with every stage.
+Whoever beats King Eclipse at 10-30 wins a [crown](/crowns/), and the road starts over. The [Endless Race](/race/) is a road of its own and opens much earlier, at {game.road.endlessAt}.

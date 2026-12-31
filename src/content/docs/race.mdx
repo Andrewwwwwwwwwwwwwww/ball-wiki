@@ -1,0 +1,43 @@
+---
+title: The Endless Race
+description: The road that never ends, with a new race every week. How it works and what it pays.
+---
+
+import Pay from '~/components/Pay.astro';
+import { game, num } from '~/lib/game';
+
+The Endless Road never ends, and every week there is a new race on it. It opens at **{game.road.endlessAt}** and has its own card on the Dungeons page. It needs no tickets.
+
+## How it works
+
+- Every stage is a bit harder than the one before. A boss waits at every tenth stage, and the look of the world changes behind it.
+- The special rules of Worlds 6 to 10 do not count here.
+- When you fall, the run is over. You start the next one at your last checkpoint: every fifth stage, and right behind every boss.
+- You can try as often as you like.
+
+A race lasts one week and ends together with the PvP season, on **Sunday at 9 PM in Los Angeles**, which is midnight in New York. In the next race you start at about **{game.race.keep}%** of the stage you reached. Your best stage ever stays on the card.
+
+## Prizes
+
+Everybody who beats at least one new stage in a week gets a prize. The board shows the best {game.race.shown}. When the race is over, your prize waits on the Dungeons page.
+
+<div class="scroll"><table>
+	<thead><tr><th>Place</th><th>What you get</th></tr></thead>
+	<tbody>{game.race.prizes.map((prize) => (
+		<tr><td><b>{prize.to === 0 ? 'Everybody else' : prize.from === prize.to ? prize.to : `${prize.from} to ${prize.to}`}</b></td><td><Pay gives={prize.gives} /></td></tr>
+	))}</tbody>
+</table></div>
+
+## What a stage pays
+
+The **first time** you ever beat a stage pays the most. If you beat it again in a later week, you get a smaller reward, once a week.
+
+<div class="scroll"><table>
+	<thead><tr><th></th><th>First time ever</th><th>First time this week</th></tr></thead>
+	<tbody>
+		<tr><td><b>Stage 1</b></td><td><Pay gives={game.road.endless} /></td><td><Pay gives={game.race.stage} /></td></tr>
+		<tr><td><b>Stage 10</b>, the first boss</td><td><Pay gives={game.road.endlessBossPays} /></td><td><Pay gives={game.race.boss} /></td></tr>
+	</tbody>
+</table></div>
+
+The coins grow by {num((game.road.endlessBossPays.coins - game.road.endless.coins) / (game.road.endlessBoss - 1))} with every stage. Every wave also gives 1 key, each time.

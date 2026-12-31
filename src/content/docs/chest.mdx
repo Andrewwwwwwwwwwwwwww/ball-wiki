@@ -4,25 +4,37 @@ description: What is in the chest at every level, what upgrades cost, and how Au
 ---
 
 import Px from '~/components/Px.astro';
-import { game, num, percent, time, rarities } from '~/lib/game';
+import { game, num, percent, short, time, rarities } from '~/lib/game';
 
-Every item comes out of your chest, and one key opens it once. The higher the level of the chest, the better the items.
+export const parts = [['Levels 1 to 15', 1, 15], ['Levels 16 to 25', 16, 25], ['Levels 26 to 35', 26, 35], ['With a crown', 36, 47]].map(([title, from, to]) => {
+	const levels = game.chest.slice(from - 1, to).map((each, index) => ({ ...each, level: from + index }));
+	return { title, levels, shown: rarities.map((_, index) => index).filter((index) => levels.some((each) => each.odds[index] > 0)) };
+});
+
+Every item comes out of your chest, and one key opens it once. The higher the level of the chest, the better the items. The highest level is {game.chestTop}, and every [crown](/crowns/) opens four more.
 
 ## Chances at every level
 
-<div class="scroll"><table>
-	<thead><tr><th>Level</th>{rarities.map((name) => <th class="n">{name}</th>)}</tr></thead>
-	<tbody>{game.chest.map((each, index) => <tr><td><b>{index + 1}</b></td>{each.odds.map((chance) => <td class="n">{percent(chance)}</td>)}</tr>)}</tbody>
-</table></div>
+{parts.map((part) => (
+	<>
+		<h3 id={part.title.toLowerCase().replace(/ /g, '-')}>{part.title}</h3>
+		<div class="scroll tight"><table>
+			<thead><tr><th>Level</th>{part.shown.map((index) => <th class="n">{rarities[index]}</th>)}</tr></thead>
+			<tbody>{part.levels.map((each) => <tr><td><b>{each.level}</b></td>{part.shown.map((index) => <td class="n">{percent(each.odds[index])}</td>)}</tr>)}</tbody>
+		</table></div>
+	</>
+))}
+
+Crown I opens levels 36 to 39, Crown II opens 40 to 43, and Crown III opens 44 to 47.
 
 ## What the upgrades cost
 
 <div class="scroll"><table>
 	<thead><tr><th>To level</th><th class="n">Coins</th><th class="n">Time</th></tr></thead>
-	<tbody>{game.chest.slice(1).map((each, index) => <tr><td><b>{index + 2}</b></td><td class="n">{num(each.cost)}</td><td class="n">{time(each.minutes)}</td></tr>)}</tbody>
+	<tbody>{game.chest.slice(1).map((each, index) => <tr><td><b>{index + 2}</b></td><td class="n">{short(each.cost)}</td><td class="n">{time(each.minutes)}</td></tr>)}</tbody>
 </table></div>
 
-Upgrades start at stage **1-2** and keep running while you are away. You can skip the wait with gems: about {game.skip.minute} gem for the last minute and {game.skip.hour} gems for an hour. [Research](/research/) and [VIP](/vip/) make upgrades faster, and research also makes them cheaper.
+m is a million, b is a billion. Upgrades start at stage **1-2** and keep running while you are away. You can skip the wait with gems: about {game.skip.minute} gem for the last minute and {game.skip.hour} gems for an hour. [Research](/research/) and [VIP](/vip/) make upgrades faster, and research also makes them cheaper.
 
 ## Auto Chest
 
@@ -37,7 +49,7 @@ Auto stops when you run out of keys. With the [Auto Equip pass](/passes/) it put
 
 ### Keys per open
 
-Auto can open several items at once, and each one costs a key. If one of them is worth keeping it stops there, so the other keys are not lost.
+Auto can open several items at once, and each one costs a key. If one of them is worth keeping it stops there, so the other keys are not lost. If Auto has to keep nearly every item, they open one by one.
 
 <div class="scroll"><table>
 	<thead><tr><th>Where it comes from</th><th class="n">Keys per open</th></tr></thead>
@@ -45,6 +57,7 @@ Auto can open several items at once, and each one costs a key. If one of them is
 		<tr><td>From the start</td><td class="n">1</td></tr>
 		<tr><td>Reach 3-1</td><td class="n">+1</td></tr>
 		<tr><td>Reach 5-1</td><td class="n">+1</td></tr>
+		<tr><td>Reach 7-1</td><td class="n">+1</td></tr>
 		<tr><td><a href="/research/">Research</a>, once per tier</td><td class="n">up to +{game.research.tiers}</td></tr>
 		<tr><td><a href="/guilds/">Guild</a> levels 1, 5 and 10</td><td class="n">up to +3</td></tr>
 		<tr><td><a href="/vip/">VIP</a></td><td class="n">+2 to +6</td></tr>

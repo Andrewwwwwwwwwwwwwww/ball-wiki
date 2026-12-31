@@ -21,7 +21,7 @@ MORE = (
     "Key Coin Gem FanToken Shard Potion SkillBook ClassExp Feather CrystalBall GuildCoin Scroll Ticket DuelTicket Hourglass "
     "ChestClosed ChestOpen Crown Fist Medal Flag Trophy People Gift Hammer Clock TabLock Tick BadgeStar BadgeHeart RoughStone Seat Pickaxe "
     "CoinBag GuildBanner GuildHall GuildTemple GuildShop GuildCave Tent BossColossus Castle House Oak Pine Bush Cloud Torch Banner "
-    "Igloo Snowman Volcano SkyDragon1 TabPvP TabClass TabUpgrades TabGuild TabShop TabDungeons Barrel Dummy Target Squire Portrait"
+    "Ore Dust Errand Anvil Igloo Snowman Volcano SkyDragon1 TabPvP TabClass TabUpgrades TabGuild TabShop TabDungeons Barrel Dummy Target Squire Portrait"
 ).split()
 
 
@@ -52,6 +52,7 @@ def png(path, rows, swap=None, shade=None, rarity=3):
 
 names = set(MORE)
 rarity = {item["art"]: item["rarity"] for slot in data["gear"] for item in slot["items"]}
+rarity |= {each["sprite"]: 1 for each in data["classes"]}
 swaps = {}
 
 
@@ -69,12 +70,15 @@ def collect(value):
 collect(data)
 for gem in data["gems"]["kinds"]:
     swaps[gem["art"]] = (gem["shape"], gem["swap"], None)
-for skin in data["skins"]:
-    swaps[skin["art"]] = ("KnightBlade", dict(skin["swap"] or {}), None)
+for name, skin in json.loads((ROOT / "src/data/skins.json").read_text(encoding="utf-8")).items():
+    art[name] = skin["rows"]
+    swaps[name] = (name, skin["colors"], None)
 SHADE = {"K": 0.74, "0": 0.5, "8": 0.4, "G": 0.15, "O": 0.15, "X": 0.15, "Y": 0.15, "N": 0.15}
 for kind, options in data["looks"].items():
     for option in options:
-        if option["art"] and kind != "face":
+        if kind == "costume" and option["art"]:
+            swaps[option["art"]] = (option["art"], option["swap"], None)
+        elif option["art"] and kind != "face":
             swaps[option["art"]] = (option["art"], {"K": "000000", "0": "000000"} if kind == "pattern" else {}, SHADE)
 
 shutil.rmtree(OUT, ignore_errors=True)

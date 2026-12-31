@@ -63,6 +63,14 @@
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0
       ]
     },
@@ -72,6 +80,14 @@
       "odds": [
         96,
         4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0
@@ -85,6 +101,14 @@
         10,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0
       ]
     },
@@ -95,6 +119,14 @@
         80,
         19.5,
         0.5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0
       ]
@@ -107,6 +139,14 @@
         32,
         2,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0
       ]
     },
@@ -117,6 +157,14 @@
         48,
         46,
         6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0
       ]
@@ -129,6 +177,14 @@
         57,
         12.8,
         0.2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0
       ]
     },
@@ -140,6 +196,14 @@
         60,
         24,
         1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0
       ]
     },
@@ -151,6 +215,14 @@
         52,
         39.5,
         3.5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0
       ]
     },
@@ -162,7 +234,15 @@
         40,
         51,
         8.95,
-        0.05
+        0.05,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
       ]
     },
     {
@@ -173,7 +253,15 @@
         28,
         56,
         15.85,
-        0.15
+        0.15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
       ]
     },
     {
@@ -184,7 +272,15 @@
         18,
         57.6,
         24,
-        0.4
+        0.4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
       ]
     },
     {
@@ -195,32 +291,665 @@
         10,
         55,
         34,
-        1
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
       ]
     },
     {
-      "cost": 1500000,
+      "cost": 900000,
       "minutes": 720,
       "odds": [
         0,
         5,
         48,
         45,
-        2
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
       ]
     },
     {
-      "cost": 3000000,
+      "cost": 1200000,
       "minutes": 900,
       "odds": [
         0,
         0,
         41,
         55,
-        4
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 1500000,
+      "minutes": 960,
+      "odds": [
+        0,
+        0,
+        30,
+        60,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 1900000,
+      "minutes": 1020,
+      "odds": [
+        0,
+        0,
+        20,
+        60,
+        19.9,
+        0.1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 2500000,
+      "minutes": 1080,
+      "odds": [
+        0,
+        0,
+        10,
+        55,
+        34.5,
+        0.5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 3400000,
+      "minutes": 1140,
+      "odds": [
+        0,
+        0,
+        0,
+        46,
+        52,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 5000000,
+      "minutes": 1200,
+      "odds": [
+        0,
+        0,
+        0,
+        32,
+        62,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 7000000,
+      "minutes": 1260,
+      "odds": [
+        0,
+        0,
+        0,
+        20,
+        65,
+        14.9,
+        0.1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 10000000,
+      "minutes": 1320,
+      "odds": [
+        0,
+        0,
+        0,
+        8,
+        62,
+        29.5,
+        0.5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 14000000,
+      "minutes": 1380,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        50,
+        48,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 20000000,
+      "minutes": 1440,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        30,
+        63.9,
+        6,
+        0.1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 28000000,
+      "minutes": 1500,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        12,
+        70,
+        17.5,
+        0.5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 42000000,
+      "minutes": 1560,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        58,
+        40,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 65000000,
+      "minutes": 1620,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        35,
+        58.9,
+        6,
+        0.1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 95000000,
+      "minutes": 1680,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        70,
+        17.5,
+        0.5,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 145000000,
+      "minutes": 1740,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        55,
+        43,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 230000000,
+      "minutes": 1800,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        30,
+        63.9,
+        6,
+        0.1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 340000000,
+      "minutes": 1860,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        72,
+        17.5,
+        0.5,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 500000000,
+      "minutes": 1920,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        58,
+        40,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 750000000,
+      "minutes": 1980,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        35,
+        59,
+        6,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 1100000000,
+      "minutes": 2040,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        75,
+        15,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 1600000000,
+      "minutes": 2100,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        65,
+        35,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 2300000000,
+      "minutes": 2160,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        40,
+        59.5,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 3200000000,
+      "minutes": 2160,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        86,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 4500000000,
+      "minutes": 2160,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        94,
+        6,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 6400000000,
+      "minutes": 2160,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        82.5,
+        17.5,
+        0,
+        0
+      ]
+    },
+    {
+      "cost": 9500000000,
+      "minutes": 2160,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        58,
+        41.5,
+        0.5,
+        0
+      ]
+    },
+    {
+      "cost": 14000000000,
+      "minutes": 2160,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        30,
+        68,
+        2,
+        0
+      ]
+    },
+    {
+      "cost": 20000000000,
+      "minutes": 2160,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        94,
+        6,
+        0
+      ]
+    },
+    {
+      "cost": 28000000000,
+      "minutes": 2160,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        82.5,
+        17.5,
+        0
+      ]
+    },
+    {
+      "cost": 42000000000,
+      "minutes": 2160,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        58,
+        41.5,
+        0.5
+      ]
+    },
+    {
+      "cost": 62000000000,
+      "minutes": 2160,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        30,
+        68,
+        2
+      ]
+    },
+    {
+      "cost": 90000000000,
+      "minutes": 2160,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        94,
+        6
+      ]
+    },
+    {
+      "cost": 130000000000,
+      "minutes": 2160,
+      "odds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        82.5,
+        17.5
       ]
     }
   ],
+  "chestTop": 35,
   "classLevels": {
     "books": [
       10,
@@ -279,16 +1008,43 @@
         "cost": 14560,
         "level": 99,
         "spent": 523130
+      },
+      {
+        "cost": 17340,
+        "level": 109,
+        "spent": 681040
+      },
+      {
+        "cost": 20350,
+        "level": 119,
+        "spent": 867780
+      },
+      {
+        "cost": 23600,
+        "level": 129,
+        "spent": 1085690
+      },
+      {
+        "cost": 27090,
+        "level": 139,
+        "spent": 1337220
+      },
+      {
+        "cost": 30820,
+        "level": 149,
+        "spent": 1624750
       }
     ],
     "most": 100,
     "reset": 10,
     "stage": 40,
-    "welcome": 10
+    "top": 150,
+    "welcome": 10,
+    "world": 10
   },
   "classes": [
     {
-      "art": "KnightBlade",
+      "art": "IconKnightBlade",
       "damage": 6,
       "health": 240,
       "name": "Knight",
@@ -327,9 +1083,9 @@
       ],
       "skills": [
         {
-          "first": "Extra blades swing around you for 3s.",
+          "first": "Extra blades swing around you for 3 seconds. Each of them deals 50% of your damage.",
           "icon": "Skill",
-          "last": "Extra blades swing around you for 6s.",
+          "last": "Extra blades swing around you for 6 seconds. Each of them deals 100% of your damage.",
           "level": 1,
           "name": "Whirlwind",
           "needs": "melee",
@@ -360,24 +1116,24 @@
               ]
             },
             {
-              "name": "Damage of an extra blade",
-              "unit": "%",
+              "name": "Damage per blade",
+              "unit": "",
               "values": [
-                "50",
-                "60",
-                "70",
-                "80",
-                "90",
-                "100"
+                "50%",
+                "60%",
+                "70%",
+                "80%",
+                "90%",
+                "100%"
               ]
             }
           ],
           "top": "Every hit makes it last 0.15s longer."
         },
         {
-          "first": "You attack 80% faster for 4s.",
+          "first": "You attack 80% faster for 4 seconds.",
           "icon": "SkillFury",
-          "last": "You attack 160% faster for 6s.",
+          "last": "You attack 160% faster for 6 seconds.",
           "level": 20,
           "name": "Battle Fury",
           "needs": "melee",
@@ -396,7 +1152,7 @@
               ]
             },
             {
-              "name": "Attack speed",
+              "name": "More attack speed",
               "unit": "%",
               "values": [
                 "80",
@@ -411,9 +1167,9 @@
           "top": "You also move 20% faster, and every hit makes it last 0.15s longer."
         },
         {
-          "first": "Your weapon glows and deals 80% more damage for 3s.",
+          "first": "Your weapon glows for 3 seconds. Its blows deal 180% of your damage instead of 100%.",
           "icon": "SkillHoly",
-          "last": "Your weapon glows and deals 160% more damage for 6s.",
+          "last": "Your weapon glows for 6 seconds. Its blows deal 260% of your damage instead of 100%.",
           "level": 40,
           "name": "Holy Blade",
           "needs": "melee",
@@ -432,21 +1188,22 @@
               ]
             },
             {
-              "name": "More damage",
-              "unit": "%",
+              "name": "Damage per blow",
+              "unit": "",
               "values": [
-                "80",
-                "95",
-                "110",
-                "125",
-                "140",
-                "160"
+                "180%",
+                "195%",
+                "210%",
+                "225%",
+                "240%",
+                "260%"
               ]
             }
           ],
           "top": "Your weapon also reaches 30% further."
         }
-      ]
+      ],
+      "sprite": "ClassKnight"
     },
     {
       "art": "RangerBow",
@@ -488,9 +1245,9 @@
       ],
       "skills": [
         {
-          "first": "Your arrows bounce off the walls for 3s.",
+          "first": "You shoot 2 arrows at once for 3 seconds, and they bounce off the walls. Each extra arrow deals 20% of your damage.",
           "icon": "SkillBounce",
-          "last": "Your arrows bounce off the walls for 6s.",
+          "last": "You shoot 7 arrows at once for 6 seconds, and they bounce off the walls. Each extra arrow deals 20% of your damage.",
           "level": 1,
           "name": "Ricochet",
           "needs": "ranged",
@@ -509,48 +1266,48 @@
               ]
             },
             {
-              "name": "More damage",
-              "unit": "%",
+              "name": "Arrows per shot",
+              "unit": "",
               "values": [
-                "30",
-                "50",
-                "75",
-                "90",
-                "100",
-                "115"
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7"
               ]
             }
           ],
           "top": "You also shoot 25% faster while it lasts."
         },
         {
-          "first": "An arrow that cannot miss, for 180% of your damage.",
+          "first": "You stand still and aim for 1.2 seconds while nothing can hurt you. Then a shot that never misses deals 180% of your damage.",
           "icon": "SkillEagle",
-          "last": "An arrow that cannot miss, for 580% of your damage.",
+          "last": "You stand still and aim for 1.2 seconds while nothing can hurt you. Then a shot that never misses deals 580% of your damage.",
           "level": 20,
           "name": "Eagle Shot",
           "needs": "ranged",
           "rest": 10,
           "rows": [
             {
-              "name": "Damage",
-              "unit": "%",
+              "name": "Damage of the shot",
+              "unit": "",
               "values": [
-                "180",
-                "230",
-                "360",
-                "430",
-                "500",
-                "580"
+                "180%",
+                "230%",
+                "360%",
+                "430%",
+                "500%",
+                "580%"
               ]
             }
           ],
-          "top": "It flies at every enemy at once."
+          "top": "You aim at every enemy at once."
         },
         {
-          "first": "Pushes enemies away from you for 3s.",
+          "first": "Pushes enemies away from you for 3 seconds. Every push deals 35% of your damage.",
           "icon": "SkillPush",
-          "last": "Pushes enemies away from you for 6s.",
+          "last": "Pushes enemies away from you for 6 seconds. Every push deals 100% of your damage.",
           "level": 40,
           "name": "Stand Back",
           "needs": "ranged",
@@ -570,23 +1327,24 @@
             },
             {
               "name": "Damage per push",
-              "unit": "%",
+              "unit": "",
               "values": [
-                "35",
-                "45",
-                "62",
-                "70",
-                "80",
-                "100"
+                "35%",
+                "45%",
+                "62%",
+                "70%",
+                "80%",
+                "100%"
               ]
             }
           ],
           "top": "Pushed enemies also stand still for a moment."
         }
-      ]
+      ],
+      "sprite": "ClassArcher"
     },
     {
-      "art": "Dagger",
+      "art": "IconDagger",
       "damage": 24,
       "health": 60,
       "name": "Rogue",
@@ -625,9 +1383,9 @@
       ],
       "skills": [
         {
-          "first": "A shadow with your weapon fights beside you for 5s. It cannot be hurt.",
+          "first": "A shadow with your weapon fights beside you for 5 seconds. Nothing can hurt it, and its blows deal 110% of your damage.",
           "icon": "SkillTwin",
-          "last": "A shadow with your weapon fights beside you for 7s. It cannot be hurt.",
+          "last": "A shadow with your weapon fights beside you for 7 seconds. Nothing can hurt it, and its blows deal 125% of your damage.",
           "level": 1,
           "name": "Shadow Twin",
           "needs": "",
@@ -646,24 +1404,24 @@
               ]
             },
             {
-              "name": "Its damage",
-              "unit": "%",
+              "name": "Damage per blow",
+              "unit": "",
               "values": [
-                "110",
-                "113",
-                "116",
-                "119",
-                "122",
-                "125"
+                "110%",
+                "113%",
+                "116%",
+                "119%",
+                "122%",
+                "125%"
               ]
             }
           ],
           "top": "Two shadows come instead of one."
         },
         {
-          "first": "Leaves a cloud for 3s. Enemies inside take 58% of your damage twice a second.",
+          "first": "Leaves a cloud for 3 seconds. Enemies inside take 41% of your damage twice a second.",
           "icon": "SkillPoison",
-          "last": "Leaves a cloud for 6s. Enemies inside take 86% of your damage twice a second.",
+          "last": "Leaves a cloud for 6 seconds. Enemies inside take 60% of your damage twice a second.",
           "level": 20,
           "name": "Poison Cloud",
           "needs": "",
@@ -683,23 +1441,23 @@
             },
             {
               "name": "Damage per hit",
-              "unit": "%",
+              "unit": "",
               "values": [
-                "58",
-                "63",
-                "68",
-                "73",
-                "80",
-                "86"
+                "41%",
+                "44%",
+                "48%",
+                "51%",
+                "56%",
+                "60%"
               ]
             }
           ],
           "top": "The cloud moves along with you."
         },
         {
-          "first": "Nothing can hurt you for 2s.",
+          "first": "Nothing can hurt you for 2 seconds. Until then your blows deal 130% of your damage instead of 100%.",
           "icon": "SkillVanish",
-          "last": "Nothing can hurt you for 4s.",
+          "last": "Nothing can hurt you for 4 seconds. Until then your blows deal 170% of your damage instead of 100%.",
           "level": 40,
           "name": "Vanish",
           "needs": "",
@@ -718,24 +1476,25 @@
               ]
             },
             {
-              "name": "More damage",
-              "unit": "%",
+              "name": "Damage per blow",
+              "unit": "",
               "values": [
-                "30",
-                "38",
-                "46",
-                "54",
-                "62",
-                "70"
+                "130%",
+                "138%",
+                "146%",
+                "154%",
+                "162%",
+                "170%"
               ]
             }
           ],
           "top": "All your hits are critical while you are gone."
         }
-      ]
+      ],
+      "sprite": "ClassRogue"
     },
     {
-      "art": "Staff",
+      "art": "IconStaff",
       "damage": 15,
       "health": 150,
       "name": "Wizard",
@@ -759,7 +1518,7 @@
         {
           "icon": "Potion",
           "level": 60,
-          "words": "Each skill heals 6% of your max health."
+          "words": "Each skill heals 8% of your max health."
         },
         {
           "icon": "Fist",
@@ -774,33 +1533,45 @@
       ],
       "skills": [
         {
-          "first": "An orb follows the nearest enemy and deals 42% of your damage.",
+          "first": "Throws an orb at the nearest enemy. It bounces around for 3 seconds and deals 26% of your damage to every enemy it touches.",
           "icon": "SkillOrb",
-          "last": "An orb follows the nearest enemy and deals 110% of your damage.",
+          "last": "Throws an orb at the nearest enemy. It bounces around for 6 seconds and deals 42% of your damage to every enemy it touches.",
           "level": 1,
           "name": "Magic Orb",
           "needs": "",
-          "rest": 4,
+          "rest": 8,
           "rows": [
             {
-              "name": "Damage",
-              "unit": "%",
+              "name": "Duration",
+              "unit": "s",
               "values": [
-                "42",
-                "49",
-                "56",
-                "63",
-                "73",
-                "110"
+                "3",
+                "3.5",
+                "4",
+                "4.5",
+                "5",
+                "6"
+              ]
+            },
+            {
+              "name": "Damage per touch",
+              "unit": "",
+              "values": [
+                "26%",
+                "30%",
+                "33%",
+                "37%",
+                "40%",
+                "42%"
               ]
             }
           ],
-          "top": "Two orbs fly instead of one."
+          "top": "A second orb follows one second later."
         },
         {
-          "first": "Pulls enemies together for 2s and deals 20% of your damage twice a second.",
+          "first": "Pulls enemies together for 2 seconds. They take 24% of your damage twice a second.",
           "icon": "SkillGravity",
-          "last": "Pulls enemies together for 4s and deals 38% of your damage twice a second.",
+          "last": "Pulls enemies together for 4 seconds. They take 46% of your damage twice a second.",
           "level": 20,
           "name": "Gravity Well",
           "needs": "",
@@ -820,23 +1591,23 @@
             },
             {
               "name": "Damage per hit",
-              "unit": "%",
+              "unit": "",
               "values": [
-                "20",
-                "22",
-                "23",
-                "25",
-                "28",
-                "38"
+                "24%",
+                "26%",
+                "28%",
+                "30%",
+                "34%",
+                "46%"
               ]
             }
           ],
           "top": "It reaches 50% further."
         },
         {
-          "first": "Stars fall on your enemies, each for 42% of your damage.",
+          "first": "3 stars fall on your enemies. Each of them deals 42% of your damage.",
           "icon": "SkillStars",
-          "last": "Stars fall on your enemies, each for 100% of your damage.",
+          "last": "9 stars fall on your enemies. Each of them deals 100% of your damage.",
           "level": 40,
           "name": "Star Storm",
           "needs": "",
@@ -855,24 +1626,49 @@
               ]
             },
             {
-              "name": "Damage",
-              "unit": "%",
+              "name": "Damage per star",
+              "unit": "",
               "values": [
-                "42",
-                "45",
-                "47",
-                "52",
-                "62",
-                "100"
+                "42%",
+                "45%",
+                "47%",
+                "52%",
+                "62%",
+                "100%"
               ]
             }
           ],
           "top": "Every star also hits enemies close by."
         }
-      ]
+      ],
+      "sprite": "ClassWizard"
     }
   ],
   "clearly": 5,
+  "crownless": 10,
+  "crowns": [
+    {
+      "art": "CrownOne",
+      "bonus": 10,
+      "chest": 39,
+      "harder": 12,
+      "rarity": 11
+    },
+    {
+      "art": "CrownTwo",
+      "bonus": 20,
+      "chest": 43,
+      "harder": 5,
+      "rarity": 12
+    },
+    {
+      "art": "CrownThree",
+      "bonus": 30,
+      "chest": 47,
+      "harder": 5,
+      "rarity": 13
+    }
+  ],
   "duels": {
     "leagues": [
       {
@@ -930,28 +1726,30 @@
       {
         "from": 1,
         "gives": {
-          "books": 50,
-          "exp": 70000,
-          "feathers": 600,
-          "gems": 150,
-          "keys": 1800,
-          "potions": 960,
-          "shards": 1500,
-          "tokens": 1680
+          "books": 36,
+          "exp": 44000,
+          "feathers": 300,
+          "gems": 100,
+          "keys": 1100,
+          "ore": 400,
+          "potions": 600,
+          "shards": 900,
+          "tokens": 1000
         },
         "to": 1
       },
       {
         "from": 2,
         "gives": {
-          "books": 36,
-          "exp": 50000,
-          "feathers": 300,
-          "gems": 90,
-          "keys": 900,
-          "potions": 480,
-          "shards": 750,
-          "tokens": 840
+          "books": 30,
+          "exp": 36000,
+          "feathers": 220,
+          "gems": 70,
+          "keys": 750,
+          "ore": 320,
+          "potions": 400,
+          "shards": 600,
+          "tokens": 700
         },
         "to": 2
       },
@@ -959,10 +1757,11 @@
         "from": 3,
         "gives": {
           "books": 28,
-          "exp": 40000,
+          "exp": 32000,
           "feathers": 150,
           "gems": 60,
           "keys": 450,
+          "ore": 260,
           "potions": 240,
           "shards": 360,
           "tokens": 420
@@ -977,6 +1776,7 @@
           "feathers": 80,
           "gems": 40,
           "keys": 240,
+          "ore": 200,
           "potions": 128,
           "shards": 192,
           "tokens": 224
@@ -991,6 +1791,7 @@
           "feathers": 50,
           "gems": 25,
           "keys": 120,
+          "ore": 150,
           "potions": 64,
           "shards": 96,
           "tokens": 112
@@ -1005,6 +1806,7 @@
           "feathers": 30,
           "gems": 15,
           "keys": 90,
+          "ore": 110,
           "potions": 48,
           "shards": 72,
           "tokens": 84
@@ -1019,6 +1821,7 @@
           "feathers": 20,
           "gems": 10,
           "keys": 60,
+          "ore": 80,
           "potions": 32,
           "shards": 48,
           "tokens": 56
@@ -1033,6 +1836,7 @@
           "feathers": 10,
           "gems": 5,
           "keys": 30,
+          "ore": 50,
           "potions": 16,
           "shards": 24,
           "tokens": 28
@@ -1417,10 +2221,116 @@
         "name": "Seer's Tent",
         "vip": 0,
         "waves": 2
+      },
+      {
+        "at": "6-5",
+        "coins": true,
+        "id": "OreVein",
+        "levels": [
+          {
+            "gives": {
+              "ore": 104
+            },
+            "level": 1,
+            "power": 110000
+          },
+          {
+            "gives": {
+              "ore": 120
+            },
+            "level": 5,
+            "power": 410000
+          },
+          {
+            "gives": {
+              "ore": 140
+            },
+            "level": 10,
+            "power": 2200000
+          },
+          {
+            "gives": {
+              "ore": 180
+            },
+            "level": 20,
+            "power": 63000000
+          },
+          {
+            "gives": {
+              "ore": 220
+            },
+            "level": 30,
+            "power": 1800000000
+          }
+        ],
+        "name": "Ore Vein",
+        "vip": 0,
+        "waves": 2
       }
     ],
     "most": 30,
     "tickets": 2
+  },
+  "errands": {
+    "chest": {
+      "books": 10,
+      "feathers": 150,
+      "gems": 100,
+      "keys": 2500
+    },
+    "days": 5,
+    "list": [
+      {
+        "icon": "ChestClosed",
+        "words": "Open 200 items"
+      },
+      {
+        "icon": "TabDungeons",
+        "words": "Win 3 dungeon fights"
+      },
+      {
+        "icon": "TabClass",
+        "words": "Win 30 waves"
+      },
+      {
+        "icon": "Hourglass",
+        "words": "Collect offline rewards"
+      },
+      {
+        "icon": "Gift",
+        "words": "Take the shop gift"
+      },
+      {
+        "icon": "Hammer",
+        "words": "Open a Smith's Chest"
+      },
+      {
+        "icon": "TabPvP",
+        "words": "Fight 2 duels"
+      },
+      {
+        "icon": "FanToken",
+        "words": "Draw 10 fans"
+      },
+      {
+        "icon": "Shard",
+        "words": "Draw 3 stones"
+      },
+      {
+        "icon": "TabGuild",
+        "words": "Give to your guild"
+      },
+      {
+        "icon": "Crown",
+        "words": "Fight the Colossus"
+      }
+    ],
+    "many": 5,
+    "pays": {
+      "gems": 2,
+      "keys": 15
+    },
+    "stage": "2-5"
   },
   "fanDraws": {
     "amounts": [
@@ -1624,12 +2534,49 @@
       "rarity": 4
     }
   ],
+  "forge": {
+    "costs": [
+      {
+        "cost": 20,
+        "level": 0,
+        "spent": 0
+      },
+      {
+        "cost": 60,
+        "level": 10,
+        "spent": 380
+      },
+      {
+        "cost": 120,
+        "level": 25,
+        "spent": 1700
+      },
+      {
+        "cost": 220,
+        "level": 50,
+        "spent": 5900
+      },
+      {
+        "cost": 320,
+        "level": 75,
+        "spent": 12600
+      },
+      {
+        "cost": 416,
+        "level": 99,
+        "spent": 21384
+      }
+    ],
+    "most": 100,
+    "per": 2,
+    "stage": "6-5"
+  },
   "gear": [
     {
       "damage": true,
       "items": [
         {
-          "art": "Pitchfork",
+          "art": "IconPitchfork",
           "name": "Pitchfork",
           "ranged": false,
           "rarity": 1,
@@ -1637,7 +2584,7 @@
           "value": 9
         },
         {
-          "art": "Cudgel",
+          "art": "IconCudgel",
           "name": "Cudgel",
           "ranged": false,
           "rarity": 1,
@@ -1653,7 +2600,7 @@
           "value": 9
         },
         {
-          "art": "MilitiaSword",
+          "art": "IconMilitiaSword",
           "name": "Militia Sword",
           "ranged": false,
           "rarity": 2,
@@ -1661,7 +2608,7 @@
           "value": 36
         },
         {
-          "art": "IronMace",
+          "art": "IconIronMace",
           "name": "Iron Mace",
           "ranged": false,
           "rarity": 2,
@@ -1677,7 +2624,7 @@
           "value": 36
         },
         {
-          "art": "KnightBlade",
+          "art": "IconKnightBlade",
           "name": "Knight's Blade",
           "ranged": false,
           "rarity": 3,
@@ -1685,7 +2632,7 @@
           "value": 144
         },
         {
-          "art": "WoodAxe",
+          "art": "IconWoodAxe",
           "name": "Woodsman's Axe",
           "ranged": false,
           "rarity": 3,
@@ -1701,7 +2648,7 @@
           "value": 144
         },
         {
-          "art": "KingLance",
+          "art": "IconKingLance",
           "name": "Kingsguard Lance",
           "ranged": false,
           "rarity": 4,
@@ -1709,7 +2656,7 @@
           "value": 576
         },
         {
-          "art": "RoyalAxe",
+          "art": "IconRoyalAxe",
           "name": "Royal Axe",
           "ranged": false,
           "rarity": 4,
@@ -1725,7 +2672,7 @@
           "value": 576
         },
         {
-          "art": "Dragonfang",
+          "art": "IconDragonfang",
           "name": "Dragonfang",
           "ranged": false,
           "rarity": 5,
@@ -1733,7 +2680,7 @@
           "value": 2304
         },
         {
-          "art": "EmberMaul",
+          "art": "IconEmberMaul",
           "name": "Ember Maul",
           "ranged": false,
           "rarity": 5,
@@ -1747,6 +2694,126 @@
           "rarity": 5,
           "top": 6170,
           "value": 2304
+        },
+        {
+          "art": "IconTideTrident",
+          "name": "Tide Trident",
+          "ranged": false,
+          "rarity": 6,
+          "top": 24681,
+          "value": 9216
+        },
+        {
+          "art": "IconAnchorMaul",
+          "name": "Anchor Maul",
+          "ranged": false,
+          "rarity": 6,
+          "top": 24681,
+          "value": 9216
+        },
+        {
+          "art": "SirenBow",
+          "name": "Siren Bow",
+          "ranged": true,
+          "rarity": 6,
+          "top": 24681,
+          "value": 9216
+        },
+        {
+          "art": "IconSunBlade",
+          "name": "Sun Blade",
+          "ranged": false,
+          "rarity": 7,
+          "top": 98723,
+          "value": 36864
+        },
+        {
+          "art": "IconScarabMace",
+          "name": "Scarab Mace",
+          "ranged": false,
+          "rarity": 7,
+          "top": 98723,
+          "value": 36864
+        },
+        {
+          "art": "DuneBow",
+          "name": "Dune Bow",
+          "ranged": true,
+          "rarity": 7,
+          "top": 98723,
+          "value": 36864
+        },
+        {
+          "art": "IconCrystalPick",
+          "name": "Crystal Pick",
+          "ranged": false,
+          "rarity": 8,
+          "top": 394892,
+          "value": 147456
+        },
+        {
+          "art": "IconRuneHammer",
+          "name": "Rune Hammer",
+          "ranged": false,
+          "rarity": 8,
+          "top": 394892,
+          "value": 147456
+        },
+        {
+          "art": "DwarfCrossbow",
+          "name": "Dwarven Crossbow",
+          "ranged": true,
+          "rarity": 8,
+          "top": 394892,
+          "value": 147456
+        },
+        {
+          "art": "IconGraveScythe",
+          "name": "Grave Scythe",
+          "ranged": false,
+          "rarity": 9,
+          "top": 1579568,
+          "value": 589824
+        },
+        {
+          "art": "IconBoneFlail",
+          "name": "Bone Flail",
+          "ranged": false,
+          "rarity": 9,
+          "top": 1579568,
+          "value": 589824
+        },
+        {
+          "art": "WraithBow",
+          "name": "Wraith Bow",
+          "ranged": true,
+          "rarity": 9,
+          "top": 1579568,
+          "value": 589824
+        },
+        {
+          "art": "IconDawnBlade",
+          "name": "Dawnblade",
+          "ranged": false,
+          "rarity": 10,
+          "top": 6318274,
+          "value": 2359296
+        },
+        {
+          "art": "IconSkyLance",
+          "name": "Sky Lance",
+          "ranged": false,
+          "rarity": 10,
+          "top": 6318274,
+          "value": 2359296
+        },
+        {
+          "art": "CloudBow",
+          "name": "Cloudpiercer",
+          "ranged": true,
+          "rarity": 10,
+          "top": 6318274,
+          "value": 2359296
         }
       ],
       "slot": "Weapon"
@@ -1793,6 +2860,46 @@
           "rarity": 5,
           "top": 27423,
           "value": 10240
+        },
+        {
+          "art": "Helmet6",
+          "name": "Coral Helm",
+          "ranged": false,
+          "rarity": 6,
+          "top": 109692,
+          "value": 40960
+        },
+        {
+          "art": "Helmet7",
+          "name": "Scarab Helm",
+          "ranged": false,
+          "rarity": 7,
+          "top": 438769,
+          "value": 163840
+        },
+        {
+          "art": "Helmet8",
+          "name": "Rune Helm",
+          "ranged": false,
+          "rarity": 8,
+          "top": 1755076,
+          "value": 655360
+        },
+        {
+          "art": "Helmet9",
+          "name": "Skull Helm",
+          "ranged": false,
+          "rarity": 9,
+          "top": 7020304,
+          "value": 2621440
+        },
+        {
+          "art": "Helmet10",
+          "name": "Winged Helm",
+          "ranged": false,
+          "rarity": 10,
+          "top": 28081216,
+          "value": 10485760
         }
       ],
       "slot": "Helmet"
@@ -1839,6 +2946,46 @@
           "rarity": 5,
           "top": 27423,
           "value": 10240
+        },
+        {
+          "art": "Armor6",
+          "name": "Tidescale Mail",
+          "ranged": false,
+          "rarity": 6,
+          "top": 109692,
+          "value": 40960
+        },
+        {
+          "art": "Armor7",
+          "name": "Sunplate",
+          "ranged": false,
+          "rarity": 7,
+          "top": 438769,
+          "value": 163840
+        },
+        {
+          "art": "Armor8",
+          "name": "Stoneplate",
+          "ranged": false,
+          "rarity": 8,
+          "top": 1755076,
+          "value": 655360
+        },
+        {
+          "art": "Armor9",
+          "name": "Bone Plate",
+          "ranged": false,
+          "rarity": 9,
+          "top": 7020304,
+          "value": 2621440
+        },
+        {
+          "art": "Armor10",
+          "name": "Halo Plate",
+          "ranged": false,
+          "rarity": 10,
+          "top": 28081216,
+          "value": 10485760
         }
       ],
       "slot": "Armor"
@@ -1885,6 +3032,46 @@
           "rarity": 5,
           "top": 3428,
           "value": 1280
+        },
+        {
+          "art": "Gloves6",
+          "name": "Kraken Grips",
+          "ranged": false,
+          "rarity": 6,
+          "top": 13712,
+          "value": 5120
+        },
+        {
+          "art": "Gloves7",
+          "name": "Golden Gauntlets",
+          "ranged": false,
+          "rarity": 7,
+          "top": 54846,
+          "value": 20480
+        },
+        {
+          "art": "Gloves8",
+          "name": "Crystal Fists",
+          "ranged": false,
+          "rarity": 8,
+          "top": 219385,
+          "value": 81920
+        },
+        {
+          "art": "Gloves9",
+          "name": "Grave Gloves",
+          "ranged": false,
+          "rarity": 9,
+          "top": 877538,
+          "value": 327680
+        },
+        {
+          "art": "Gloves10",
+          "name": "Cloud Gauntlets",
+          "ranged": false,
+          "rarity": 10,
+          "top": 3510152,
+          "value": 1310720
         }
       ],
       "slot": "Gloves"
@@ -1931,6 +3118,46 @@
           "rarity": 5,
           "top": 27423,
           "value": 10240
+        },
+        {
+          "art": "Boots6",
+          "name": "Tide Boots",
+          "ranged": false,
+          "rarity": 6,
+          "top": 109692,
+          "value": 40960
+        },
+        {
+          "art": "Boots7",
+          "name": "Dune Striders",
+          "ranged": false,
+          "rarity": 7,
+          "top": 438769,
+          "value": 163840
+        },
+        {
+          "art": "Boots8",
+          "name": "Ironroot Boots",
+          "ranged": false,
+          "rarity": 8,
+          "top": 1755076,
+          "value": 655360
+        },
+        {
+          "art": "Boots9",
+          "name": "Wraith Boots",
+          "ranged": false,
+          "rarity": 9,
+          "top": 7020304,
+          "value": 2621440
+        },
+        {
+          "art": "Boots10",
+          "name": "Skywalkers",
+          "ranged": false,
+          "rarity": 10,
+          "top": 28081216,
+          "value": 10485760
         }
       ],
       "slot": "Boots"
@@ -1977,6 +3204,46 @@
           "rarity": 5,
           "top": 27423,
           "value": 10240
+        },
+        {
+          "art": "Belt6",
+          "name": "Shell Belt",
+          "ranged": false,
+          "rarity": 6,
+          "top": 109692,
+          "value": 40960
+        },
+        {
+          "art": "Belt7",
+          "name": "Scarab Belt",
+          "ranged": false,
+          "rarity": 7,
+          "top": 438769,
+          "value": 163840
+        },
+        {
+          "art": "Belt8",
+          "name": "Rune Belt",
+          "ranged": false,
+          "rarity": 8,
+          "top": 1755076,
+          "value": 655360
+        },
+        {
+          "art": "Belt9",
+          "name": "Chain Belt",
+          "ranged": false,
+          "rarity": 9,
+          "top": 7020304,
+          "value": 2621440
+        },
+        {
+          "art": "Belt10",
+          "name": "Star Belt",
+          "ranged": false,
+          "rarity": 10,
+          "top": 28081216,
+          "value": 10485760
         }
       ],
       "slot": "Belt"
@@ -2023,6 +3290,46 @@
           "rarity": 5,
           "top": 3428,
           "value": 1280
+        },
+        {
+          "art": "Amulet6",
+          "name": "Pearl Pendant",
+          "ranged": false,
+          "rarity": 6,
+          "top": 13712,
+          "value": 5120
+        },
+        {
+          "art": "Amulet7",
+          "name": "Sun Amulet",
+          "ranged": false,
+          "rarity": 7,
+          "top": 54846,
+          "value": 20480
+        },
+        {
+          "art": "Amulet8",
+          "name": "Geode Pendant",
+          "ranged": false,
+          "rarity": 8,
+          "top": 219385,
+          "value": 81920
+        },
+        {
+          "art": "Amulet9",
+          "name": "Soul Lantern",
+          "ranged": false,
+          "rarity": 9,
+          "top": 877538,
+          "value": 327680
+        },
+        {
+          "art": "Amulet10",
+          "name": "Moon Pendant",
+          "ranged": false,
+          "rarity": 10,
+          "top": 3510152,
+          "value": 1310720
         }
       ],
       "slot": "Amulet"
@@ -2069,6 +3376,46 @@
           "rarity": 5,
           "top": 3428,
           "value": 1280
+        },
+        {
+          "art": "Ring6",
+          "name": "Pearl Ring",
+          "ranged": false,
+          "rarity": 6,
+          "top": 13712,
+          "value": 5120
+        },
+        {
+          "art": "Ring7",
+          "name": "Desert Rose Ring",
+          "ranged": false,
+          "rarity": 7,
+          "top": 54846,
+          "value": 20480
+        },
+        {
+          "art": "Ring8",
+          "name": "Crystal Ring",
+          "ranged": false,
+          "rarity": 8,
+          "top": 219385,
+          "value": 81920
+        },
+        {
+          "art": "Ring9",
+          "name": "Banshee Ring",
+          "ranged": false,
+          "rarity": 9,
+          "top": 877538,
+          "value": 327680
+        },
+        {
+          "art": "Ring10",
+          "name": "Eclipse Ring",
+          "ranged": false,
+          "rarity": 10,
+          "top": 3510152,
+          "value": 1310720
         }
       ],
       "slot": "Ring"
@@ -2564,6 +3911,36 @@
     "stage": "3-3",
     "welcome": 300
   },
+  "gifts": {
+    "keys": 1200,
+    "stage": "1-3",
+    "steps": [
+      {
+        "keys": 100,
+        "minutes": 5
+      },
+      {
+        "keys": 100,
+        "minutes": 10
+      },
+      {
+        "keys": 200,
+        "minutes": 20
+      },
+      {
+        "keys": 200,
+        "minutes": 30
+      },
+      {
+        "keys": 300,
+        "minutes": 45
+      },
+      {
+        "keys": 300,
+        "minutes": 60
+      }
+    ]
+  },
   "guide": {
     "gems": 25
   },
@@ -2572,6 +3949,9 @@
     "boss": {
       "coins": 200,
       "exp": 50,
+      "harder": 20,
+      "layers": 14,
+      "points": 50,
       "seconds": 30
     },
     "cost": 300,
@@ -2640,6 +4020,7 @@
         "coins": 100,
         "gems": 0,
         "keys": 40,
+        "ore": 60,
         "points": 0,
         "scrolls": 50
       },
@@ -2648,6 +4029,7 @@
         "coins": 200,
         "gems": 10,
         "keys": 90,
+        "ore": 110,
         "points": 1200,
         "scrolls": 100
       },
@@ -2656,6 +4038,7 @@
         "coins": 300,
         "gems": 20,
         "keys": 150,
+        "ore": 170,
         "points": 3000,
         "scrolls": 150
       },
@@ -2664,6 +4047,7 @@
         "coins": 450,
         "gems": 30,
         "keys": 230,
+        "ore": 240,
         "points": 7000,
         "scrolls": 200
       },
@@ -2672,6 +4056,7 @@
         "coins": 600,
         "gems": 45,
         "keys": 330,
+        "ore": 320,
         "points": 15000,
         "scrolls": 300
       },
@@ -2680,6 +4065,7 @@
         "coins": 800,
         "gems": 60,
         "keys": 450,
+        "ore": 410,
         "points": 30000,
         "scrolls": 400
       },
@@ -2688,6 +4074,7 @@
         "coins": 1000,
         "gems": 80,
         "keys": 600,
+        "ore": 520,
         "points": 55000,
         "scrolls": 500
       },
@@ -2696,66 +4083,84 @@
         "coins": 1300,
         "gems": 100,
         "keys": 800,
+        "ore": 650,
         "points": 90000,
         "scrolls": 700
       }
     ],
     "places": 30,
+    "quiet": 30,
     "stage": "4-1",
     "wares": [
       {
         "cost": 400,
+        "forge": false,
         "icon": "Key",
         "level": 1,
         "name": "160 keys"
       },
       {
         "cost": 400,
+        "forge": false,
         "icon": "FanToken",
         "level": 1,
         "name": "120 fan tokens"
       },
       {
         "cost": 450,
+        "forge": false,
         "icon": "Shard",
         "level": 2,
         "name": "120 shards"
       },
       {
         "cost": 450,
+        "forge": false,
         "icon": "Potion",
         "level": 3,
         "name": "80 potions"
       },
       {
         "cost": 450,
+        "forge": false,
         "icon": "Feather",
         "level": 3,
         "name": "50 feathers"
       },
       {
         "cost": 600,
+        "forge": false,
         "icon": "SkillBook",
         "level": 4,
         "name": "8 skill books"
       },
       {
         "cost": 700,
+        "forge": false,
         "icon": "Gem",
         "level": 5,
         "name": "20 gems"
       },
       {
         "cost": 800,
+        "forge": false,
         "icon": "Key",
         "level": 6,
         "name": "350 keys"
       },
       {
         "cost": 900,
+        "forge": false,
         "icon": "ClassExp",
         "level": 7,
         "name": "1,500 Class Exp"
+      },
+      {
+        "cost": 500,
+        "forge": true,
+        "icon": "Ore",
+        "level": 5,
+        "name": "180 ore"
       }
     ]
   },
@@ -2972,7 +4377,7 @@
       }
     },
     {
-      "at": "Endless 10",
+      "at": "5-25",
       "free": {
         "keys": 100,
         "shards": 150
@@ -2984,7 +4389,7 @@
       }
     },
     {
-      "at": "Endless 20",
+      "at": "5-30",
       "free": {
         "keys": 100,
         "potions": 150
@@ -2996,7 +4401,7 @@
       }
     },
     {
-      "at": "Endless 30",
+      "at": "6-5",
       "free": {
         "feathers": 50,
         "keys": 100
@@ -3008,7 +4413,7 @@
       }
     },
     {
-      "at": "Endless 40",
+      "at": "6-10",
       "free": {
         "gems": 40,
         "keys": 100
@@ -3019,7 +4424,7 @@
       }
     },
     {
-      "at": "Endless 50",
+      "at": "6-15",
       "free": {
         "keys": 100,
         "tokens": 300
@@ -3031,7 +4436,7 @@
       }
     },
     {
-      "at": "Endless 60",
+      "at": "6-20",
       "free": {
         "keys": 100,
         "orbs": 100
@@ -3043,7 +4448,7 @@
       }
     },
     {
-      "at": "Endless 70",
+      "at": "6-25",
       "free": {
         "keys": 100,
         "shards": 150
@@ -3055,7 +4460,7 @@
       }
     },
     {
-      "at": "Endless 80",
+      "at": "6-30",
       "free": {
         "keys": 100,
         "potions": 150
@@ -3067,7 +4472,7 @@
       }
     },
     {
-      "at": "Endless 90",
+      "at": "7-5",
       "free": {
         "feathers": 50,
         "keys": 100
@@ -3079,7 +4484,7 @@
       }
     },
     {
-      "at": "Endless 100",
+      "at": "7-10",
       "free": {
         "gems": 40,
         "keys": 100
@@ -3087,6 +4492,267 @@
       "pass": {
         "gems": 160,
         "keys": 300
+      }
+    },
+    {
+      "at": "7-15",
+      "free": {
+        "keys": 100,
+        "tokens": 300
+      },
+      "pass": {
+        "gems": 40,
+        "keys": 300,
+        "tokens": 900
+      }
+    },
+    {
+      "at": "7-20",
+      "free": {
+        "keys": 100,
+        "orbs": 100
+      },
+      "pass": {
+        "gems": 40,
+        "keys": 300,
+        "orbs": 300
+      }
+    },
+    {
+      "at": "7-25",
+      "free": {
+        "keys": 100,
+        "shards": 150
+      },
+      "pass": {
+        "gems": 40,
+        "keys": 300,
+        "shards": 450
+      }
+    },
+    {
+      "at": "7-30",
+      "free": {
+        "keys": 100,
+        "potions": 150
+      },
+      "pass": {
+        "gems": 40,
+        "keys": 300,
+        "potions": 450
+      }
+    },
+    {
+      "at": "8-5",
+      "free": {
+        "feathers": 50,
+        "keys": 100
+      },
+      "pass": {
+        "feathers": 150,
+        "gems": 40,
+        "keys": 300
+      }
+    },
+    {
+      "at": "8-10",
+      "free": {
+        "gems": 40,
+        "keys": 100
+      },
+      "pass": {
+        "gems": 160,
+        "keys": 300
+      }
+    },
+    {
+      "at": "8-15",
+      "free": {
+        "keys": 100,
+        "tokens": 300
+      },
+      "pass": {
+        "gems": 40,
+        "keys": 300,
+        "tokens": 900
+      }
+    },
+    {
+      "at": "8-20",
+      "free": {
+        "keys": 100,
+        "orbs": 100
+      },
+      "pass": {
+        "gems": 40,
+        "keys": 300,
+        "orbs": 300
+      }
+    },
+    {
+      "at": "8-25",
+      "free": {
+        "keys": 100,
+        "shards": 150
+      },
+      "pass": {
+        "gems": 40,
+        "keys": 300,
+        "shards": 450
+      }
+    },
+    {
+      "at": "8-30",
+      "free": {
+        "keys": 100,
+        "potions": 150
+      },
+      "pass": {
+        "gems": 40,
+        "keys": 300,
+        "potions": 450
+      }
+    },
+    {
+      "at": "9-5",
+      "free": {
+        "feathers": 50,
+        "keys": 100
+      },
+      "pass": {
+        "feathers": 150,
+        "gems": 40,
+        "keys": 300
+      }
+    },
+    {
+      "at": "9-10",
+      "free": {
+        "gems": 40,
+        "keys": 100
+      },
+      "pass": {
+        "gems": 160,
+        "keys": 300
+      }
+    },
+    {
+      "at": "9-15",
+      "free": {
+        "keys": 100,
+        "tokens": 300
+      },
+      "pass": {
+        "gems": 40,
+        "keys": 300,
+        "tokens": 900
+      }
+    },
+    {
+      "at": "9-20",
+      "free": {
+        "keys": 100,
+        "orbs": 100
+      },
+      "pass": {
+        "gems": 40,
+        "keys": 300,
+        "orbs": 300
+      }
+    },
+    {
+      "at": "9-25",
+      "free": {
+        "keys": 100,
+        "shards": 150
+      },
+      "pass": {
+        "gems": 40,
+        "keys": 300,
+        "shards": 450
+      }
+    },
+    {
+      "at": "9-30",
+      "free": {
+        "keys": 100,
+        "potions": 150
+      },
+      "pass": {
+        "gems": 40,
+        "keys": 300,
+        "potions": 450
+      }
+    },
+    {
+      "at": "10-5",
+      "free": {
+        "feathers": 50,
+        "keys": 100
+      },
+      "pass": {
+        "feathers": 150,
+        "gems": 40,
+        "keys": 300
+      }
+    },
+    {
+      "at": "10-10",
+      "free": {
+        "gems": 40,
+        "keys": 100
+      },
+      "pass": {
+        "gems": 160,
+        "keys": 300
+      }
+    },
+    {
+      "at": "10-15",
+      "free": {
+        "keys": 100,
+        "tokens": 300
+      },
+      "pass": {
+        "gems": 40,
+        "keys": 300,
+        "tokens": 900
+      }
+    },
+    {
+      "at": "10-20",
+      "free": {
+        "keys": 100,
+        "orbs": 100
+      },
+      "pass": {
+        "gems": 40,
+        "keys": 300,
+        "orbs": 300
+      }
+    },
+    {
+      "at": "10-25",
+      "free": {
+        "keys": 100,
+        "shards": 150
+      },
+      "pass": {
+        "gems": 40,
+        "keys": 300,
+        "shards": 450
+      }
+    },
+    {
+      "at": "10-30",
+      "free": {
+        "keys": 100,
+        "potions": 150
+      },
+      "pass": {
+        "gems": 40,
+        "keys": 300,
+        "potions": 450
       }
     }
   ],
@@ -3209,6 +4875,88 @@
         "hex": "e3a51f",
         "member": true,
         "name": "Treasure"
+      }
+    ],
+    "costume": [
+      {
+        "art": "",
+        "cost": 0,
+        "hex": "",
+        "member": false,
+        "name": "No costume"
+      },
+      {
+        "art": "CostumeKing",
+        "cost": 0,
+        "hex": "8f55dc",
+        "member": true,
+        "name": "King",
+        "swap": {
+          "A": "35d8f5",
+          "B": "e58cff",
+          "C": "f0b32f",
+          "D": "ffe382",
+          "E": "c98a1c",
+          "F": "62ee8a",
+          "G": "b98af5",
+          "H": "8f55dc",
+          "I": "fff1d0",
+          "J": "fffbee",
+          "L": "6f3bb8",
+          "M": "ffb0d0",
+          "N": "f4f0ff",
+          "O": "d8c39a"
+        }
+      },
+      {
+        "art": "CostumeMimic",
+        "cost": 0,
+        "hex": "b0703a",
+        "member": true,
+        "name": "Mimic Chest",
+        "swap": {
+          "A": "ffe382",
+          "B": "f0b32f",
+          "C": "9ceaff",
+          "D": "c98a1c",
+          "E": "1f8fe8",
+          "F": "d99a58",
+          "G": "b0703a",
+          "H": "a16f3f",
+          "I": "87542b",
+          "J": "2a0f24",
+          "L": "fffbee",
+          "M": "9dff5a",
+          "N": "e58cff",
+          "O": "4a1638",
+          "P": "a84fd0",
+          "Q": "8a5228",
+          "R": "5f3719",
+          "S": "6e4020",
+          "T": "522f16"
+        }
+      },
+      {
+        "art": "CostumeFrog",
+        "cost": 0,
+        "hex": "93dd4d",
+        "member": true,
+        "name": "Frog Prince",
+        "swap": {
+          "A": "f0b32f",
+          "B": "e58cff",
+          "C": "93dd4d",
+          "D": "ffe382",
+          "E": "62b636",
+          "F": "fffbee",
+          "G": "c98a1c",
+          "H": "ffffff",
+          "I": "d2f78f",
+          "J": "3f8a2a",
+          "L": "ff9cc4",
+          "M": "fff6cf",
+          "N": "e3d39c"
+        }
       }
     ],
     "face": [
@@ -3393,7 +5141,7 @@
   },
   "offline": {
     "coinsFirst": 180,
-    "coinsLast": 2880,
+    "coinsLast": 3180,
     "hours": 8,
     "keysHour": 60
   },
@@ -3402,6 +5150,11 @@
       "at": "1-2",
       "index": 2,
       "what": "Chest upgrades"
+    },
+    {
+      "at": "1-3",
+      "index": 3,
+      "what": "Gifts for playing"
     },
     {
       "at": "1-3",
@@ -3432,6 +5185,11 @@
       "at": "2-5",
       "index": 15,
       "what": "Dungeons"
+    },
+    {
+      "at": "2-5",
+      "index": 15,
+      "what": "Errands"
     },
     {
       "at": "2-8",
@@ -3542,6 +5300,36 @@
       "at": "5-10",
       "index": 80,
       "what": "Gem slot 3"
+    },
+    {
+      "at": "6-1",
+      "index": 101,
+      "what": "The Endless Race"
+    },
+    {
+      "at": "6-5",
+      "index": 105,
+      "what": "Dungeon: Ore Vein"
+    },
+    {
+      "at": "6-5",
+      "index": 105,
+      "what": "The Forge"
+    },
+    {
+      "at": "7-1",
+      "index": 131,
+      "what": "4 keys per open"
+    },
+    {
+      "at": "7-1",
+      "index": 131,
+      "what": "The Boss Rush"
+    },
+    {
+      "at": "8-1",
+      "index": 161,
+      "what": "A second place in the bag"
     }
   ],
   "packs": [
@@ -3675,6 +5463,82 @@
       "words": "A second, bigger reward at every step of the road."
     }
   ],
+  "race": {
+    "boss": {
+      "gems": 5,
+      "keys": 100
+    },
+    "keep": 70,
+    "prizes": [
+      {
+        "from": 1,
+        "gives": {
+          "feathers": 300,
+          "gems": 100,
+          "keys": 1000
+        },
+        "to": 1
+      },
+      {
+        "from": 2,
+        "gives": {
+          "feathers": 200,
+          "gems": 80,
+          "keys": 800
+        },
+        "to": 2
+      },
+      {
+        "from": 3,
+        "gives": {
+          "feathers": 150,
+          "gems": 60,
+          "keys": 600
+        },
+        "to": 3
+      },
+      {
+        "from": 4,
+        "gives": {
+          "feathers": 100,
+          "gems": 40,
+          "keys": 400
+        },
+        "to": 10
+      },
+      {
+        "from": 11,
+        "gives": {
+          "feathers": 60,
+          "gems": 25,
+          "keys": 300
+        },
+        "to": 25
+      },
+      {
+        "from": 26,
+        "gives": {
+          "feathers": 40,
+          "gems": 15,
+          "keys": 200
+        },
+        "to": 50
+      },
+      {
+        "from": 51,
+        "gives": {
+          "feathers": 20,
+          "gems": 5,
+          "keys": 100
+        },
+        "to": 0
+      }
+    ],
+    "shown": 50,
+    "stage": {
+      "keys": 10
+    }
+  },
   "rarities": [
     {
       "exp": 1,
@@ -3710,8 +5574,169 @@
       "sell": 343,
       "sellTop": 680,
       "times": 256
+    },
+    {
+      "exp": 5,
+      "name": "Ancient",
+      "sell": 1010,
+      "sellTop": 2000,
+      "times": 1024
+    },
+    {
+      "exp": 6,
+      "name": "Arcane",
+      "sell": 3030,
+      "sellTop": 6000,
+      "times": 4096
+    },
+    {
+      "exp": 7,
+      "name": "Celestial",
+      "sell": 9090,
+      "sellTop": 18000,
+      "times": 16384
+    },
+    {
+      "exp": 8,
+      "name": "Mythic",
+      "sell": 27270,
+      "sellTop": 54000,
+      "times": 65536
+    },
+    {
+      "exp": 9,
+      "name": "Eternal",
+      "sell": 80800,
+      "sellTop": 160000,
+      "times": 262144
+    },
+    {
+      "exp": 9,
+      "name": "Eternal I",
+      "sell": 242400,
+      "sellTop": 480000,
+      "times": 1048576
+    },
+    {
+      "exp": 9,
+      "name": "Eternal II",
+      "sell": 727200,
+      "sellTop": 1440000,
+      "times": 4194304
+    },
+    {
+      "exp": 9,
+      "name": "Eternal III",
+      "sell": 2181600,
+      "sellTop": 4320000,
+      "times": 16777216
     }
   ],
+  "relics": {
+    "all": 440,
+    "costs": [
+      {
+        "cost": 3,
+        "level": 0,
+        "spent": 0
+      },
+      {
+        "cost": 5,
+        "level": 1,
+        "spent": 3
+      },
+      {
+        "cost": 7,
+        "level": 2,
+        "spent": 8
+      },
+      {
+        "cost": 13,
+        "level": 5,
+        "spent": 35
+      },
+      {
+        "cost": 23,
+        "level": 10,
+        "spent": 120
+      },
+      {
+        "cost": 33,
+        "level": 15,
+        "spent": 255
+      },
+      {
+        "cost": 41,
+        "level": 19,
+        "spent": 399
+      }
+    ],
+    "list": [
+      {
+        "boss": "Old Mossbeard",
+        "icon": "RelicCap",
+        "name": "Mossy Cap",
+        "world": 1
+      },
+      {
+        "boss": "Black Knight",
+        "icon": "RelicVisor",
+        "name": "Black Visor",
+        "world": 2
+      },
+      {
+        "boss": "Pumpkin King",
+        "icon": "RelicLantern",
+        "name": "Pumpkin Lantern",
+        "world": 3
+      },
+      {
+        "boss": "Frostfang",
+        "icon": "RelicFang",
+        "name": "Frost Fang",
+        "world": 4
+      },
+      {
+        "boss": "Emberjaw",
+        "icon": "RelicHeart",
+        "name": "Ember Heart",
+        "world": 5
+      },
+      {
+        "boss": "Inkmaw",
+        "icon": "RelicEye",
+        "name": "Kraken's Eye",
+        "world": 6
+      },
+      {
+        "boss": "Goldshell",
+        "icon": "RelicBeetle",
+        "name": "Sun Beetle",
+        "world": 7
+      },
+      {
+        "boss": "Grumblestone",
+        "icon": "RelicGeode",
+        "name": "Geode Heart",
+        "world": 8
+      },
+      {
+        "boss": "The Bone King",
+        "icon": "RelicCandle",
+        "name": "Soul Candle",
+        "world": 9
+      },
+      {
+        "boss": "King Eclipse",
+        "icon": "RelicEclipse",
+        "name": "Eclipse Stone",
+        "world": 10
+      }
+    ],
+    "most": 20,
+    "per": 0.5,
+    "stage": "7-1"
+  },
   "research": {
     "costs": [
       {
@@ -3934,7 +5959,7 @@
         "list": [
           {
             "all": "Weapons give 50% more damage",
-            "icon": "KnightBlade",
+            "icon": "IconKnightBlade",
             "levels": 5,
             "name": "Sharper Weapons",
             "one": "Weapons give 2% more damage",
@@ -4014,7 +6039,7 @@
           },
           {
             "all": "Weapons can be 50 levels higher",
-            "icon": "KnightBlade",
+            "icon": "IconKnightBlade",
             "levels": 5,
             "name": "Master Weapons",
             "one": "Weapons can be 2 levels higher",
@@ -4208,7 +6233,6 @@
     "welcome": 100
   },
   "road": {
-    "bossKeys": 75,
     "checkpoint": 5,
     "endless": {
       "coins": 5500,
@@ -4216,6 +6240,7 @@
       "keys": 25,
       "orbs": 10
     },
+    "endlessAt": "6-1",
     "endlessBoss": 10,
     "endlessBossPays": {
       "coins": 10000,
@@ -4226,8 +6251,9 @@
     },
     "firstCoins": 14,
     "keys": 8,
-    "lastCoins": 366,
-    "stages": 90,
+    "lastCoins": 410,
+    "middle": 15,
+    "stages": 250,
     "waves": 3
   },
   "shop": {
@@ -4419,153 +6445,121 @@
     {
       "art": "skin-Plain",
       "goal": "",
+      "line": "Just the way the smith made it.",
       "member": false,
-      "name": "Plain",
-      "swap": {}
+      "name": "Plain"
     },
     {
       "art": "skin-Emerald",
       "goal": "Beat the World 1 boss",
+      "line": "Green steel with a gem.",
       "member": false,
-      "name": "Emerald",
-      "swap": {
-        "0": "5f4427",
-        "G": "45c46f",
-        "Q": "22874a",
-        "S": "45c46f",
-        "W": "b6f5c4",
-        "Y": "45c46f",
-        "d": "5f4427",
-        "i": "45c46f",
-        "s": "22874a",
-        "y": "22874a"
-      }
+      "name": "Emerald"
     },
     {
       "art": "skin-Ember",
       "goal": "Open 250 chests",
+      "line": "Coal outside, and fire within.",
       "member": false,
-      "name": "Ember",
-      "swap": {
-        "0": "3a2320",
-        "G": "ff8a2b",
-        "Q": "d1401c",
-        "S": "ff8a2b",
-        "W": "ffe08a",
-        "Y": "ff8a2b",
-        "d": "3a2320",
-        "i": "ff8a2b",
-        "s": "d1401c",
-        "y": "d1401c"
-      }
+      "name": "Ember"
     },
     {
       "art": "skin-Frost",
       "goal": "Beat the World 2 boss",
+      "line": "Cold to the touch.",
       "member": false,
-      "name": "Frost",
-      "swap": {
-        "0": "3a5078",
-        "G": "a5dcf7",
-        "Q": "5aa8e0",
-        "S": "a5dcf7",
-        "W": "f4fdff",
-        "Y": "a5dcf7",
-        "d": "3a5078",
-        "i": "a5dcf7",
-        "s": "5aa8e0",
-        "y": "5aa8e0"
-      }
+      "name": "Frost"
     },
     {
       "art": "skin-Golden",
       "goal": "Reach chest level 6",
+      "line": "Gold, and a ruby to go with it.",
       "member": false,
-      "name": "Golden",
-      "swap": {
-        "0": "8c2334",
-        "G": "ffd24a",
-        "Q": "dc9a1e",
-        "S": "ffd24a",
-        "W": "fff6c2",
-        "Y": "ffd24a",
-        "d": "8c2334",
-        "i": "ffd24a",
-        "s": "dc9a1e",
-        "y": "dc9a1e"
-      }
+      "name": "Golden"
     },
     {
       "art": "skin-Shadow",
       "goal": "Get a class to level 5",
+      "line": "It looks back at you.",
       "member": false,
-      "name": "Shadow",
-      "swap": {
-        "0": "272232",
-        "G": "7d4fd0",
-        "Q": "43287a",
-        "S": "7d4fd0",
-        "W": "d3b5ff",
-        "Y": "7d4fd0",
-        "d": "272232",
-        "i": "7d4fd0",
-        "s": "43287a",
-        "y": "43287a"
-      }
+      "name": "Shadow"
     },
     {
       "art": "skin-Rose",
       "goal": "Open 1,000 chests",
+      "line": "Pretty, and it still hurts.",
       "member": false,
-      "name": "Rose",
-      "swap": {
-        "0": "3d7343",
-        "G": "ff9cc4",
-        "Q": "d8518c",
-        "S": "ff9cc4",
-        "W": "ffe9f3",
-        "Y": "ff9cc4",
-        "d": "3d7343",
-        "i": "ff9cc4",
-        "s": "d8518c",
-        "y": "d8518c"
-      }
+      "name": "Rose"
     },
     {
       "art": "skin-Royal",
       "goal": "Beat the World 3 boss",
+      "line": "Fit for a king.",
       "member": false,
-      "name": "Royal",
-      "swap": {
-        "0": "d69a26",
-        "G": "8fb4ff",
-        "Q": "3f6fd8",
-        "S": "8fb4ff",
-        "W": "ffffff",
-        "Y": "8fb4ff",
-        "d": "d69a26",
-        "i": "8fb4ff",
-        "s": "3f6fd8",
-        "y": "3f6fd8"
-      }
+      "name": "Royal"
+    },
+    {
+      "art": "skin-Harvest",
+      "goal": "Get 8 different fans",
+      "line": "Leaves swing down wherever it goes.",
+      "member": false,
+      "name": "Harvest"
+    },
+    {
+      "art": "skin-Blizzard",
+      "goal": "Beat the World 4 boss",
+      "line": "Snow on top, icicles below.",
+      "member": false,
+      "name": "Blizzard"
+    },
+    {
+      "art": "skin-Inferno",
+      "goal": "Beat the World 5 boss",
+      "line": "It never stops burning.",
+      "member": false,
+      "name": "Inferno"
+    },
+    {
+      "art": "skin-Tide",
+      "goal": "Beat the World 6 boss",
+      "line": "A wave that drips and splashes.",
+      "member": false,
+      "name": "Tide"
+    },
+    {
+      "art": "skin-Sunfire",
+      "goal": "Beat the World 7 boss",
+      "line": "A small sun that beats like a heart.",
+      "member": false,
+      "name": "Sunfire"
+    },
+    {
+      "art": "skin-Crystal",
+      "goal": "Beat the World 8 boss",
+      "line": "Its crystals burst on every hit.",
+      "member": false,
+      "name": "Crystal"
+    },
+    {
+      "art": "skin-Ghost",
+      "goal": "Beat the World 9 boss",
+      "line": "Somebody lives in it.",
+      "member": false,
+      "name": "Ghost"
+    },
+    {
+      "art": "skin-Eclipse",
+      "goal": "Win a crown",
+      "line": "A moon and its stars follow it.",
+      "member": false,
+      "name": "Eclipse"
     },
     {
       "art": "skin-Dragonglass",
       "goal": "Join our community",
+      "line": "A blade for our community.",
       "member": true,
-      "name": "Dragonglass",
-      "swap": {
-        "0": "a86f14",
-        "G": "3fd0e8",
-        "Q": "6a35d6",
-        "S": "3fd0e8",
-        "W": "eafcff",
-        "Y": "3fd0e8",
-        "d": "a86f14",
-        "i": "3fd0e8",
-        "s": "6a35d6",
-        "y": "6a35d6"
-      }
+      "name": "Dragonglass"
     }
   ],
   "skip": {
@@ -5358,7 +7352,7 @@
     "stage": "4-8",
     "welcome": 300
   },
-  "version": "1.0.18",
+  "version": "1.2.2",
   "vip": {
     "bonus": 500,
     "daily": [
@@ -5843,54 +7837,300 @@
   },
   "worlds": [
     {
-      "art": "BossTroll",
-      "at": "1-10",
-      "boss": "Old Mossbeard",
-      "bossHp": 537,
-      "coins": 50,
-      "keys": 75,
+      "boss": {
+        "art": "BossTroll",
+        "at": "1-10",
+        "gives": {
+          "coins": 50,
+          "keys": 75
+        },
+        "hp": 537,
+        "name": "Old Mossbeard"
+      },
+      "first": {
+        "coins": 14,
+        "keys": 8
+      },
       "name": "Village Green",
-      "stages": 10
+      "rarity": 1,
+      "stages": 10,
+      "twist": ""
     },
     {
-      "art": "BossKnight",
-      "at": "2-20",
-      "boss": "Black Knight",
-      "bossHp": 2350,
-      "coins": 130,
-      "keys": 75,
+      "boss": {
+        "art": "BossKnight",
+        "at": "2-20",
+        "gives": {
+          "coins": 130,
+          "keys": 75
+        },
+        "hp": 2350,
+        "name": "Black Knight"
+      },
+      "first": {
+        "coins": 54,
+        "keys": 8
+      },
       "name": "Castle Road",
-      "stages": 20
+      "rarity": 2,
+      "stages": 20,
+      "twist": ""
     },
     {
-      "art": "BossPumpkin",
-      "at": "3-20",
-      "boss": "Pumpkin King",
-      "bossHp": 38757,
-      "coins": 210,
-      "keys": 75,
+      "boss": {
+        "art": "BossPumpkin",
+        "at": "3-20",
+        "gives": {
+          "coins": 210,
+          "keys": 75
+        },
+        "hp": 38757,
+        "name": "Pumpkin King"
+      },
+      "first": {
+        "coins": 134,
+        "keys": 8
+      },
       "name": "Black Forest",
-      "stages": 20
+      "rarity": 3,
+      "stages": 20,
+      "twist": ""
     },
     {
-      "art": "BossYeti",
-      "at": "4-20",
-      "boss": "Frostfang",
-      "bossHp": 326850,
-      "coins": 290,
-      "keys": 75,
+      "boss": {
+        "art": "BossYeti",
+        "at": "4-20",
+        "gives": {
+          "coins": 290,
+          "keys": 75
+        },
+        "hp": 326850,
+        "name": "Frostfang"
+      },
+      "first": {
+        "coins": 214,
+        "keys": 8
+      },
       "name": "Frostpeak Pass",
-      "stages": 20
+      "rarity": 4,
+      "stages": 20,
+      "twist": ""
     },
     {
-      "art": "BossDragon",
-      "at": "5-20",
-      "boss": "Emberjaw",
-      "bossHp": 1621002,
-      "coins": 370,
-      "keys": 75,
+      "boss": {
+        "art": "BossDragon",
+        "at": "5-30",
+        "gives": {
+          "coins": 410,
+          "keys": 75
+        },
+        "hp": 2517367,
+        "name": "Emberjaw"
+      },
+      "first": {
+        "coins": 294,
+        "keys": 8
+      },
+      "middle": {
+        "art": "BossSlime",
+        "at": "5-15",
+        "gives": {
+          "coins": 350,
+          "gems": 5,
+          "keys": 40
+        },
+        "hp": 911748,
+        "name": "Cinderblob"
+      },
       "name": "Dragon's Keep",
-      "stages": 20
+      "rarity": 5,
+      "stages": 30,
+      "twist": ""
+    },
+    {
+      "boss": {
+        "art": "BossKraken",
+        "at": "6-30",
+        "gives": {
+          "coins": 2500,
+          "feathers": 100,
+          "gems": 30,
+          "keys": 100,
+          "orbs": 100
+        },
+        "hp": 20002659,
+        "name": "Inkmaw"
+      },
+      "first": {
+        "coins": 2500,
+        "gems": 1,
+        "keys": 12,
+        "orbs": 5
+      },
+      "middle": {
+        "art": "BossCrab",
+        "at": "6-15",
+        "gives": {
+          "coins": 2500,
+          "gems": 10,
+          "keys": 50,
+          "orbs": 50
+        },
+        "hp": 5840713,
+        "name": "Captain Crab"
+      },
+      "name": "Stormwreck",
+      "rarity": 6,
+      "stages": 30,
+      "twist": "bubble"
+    },
+    {
+      "boss": {
+        "art": "BossScarab",
+        "at": "7-30",
+        "gives": {
+          "coins": 7500,
+          "feathers": 100,
+          "gems": 30,
+          "keys": 125,
+          "orbs": 100
+        },
+        "hp": 123710178,
+        "name": "Goldshell"
+      },
+      "first": {
+        "coins": 7500,
+        "gems": 1,
+        "keys": 16,
+        "orbs": 5
+      },
+      "middle": {
+        "art": "BossWorm",
+        "at": "7-15",
+        "gives": {
+          "coins": 7500,
+          "gems": 10,
+          "keys": 60,
+          "orbs": 50
+        },
+        "hp": 39303661,
+        "name": "Dunemaw"
+      },
+      "name": "Golden Dunes",
+      "rarity": 7,
+      "stages": 30,
+      "twist": "heat"
+    },
+    {
+      "boss": {
+        "art": "BossGolem",
+        "at": "8-30",
+        "gives": {
+          "coins": 22500,
+          "feathers": 100,
+          "gems": 30,
+          "keys": 150,
+          "orbs": 100
+        },
+        "hp": 991797333,
+        "name": "Grumblestone"
+      },
+      "first": {
+        "coins": 22500,
+        "gems": 1,
+        "keys": 20,
+        "orbs": 5
+      },
+      "middle": {
+        "art": "BossSpider",
+        "at": "8-15",
+        "gives": {
+          "coins": 22500,
+          "gems": 10,
+          "keys": 70,
+          "orbs": 50
+        },
+        "hp": 274597123,
+        "name": "Glimmerfang"
+      },
+      "name": "Crystal Deep",
+      "rarity": 8,
+      "stages": 30,
+      "twist": "split"
+    },
+    {
+      "boss": {
+        "art": "BossBones",
+        "at": "9-30",
+        "gives": {
+          "coins": 67500,
+          "feathers": 100,
+          "gems": 30,
+          "keys": 175,
+          "orbs": 100
+        },
+        "hp": 7951757394,
+        "name": "The Bone King"
+      },
+      "first": {
+        "coins": 67500,
+        "gems": 1,
+        "keys": 24,
+        "orbs": 5
+      },
+      "middle": {
+        "art": "BossGhost",
+        "at": "9-15",
+        "gives": {
+          "coins": 67500,
+          "gems": 10,
+          "keys": 80,
+          "orbs": 50
+        },
+        "hp": 2204667745,
+        "name": "Lady Wail"
+      },
+      "name": "Hollow Graves",
+      "rarity": 9,
+      "stages": 30,
+      "twist": "rise"
+    },
+    {
+      "boss": {
+        "art": "BossEclipse",
+        "at": "10-30",
+        "gives": {
+          "coins": 202500,
+          "feathers": 100,
+          "gems": 30,
+          "keys": 200,
+          "orbs": 100
+        },
+        "hp": 46625148280,
+        "name": "King Eclipse"
+      },
+      "first": {
+        "coins": 202500,
+        "gems": 1,
+        "keys": 28,
+        "orbs": 5
+      },
+      "middle": {
+        "art": "BossGriffin",
+        "at": "10-15",
+        "gives": {
+          "coins": 202500,
+          "gems": 10,
+          "keys": 90,
+          "orbs": 50
+        },
+        "hp": 15108768969,
+        "name": "Stormbeak"
+      },
+      "name": "Skyhold",
+      "rarity": 10,
+      "stages": 30,
+      "twist": "guard"
     }
   ]
 }

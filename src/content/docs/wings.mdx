@@ -24,12 +24,12 @@ The numbers are for level 1. Every level adds {game.wings.growth}% of that.
 
 ## Drawing wings
 
-One draw costs {game.wings.cost} feathers. You draw {game.wings.amounts.join(', ').replace(/, (\d+)$/, ' or $1')} at once. Feathers come from league prizes, [guild wars](/wars/), the guild shop, the shop and the bosses of the Endless Road.
+One draw costs {game.wings.cost} feathers. You draw {game.wings.amounts.join(', ').replace(/, (\d+)$/, ' or $1')} at once. Feathers come from league prizes, [guild wars](/wars/), the guild shop, the shop, the final bosses of Worlds 6 to 10, the [Endless Race](/race/) and the [chest for errands](/daily/#errands).
 
 Drawing raises the **draw level**:
 
 <div class="scroll"><table>
-	<thead><tr><th>Draw level</th>{rarities.map((name) => <th class="n">{name}</th>)}</tr></thead>
+	<thead><tr><th>Draw level</th>{rarities.slice(0, 5).map((name) => <th class="n">{name}</th>)}</tr></thead>
 	<tbody>{game.wings.odds.map((row) => <tr><td><b>{row.level}</b></td>{row.odds.map((chance) => <td class="n">{percent(chance)}</td>)}</tr>)}</tbody>
 </table></div>
 

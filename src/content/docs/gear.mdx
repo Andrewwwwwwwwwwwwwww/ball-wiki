@@ -5,7 +5,7 @@ description: Slots, rarities, item levels and every item in the game with its nu
 
 import Px from '~/components/Px.astro';
 import Rarity from '~/components/Rarity.astro';
-import { game, num, rarities } from '~/lib/game';
+import { game, num, short, rarities } from '~/lib/game';
 
 You wear eight items. Four give damage: **Weapon, Gloves, Amulet and Ring**. The other four give health: **Helmet, Armor, Boots and Belt**. All of them come out of [the chest](/chest/).
 
@@ -16,9 +16,11 @@ Every rarity is **four times as strong** as the one before. A level adds only ab
 <div class="scroll"><table>
 	<thead><tr><th>Rarity</th><th class="n">Strength</th><th class="n">Sells for</th><th class="n">Class Exp when sold</th></tr></thead>
 	<tbody>{game.rarities.map((each, index) => (
-		<tr><td><Rarity of={index + 1} /></td><td class="n">x{each.times}</td><td class="n">{each.sell} to {each.sellTop} coins</td><td class="n">{each.exp}</td></tr>
+		<tr><td><Rarity of={index + 1} /></td><td class="n">x{short(each.times)}</td><td class="n">{short(each.sell)} to {short(each.sellTop)} coins</td><td class="n">{each.exp}</td></tr>
 	))}</tbody>
 </table></div>
+
+Each world has the rarity with the same number, from Common in World 1 to Eternal in World 10. That is what its enemies carry. **Eternal I, II and III** are for players with a [crown](/crowns/). They look like Eternal items.
 
 Sold items give Class Exp from 2-15 on, when [classes](/classes/) open. Bonuses to the sell price come on top.
 
@@ -26,11 +28,11 @@ Sold items give Class Exp from 2-15 on, when [classes](/classes/) open. Bonuses 
 
 Items have levels from 1 to {game.levels.most}. How high they drop depends on **how many items of that rarity you have found**: every find raises the highest possible level by one. So the first Rare items are low, and get better the more of them you open. An item can be up to {game.levels.spread} levels below the highest.
 
-[Research](/research/) can raise the limit above {game.levels.most}.
+[Research](/research/) can raise the limit above {game.levels.most}. [The Forge](/forge/) makes a whole slot stronger, whatever you wear in it.
 
 ## All items
 
-The numbers are for level 1 and level {game.levels.most}. Without any gear you have {game.base.damage} damage and {game.base.health} health.
+The numbers are for level 1 and level {game.levels.most}. m is a million. Without any gear you have {game.base.damage} damage and {game.base.health} health.
 
 {game.gear.map((slot) => (
 	<>
@@ -41,8 +43,8 @@ The numbers are for level 1 and level {game.levels.most}. Without any gear you h
 				<tr>
 					<td class={`pic item r${item.rarity}`}><Px art={item.art} size={2} /></td>
 					<td><b>{item.name}</b><br /><small>{rarities[item.rarity - 1]}{slot.slot === 'Weapon' && (item.ranged ? ', ranged' : ', melee')}</small></td>
-					<td class="n">{num(item.value)}</td>
-					<td class="n">{num(item.top)}</td>
+					<td class="n">{short(item.value)}</td>
+					<td class="n">{short(item.top)}</td>
 				</tr>
 			))}</tbody>
 		</table></div>
@@ -51,8 +53,8 @@ The numbers are for level 1 and level {game.levels.most}. Without any gear you h
 
 ## Melee or ranged?
 
-Both hit equally hard. Melee weapons swing around your ball, bows shoot arrows. If you have a class, it decides for you: the Knight needs a melee weapon for the skills and the Archer needs a bow.
+Both hit equally hard. Melee weapons swing around your ball, and swing back when they meet a wall. Bows shoot arrows. If you have a class, it decides for you: the Knight needs a melee weapon for the skills and the Archer needs a bow.
 
 ## The bag
 
-From **5-1** on you have a bag with one place, for an item you want to keep for later. [VIP](/vip/) adds more places.
+From **5-1** on you have a bag with one place, for an item you want to keep for later. At **8-1** you get a second place, and [VIP](/vip/) adds more.

@@ -8,9 +8,9 @@ import { game, num, path } from '~/lib/game';
 
 At stage **2-15** you pick a class. It gives you three skills, six passives, and more damage and health with every class level.
 
-<div class="cards">{game.classes.map((each) => (
+<div class="cards big">{game.classes.map((each) => (
 	<a class="tile plain" href={path(`/classes/${each.name.toLowerCase()}/`)} style="text-decoration:none">
-		<span class="art"><Px art={each.art} size={3} /></span>
+		<span class="class-art"><Px art={each.sprite} size={2} /></span>
 		<b>{each.name}</b>
 		<small>{each.skills.map((skill) => skill.name).join(', ')}</small>
 	</a>
@@ -33,7 +33,7 @@ You can switch whenever you like, and it costs nothing. Every class keeps its ow
 
 ## Class Exp
 
-Class Exp raises the class level, up to {game.classLevels.most}. Most of it comes from [duels](/pvp/) and the [Training Hall](/dungeons/#training-hall). Stages give {game.classLevels.stage}, and every item you sell gives 1 to 4.
+Class Exp raises the class level, up to {game.classLevels.most}. From World 6 on, every new world allows {game.classLevels.world} more, up to {game.classLevels.top} in World 10. Most of it comes from [duels](/pvp/) and the [Training Hall](/dungeons/#training-hall). Stages give {game.classLevels.stage}, and every item you sell gives 1 to 9, depending on its rarity.
 
 <div class="scroll"><table>
 	<thead><tr><th>From level</th><th class="n">Next level costs</th><th class="n">Spent so far</th></tr></thead>
@@ -53,4 +53,6 @@ That is {num(game.classLevels.books.reduce((sum, cost) => sum + cost, 0))} books
 
 ## Using skills
 
-Tap a skill to use it, or press <kbd>Q</kbd>, <kbd>E</kbd> and <kbd>R</kbd>. From the start they also fire by themselves as soon as they are ready. The button next to them turns that off and on.
+The numbers for each skill are on the pages of the four classes. In the game, tap a skill on the Class page to see all six levels with your own damage.
+
+In a fight, tap a skill to use it, or press <kbd>Q</kbd>, <kbd>E</kbd> and <kbd>R</kbd>. From the start they also fire by themselves as soon as they are ready. The button next to them turns that off and on.

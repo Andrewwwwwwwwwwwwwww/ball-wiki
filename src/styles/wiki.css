@@ -115,9 +115,12 @@ tbody tr:nth-child(even) .chip { background: var(--card); }
 
 .rarity { display: inline-block; padding: 0 0.55rem; border-radius: 0.4rem; border: 2px solid var(--ink); color: var(--ink); font-weight: 600; font-size: 0.9em; white-space: nowrap; }
 .r1 { background: #fff3da; } .r2 { background: #9fdca3; } .r3 { background: #86cdf2; } .r4 { background: #cfa3f3; } .r5 { background: #ffbe5c; }
+.r6 { background: #8fe8dc; } .r7 { background: #f6e678; } .r8 { background: #ffb3de; } .r9 { background: #b3b8ff; } .r10 { background: #ffffff; }
+.r11 { background: #fff0a8; } .r12 { background: #ffd6c2; } .r13 { background: #d8fff0; }
 
 /* cards */
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); gap: 0.8rem; margin-block: 1.1rem; }
+.cards.big { grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); }
 .cards.small { grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr)); }
 .sl-markdown-content .cards > * { margin: 0; }
 .tile { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0.25rem; padding: 0.8rem 0.6rem; border: 3px solid var(--ink); border-radius: 0.7rem; color: var(--ink); line-height: 1.35; }
@@ -126,6 +129,7 @@ tbody tr:nth-child(even) .chip { background: var(--card); }
 .sl-markdown-content .tile > * { margin: 0; }
 .tile b { font-weight: 600; font-size: 1.05rem; }
 .tile small { font-size: 0.88rem; line-height: 1.4; }
+.tile .soft { color: var(--sl-color-gray-3); }
 
 /* lists */
 .lines { display: grid; gap: 0.6rem; margin-block: 1.1rem; }
@@ -146,7 +150,14 @@ tbody tr:nth-child(even) .chip { background: var(--card); }
 .ball-holder .wing.left { right: 78%; transform: translateY(-50%) scaleX(-1); }
 
 .shot { border: 3px solid var(--ink); border-radius: 0.8rem; width: 100%; height: auto; }
+/* the pictures of the classes stand on the parchment of the game, in both themes */
+.class-art { display: flex; align-items: center; justify-content: center; width: 100%; padding: 0.8rem; border: 3px solid var(--ink); border-radius: 0.6rem; background: #ead4a8; }
+.sl-markdown-content .class-art { margin-block: 1.1rem; }
+.sl-markdown-content .tile .class-art { margin-block: 0 0.4rem; }
+.class-art img { max-width: 100%; height: auto; }
+
 .wiki-foot { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--sl-color-hairline); color: var(--sl-color-gray-3); font-size: 0.9rem; }
+.wiki-foot a { color: var(--sl-color-text-accent); }
 
 /* front page */
 .hero h1 { font-size: clamp(2.6rem, 8vw, 4.4rem) !important; line-height: 1.05; }

@@ -23,7 +23,7 @@ A fan never has the same trait twice.
 ## Trait levels
 
 <div class="scroll tight"><table>
-	<thead><tr><th>Level</th><th class="n">Traits</th>{rarities.map((name) => <th class="n">{name}</th>)}<th class="n">To the next level</th></tr></thead>
+	<thead><tr><th>Level</th><th class="n">Traits</th>{rarities.slice(0, 5).map((name) => <th class="n">{name}</th>)}<th class="n">To the next level</th></tr></thead>
 	<tbody>{game.traits.levels.map((row) => (
 		<tr><td><b>{row.level}</b></td><td class="n">{row.slots}</td>{row.odds.map((chance) => <td class="n">{percent(chance)}</td>)}<td class="n">{row.cost ? num(row.cost) : '-'}</td></tr>
 	))}</tbody>
@@ -32,7 +32,7 @@ A fan never has the same trait twice.
 ## What you can roll
 
 <div class="scroll tight"><table>
-	<thead><tr><th>Trait</th>{rarities.map((name) => <th class="n">{name}</th>)}</tr></thead>
+	<thead><tr><th>Trait</th>{rarities.slice(0, 5).map((name) => <th class="n">{name}</th>)}</tr></thead>
 	<tbody>{game.traits.kinds.map((kind) => <tr><td><b>{kind.name}</b></td>{kind.ranges.map(([low, high]) => <td class="n">{num(low)}-{num(high)}%</td>)}</tr>)}</tbody>
 </table></div>
 

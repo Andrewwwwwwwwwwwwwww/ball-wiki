@@ -4,7 +4,7 @@ description: What every dungeon pays, when it opens, how strong you should be, a
 ---
 
 import Pay from '~/components/Pay.astro';
-import { game, num } from '~/lib/game';
+import { game, num, short } from '~/lib/game';
 
 Dungeons are short fights that pay what you need for everything else. The first one opens at **2-5**.
 
@@ -23,6 +23,8 @@ Dungeons are short fights that pay what you need for everything else. The first 
 	))}</tbody>
 </table></div>
 
+The same page also has the [Boss Rush](/bossrush/) and the [Endless Race](/race/). They work differently and need no tickets.
+
 ## More tickets
 
 - **For coins:** up to {game.shop.rise.length} more a day for every dungeon except the Gold Mine. Each one costs a bit more than the last, and the fifth three times as much as the first. The price grows with you, and the dungeon shows how many are left today.
@@ -38,7 +40,7 @@ The power is what a ball without a class or fans needs to win about four out of 
 		<h3 id={each.name.toLowerCase().replace(/'/g, '').replace(/[^a-z]+/g, '-')}>{each.name}</h3>
 		<div class="scroll"><table>
 			<thead><tr><th>Level</th><th class="n">Suggested power</th><th>Pays</th></tr></thead>
-			<tbody>{each.levels.map((row) => <tr><td><b>{row.level}</b></td><td class="n">{num(row.power)}</td><td><Pay gives={row.gives} /></td></tr>)}</tbody>
+			<tbody>{each.levels.map((row) => <tr><td><b>{row.level}</b></td><td class="n">{short(row.power)}</td><td><Pay gives={row.gives} /></td></tr>)}</tbody>
 		</table></div>
 	</>
 ))}

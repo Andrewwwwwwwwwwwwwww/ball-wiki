@@ -6,6 +6,13 @@ export const sizes = art as unknown as Record<string, [number, number]>;
 
 export const path = (to: string) => import.meta.env.BASE_URL.replace(/\/$/, '') + to;
 export const num = (value: number) => value.toLocaleString('en-US', { maximumFractionDigits: 2 });
+/** Large numbers like the game writes them: 2.35m, 46.63b */
+export function short(value: number): string {
+	for (const [size, letter] of [[1e15, 'q'], [1e12, 't'], [1e9, 'b'], [1e6, 'm']] as const) {
+		if (value >= size) return num(Number((value / size).toFixed(value / size >= 100 ? 1 : 2))) + letter;
+	}
+	return num(value);
+}
 export const percent = (value: number) => (value === 0 ? '-' : `${num(value)}%`);
 
 export function time(minutes: number): string {
@@ -32,4 +39,6 @@ export const kinds: Record<string, [string, string]> = {
 	feathers: ['Feather', 'feathers'],
 	orbs: ['CrystalBall', 'crystal balls'],
 	scrolls: ['Scroll', 'scrolls'],
+	ore: ['Ore', 'ore'],
+	dust: ['Dust', 'dust'],
 };

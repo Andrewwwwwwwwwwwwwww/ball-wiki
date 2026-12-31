@@ -1,0 +1,33 @@
+---
+title: Boss Rush and relics
+description: Fight all your beaten bosses in a row, win dust, and polish ten relics.
+---
+
+import Px from '~/components/Px.astro';
+import { game, num } from '~/lib/game';
+
+The Boss Rush opens at **{game.relics.stage}** and has its own card on the Dungeons page. You fight the final boss of every world you have beaten, one after the other. Your health does not fill up in between. It needs no tickets.
+
+- Every boss pays **1 dust, once a day**. The more worlds you have beaten, the more dust there is.
+- If you fall or leave, you keep the dust you have won.
+- You can start again as often as you like. Bosses that have paid today are only for fun then.
+- The early bosses have trained. They are stronger here than they were on the road.
+
+## Relics
+
+Dust polishes relics. There is one from every final boss, and you can polish it once that boss is beaten. Every level gives **{game.relics.per}% more damage and health**, in every fight of the game.
+
+<div class="cards small">{game.relics.list.map((relic) => (
+	<div class="tile plain"><span class="art"><Px art={relic.icon} size={3} /></span><b>{relic.name}</b><small>{relic.boss}</small><small>World {relic.world}</small></div>
+))}</div>
+
+A relic goes up to level {game.relics.most}. All ten at the top give {num(game.relics.per * game.relics.most * game.relics.list.length)}% together.
+
+<div class="scroll"><table>
+	<thead><tr><th>From level</th>{game.relics.costs.map((row) => <th class="n">{row.level}</th>)}</tr></thead>
+	<tbody>
+		<tr><td>Dust for the next level</td>{game.relics.costs.map((row) => <td class="n">{row.cost}</td>)}</tr>
+	</tbody>
+</table></div>
+
+One relic takes {game.relics.all} dust from start to finish. The first levels are the cheapest, so spread your dust over all the relics you have.

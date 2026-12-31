@@ -1,12 +1,13 @@
 ---
 title: My Look
-description: Every color, pattern, face and weapon skin, and how to get them.
+description: Every color, pattern, face, costume and weapon skin, and how to get them.
 ---
 
 import Px from '~/components/Px.astro';
 import Ball from '~/components/Ball.astro';
 import { game } from '~/lib/game';
 
+export const costumes = game.looks.costume.filter((each) => each.art);
 export const price = (each) => (each.member ? 'For community members' : each.cost ? `${each.cost} gems` : 'Free');
 
 The button with the ball opens My Look, right from the first stage. New players also pick a color, a pattern and a face before they start. Looks change nothing about how strong you are. What you buy is yours for good.
@@ -33,14 +34,22 @@ Red is missing on purpose: that is the color of your enemies.
 	<div class="tile plain"><span class="art"><Ball color="f7cf3e" face={each.art} size={64} /></span><b>{each.name}</b><small>{price(each)}</small></div>
 ))}</div>
 
+## Costumes
+
+A costume is a whole look of its own. While you wear one, it covers your color, pattern and face. Choose one of those and the costume comes off.
+
+<div class="cards">{costumes.map((each) => (
+	<div class="tile plain"><span class="art"><Px art={each.art} size={2} alt={each.name} /></span><b>{each.name}</b><small>{price(each)}</small></div>
+))}</div>
+
 ## Weapon skins
 
-Weapon skins are earned, not bought. They go on whatever weapon you are holding.
+Weapon skins are earned, not bought. They go on whatever weapon you are holding, and other players see them in duels and guild wars. Tap a skin in My Look to try it on your own ball first, even one you do not have yet.
 
-<div class="cards small">{game.skins.map((skin) => (
-	<div class="tile plain"><span class="art"><Px art={skin.art} size={4} /></span><b>{skin.name}</b><small>{skin.member ? 'For community members' : skin.goal || 'From the start'}</small></div>
+<div class="cards">{game.skins.map((skin) => (
+	<div class="tile plain"><span class="art"><Px art={skin.art} size={3} /></span><b>{skin.name}</b><small>{skin.member ? 'For community members' : skin.goal || 'From the start'}</small><small class="soft">{skin.line}</small></div>
 ))}</div>
 
 ## For community members
 
-Four looks are for members of the game's [Roblox community](https://www.roblox.com/communities/959335696): the color Treasure, the pattern Our Castle, the face Tin Can and the weapon skin Dragonglass. Joining is free. You can do it right in My Look or in the Settings.
+Some looks are for members of the game's [Roblox community](https://www.roblox.com/communities/959335696): the color Treasure, the pattern Our Castle, the face Tin Can, the weapon skin Dragonglass and all three costumes. Joining is free. You can do it right in My Look or in the Settings.

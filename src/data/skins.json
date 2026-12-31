@@ -1,0 +1,490 @@
+{
+  "skin-Blizzard": {
+    "colors": {
+      "A": "1d1522",
+      "B": "ffffff",
+      "C": "bfe6ff",
+      "D": "7fb9ea",
+      "E": "d3efff",
+      "F": "4b6496",
+      "G": "6fb2ea"
+    },
+    "rows": [
+      ".......AA..................",
+      "......ABBA..AA.............",
+      "......ACCA.ABBA..AAA..A....",
+      ".....ABDEBABBBBAABBBAABA...",
+      "......AEEABCCCCBBCCCBBBBA..",
+      ".AAAAAEEEEEEEEEEEEEEECCCA..",
+      "AEFFFFEEDBBBBBBBBBBBBBBEBA.",
+      "AEFFFFEEDEEEEEEEEEEEEEBBEBA",
+      "AEFFFFDEDDDDDDDDDDDDDDDAAA.",
+      ".AAAAADDDDDDDDDDDDDDDBCGA..",
+      "......ADDAAABCGABCGAABCA...",
+      "......ADDA.ABCAABCGAACA....",
+      "......ABCGA.ACAABCA..A.....",
+      "......ABCGA..A..ACA........",
+      "......ABCA......ACA........",
+      ".......ACA......ACA........",
+      ".......ACA.......A.........",
+      "........A.................."
+    ]
+  },
+  "skin-Crystal": {
+    "colors": {
+      "A": "1d1522",
+      "B": "fff0fc",
+      "C": "ff9fe6",
+      "D": "c23fae",
+      "E": "d84fbe",
+      "F": "514066"
+    },
+    "rows": [
+      "...............A..........",
+      "..............ABA.........",
+      "..........A..ABBCA........",
+      ".........ABAABBCDA........",
+      "........ABBCABBCDA........",
+      ".......ABBCABBCCDA..A.....",
+      ".......ABBCABBCDA..ABA....",
+      "......AAACDABBCDA.ABBCA...",
+      "......AECAABBCCDA.ABBCDA..",
+      "......ACCAAAAAAAAAAAACDA..",
+      ".AAAAACCCCCCCCCCCCCCCAAA..",
+      "ACFFFFCCEBBBBBBBBBBBBBBCA.",
+      "ACFFFFCCECCCCCCCCCCCCCBBCA",
+      "ACFFFFECEEEEEEEEEEEEEEEAA.",
+      ".AAAAAEEEEEEEEEEEEEEEAADA.",
+      "......AEEAAAAAAAAAAAABCDA.",
+      "......AEEABBCABBCDAABBCA..",
+      ".......AAABBCAABBCDAABA...",
+      "..........ABA.ABBCDA.A....",
+      "...........A...ABBCA......",
+      "................ABA.......",
+      ".................A........"
+    ]
+  },
+  "skin-Dragonglass": {
+    "colors": {
+      "A": "1d1522",
+      "B": "6a35d6",
+      "C": "3fd0e8",
+      "D": "ffe28a",
+      "E": "d9941f",
+      "F": "a86f14",
+      "G": "eafcff"
+    },
+    "rows": [
+      ".......AA.................",
+      "......ABCA................",
+      "......ACCAAAAAAAAAAAA.....",
+      ".AAAAACCCCCDECCCCCCCDAAA..",
+      "ACFFFFCCBGGDEGGGGGGGDEGCA.",
+      "ACFFFFCCBCCDECCCCCCCDEGGCA",
+      "ACFFFFBCBBBDEBBBBBBBDEBAA.",
+      ".AAAAABBBBBDEBBBBBBBDAA...",
+      "......ABBAAAAAAAAAAAA.....",
+      "......ABBA................",
+      ".......AA................."
+    ]
+  },
+  "skin-Eclipse": {
+    "colors": {
+      "A": "1d1522",
+      "B": "33195c",
+      "C": "5a2f96",
+      "D": "ffd75e",
+      "E": "3a2360",
+      "F": "8a4fd8",
+      "G": "c98a1a"
+    },
+    "rows": [
+      ".......AAAA...............",
+      ".....AABBBBAA.............",
+      "...AABBBCDDDDA............",
+      "..ABBCCCDDDAA.............",
+      ".ABBCCCAAAA...............",
+      ".ABCCCAEFA................",
+      "ABBCCCAFFAAAAAAAAAAAA.....",
+      "AAAAAAFFFFFFFFFFFFFFFAAA..",
+      "AFGGGGFFEDDDDDDDDDDDDDDFA.",
+      "AFGGGGFFEFFFFFFFFFFFFFDDFA",
+      "AFGGGGEFEEEEEEEEEEEEEEEAA.",
+      "AAAAAAEEEEEEEEEEEEEEEAA...",
+      "ABBCCCAEEAAAAAAAAAAAA.....",
+      ".ABCCCAEEA................",
+      ".ABBCCCAAAA...............",
+      "..ABBCCCDDDAA.............",
+      "...AABBBCDDDDA............",
+      ".....AABBBBAA.............",
+      ".......AAAA..............."
+    ]
+  },
+  "skin-Ember": {
+    "colors": {
+      "A": "1d1522",
+      "B": "46292a",
+      "C": "5c3a36",
+      "D": "ff8a24",
+      "E": "3a2320",
+      "F": "fff0a0"
+    },
+    "rows": [
+      ".......AA.................",
+      "......ABCA................",
+      "......ACCAAAAAAAAAAAA.....",
+      ".AAAAACCCCDDCCCCCCDDCAAA..",
+      "ACEEEEDCBDFFDDDDDDFFDDDCA.",
+      "ACEEEEFDDFDDFFFDDFDDFFFDDA",
+      "ACEEEEDFFDBBDDDFFDBBDDDAA.",
+      ".AAAAABDDBBBBBBDDBBBBAA...",
+      "......ABBAAAAAAAAAAAA.....",
+      "......ABBA................",
+      ".......AA................."
+    ]
+  },
+  "skin-Emerald": {
+    "colors": {
+      "A": "1d1522",
+      "B": "22874a",
+      "C": "45c46f",
+      "D": "f0b32f",
+      "E": "5f4427",
+      "F": "f2fff0",
+      "G": "3ee07c",
+      "H": "b6f5c4"
+    },
+    "rows": [
+      ".......AA.................",
+      "......ABCA................",
+      "......ACCAAAAAAAAAAAA.....",
+      ".AAAAACDDDCCCCCCCCCCCAAA..",
+      "ACEEEEDFFGDHHHHHHHHHHHHCA.",
+      "ACEEEEDFGGDCCCCCCCCCCCHHCA",
+      "ACEEEEDGGGDBBBBBBBBBBBBAA.",
+      ".AAAAABDDDBBBBBBBBBBBAA...",
+      "......ABBAAAAAAAAAAAA.....",
+      "......ABBA................",
+      ".......AA................."
+    ]
+  },
+  "skin-Frost": {
+    "colors": {
+      "A": "1d1522",
+      "B": "4cc0e0",
+      "C": "a0ecf5",
+      "D": "ffffff",
+      "E": "3a5078",
+      "F": "f4ffff",
+      "G": "2a5f9e"
+    },
+    "rows": [
+      ".......AA.................",
+      "......ABCA................",
+      "......ACCAAAAAAAAAAAA.....",
+      ".AAAAADCDCDCCCCCCCCCCAAA..",
+      "ACEEEECDDDFFFFFFFFFFFFFCA.",
+      "ACEEEEDDGDDCCCCCCCCCCCFFCA",
+      "ACEEEEBDDDBBBBBBBBBBBBBAA.",
+      ".AAAAADBDBDBBBBBBBBBBAA...",
+      "......ABBAAAAAAAAAAAA.....",
+      "......ABBA................",
+      ".......AA................."
+    ]
+  },
+  "skin-Ghost": {
+    "colors": {
+      "A": "1d1522",
+      "B": "e6eeff",
+      "C": "9fb6f5",
+      "D": "7f9cf0",
+      "E": "c3d3ff",
+      "F": "36435f",
+      "G": "ffffff"
+    },
+    "rows": [
+      "...........AAAA.............",
+      "..........ABBBBA............",
+      ".........ABBBBBBA...........",
+      ".........ABBBBBBA...........",
+      "........ABBABBABCAAAA.......",
+      "........ABBABBABCACBBA......",
+      ".......AABBBBBBBCAACBBAA....",
+      "......ADEABBBBBCCA.ABBBBA...",
+      "......AEEAAAAAAAAAAAABBBBA..",
+      ".AAAAAEEEEEEEEEEEEEEEAAABBA.",
+      "AEFFFFEEDGGGGGGGGGGGGGGEABCA",
+      "AEFFFFEEDEEEEEEEEEEEEEGGEAA.",
+      "AEFFFFDEDDDDDDDDDDDDDDDAACA.",
+      ".AAAAADDDDDDDDDDDDDDDAABCA..",
+      "......ADDAAAAAAAAAAAABBCA...",
+      "......ADDA.ABBBBCAABBCCA....",
+      ".......AA.ABBBBCAABBCAA.....",
+      ".......A..ABBCCACCCCA.......",
+      "......ACAABBCAA.AAAA........",
+      ".......ACCCCA...............",
+      "........AAAA................"
+    ]
+  },
+  "skin-Golden": {
+    "colors": {
+      "A": "1d1522",
+      "B": "dc9a1e",
+      "C": "ffd24a",
+      "D": "8c1424",
+      "E": "8c2334",
+      "F": "ff8a94",
+      "G": "d4283c",
+      "H": "fff6c2"
+    },
+    "rows": [
+      ".......AA.................",
+      "......ABCA................",
+      "......ACCAAAAAAAAAAAA.....",
+      ".AAAAACCDCCCCCCCCCCCCAAA..",
+      "ACEEEECDFGHHHHHHHHHHHHHCA.",
+      "ACEEEECDGGCCCCCCCCCCCCHHCA",
+      "ACEEEEBCGBBBBBBBBBBBBBBAA.",
+      ".AAAAABBBBBBBBBBBBBBBAA...",
+      "......ABBAAAAAAAAAAAA.....",
+      "......ABBA................",
+      ".......AA................."
+    ]
+  },
+  "skin-Harvest": {
+    "colors": {
+      "A": "1d1522",
+      "B": "d8432a",
+      "C": "f2b02c",
+      "D": "9c2418",
+      "E": "d2691c",
+      "F": "c8651a",
+      "G": "f0a03c",
+      "H": "4f8f34",
+      "I": "5f4427",
+      "J": "ffe2a0",
+      "K": "6b4a1e",
+      "L": "f08a24",
+      "M": "c85f12"
+    },
+    "rows": [
+      "........AA..........AA.......",
+      ".......ABBAA......AACCA......",
+      ".......ADBBBA....ACCCEA......",
+      ".......ADDBBBA..ACCCEEA......",
+      ".......AADDBBA..ACCEEEA......",
+      "......AFGADDBA..ACEEEA.......",
+      "......AGGAAAAAAAAAAAA........",
+      ".AAAAAGGGGGGGGGHGGGGGAAA.....",
+      "AGIIIIGGFJJJJJHJJJJJJJJGA..A.",
+      "AGIIIHGGFGGGGHGGGGGGGGJHHAAKA",
+      "AGIIHIFGFFFFHFFFFFFFFFHAADDBA",
+      ".AAAAAFFFFFHFFFFFFFFHAADDDBBA",
+      "......AFHAAAAAAAAAAAA.ADDBBBA",
+      "......AHFA...ALMLMLA..ADBBBA.",
+      ".......AA...ALMMLMMLA.ABBAA..",
+      "............ALMMLMMLA..AA....",
+      "............ALMMLMMLA........",
+      ".............ALMLMLA.........",
+      "..............AAAAA.........."
+    ]
+  },
+  "skin-Inferno": {
+    "colors": {
+      "A": "1d1522",
+      "B": "e0341c",
+      "C": "ff9a24",
+      "D": "fff08a",
+      "E": "c8281a",
+      "F": "ff7a1f",
+      "G": "33191a",
+      "H": "ffe45c"
+    },
+    "rows": [
+      "...A........................",
+      "..ABAA......................",
+      "...ABBA..............A......",
+      "....ACBA....A.......ABA.....",
+      "....ACCA...ABA......ABA.....",
+      "...ABCCBA..AABAAAA.ABCA.....",
+      "....ACDCBAABABCBBBAABCBA....",
+      "....ACCDCBBCBACCBBCABCCA....",
+      ".....ACAADCCBBCDCBCCBCDCA...",
+      "......AEFADDCCCDCBCDCBCDCA..",
+      "......AFFAAAAAAAAAAAACCDDCA.",
+      ".AAAAAFFFFFFFFFFFFFFFAAADCBA",
+      "AFGGGGFFEHHHHHHHHHHHHHHFACA.",
+      "AFGGGGFFEFFFFFFFFFFFFFHHFA..",
+      "AFGGGGEFEEEEEEEEEEEEEEEAA...",
+      ".AAAAAEEEEEEEEEEEEEEEAA.....",
+      "......AEEAAAAAAAAAAAA.......",
+      "......AEEA..................",
+      ".......AA..................."
+    ]
+  },
+  "skin-Plain": {
+    "colors": {
+      "A": "1d1522",
+      "B": "4db4ee",
+      "C": "f0b32f",
+      "D": "d3dce4",
+      "E": "2a68a8",
+      "F": "ffe382",
+      "G": "fffbee",
+      "H": "3d4152",
+      "I": "b5e6f4",
+      "J": "b06f1b",
+      "K": "949fac"
+    },
+    "rows": [
+      ".......AA.................",
+      "......ABCA................",
+      "......ACCAAAAAAAAAAAA.....",
+      ".AAAAACCCDDDDDDDDDDDDAAA..",
+      "ACEEEEFCBGGGGGGGGGGGGGGDA.",
+      "ACHHHHFCBIIIIIIIIIIIIIGGDA",
+      "ACEEEEJCBKKKKKKKKKKKKKKAA.",
+      ".AAAAAJJJKKKKKKKKKKKKAA...",
+      "......AJJAAAAAAAAAAAA.....",
+      "......ABJA................",
+      ".......AA................."
+    ]
+  },
+  "skin-Rose": {
+    "colors": {
+      "A": "1d1522",
+      "B": "d8518c",
+      "C": "ff9cc4",
+      "D": "d92a5c",
+      "E": "ff8ab0",
+      "F": "3d7343",
+      "G": "94163c",
+      "H": "ffe9f3"
+    },
+    "rows": [
+      ".......AA.................",
+      "......ABCA................",
+      "......ADDDAAAAAAAAAAA.....",
+      ".AAAAADEEDDCCCCCCCCCCAAA..",
+      "ACFFFFDEDGDHHHHHHHHHHHHCA.",
+      "ACFFFFDDGGDCCCCCCCCCCCHHCA",
+      "ACFFFFFDDDBBBBBBBBBBBBBAA.",
+      ".AAAAAFFBBBBBBBBBBBBBAA...",
+      "......ABBAAAAAAAAAAAA.....",
+      "......ABBA................",
+      ".......AA................."
+    ]
+  },
+  "skin-Royal": {
+    "colors": {
+      "A": "1d1522",
+      "B": "2c4fd0",
+      "C": "5a80f2",
+      "D": "ffd760",
+      "E": "d69a26",
+      "F": "e6edff",
+      "G": "d4283c"
+    },
+    "rows": [
+      ".......AA.................",
+      "......ABCA................",
+      "......ACCAAAAAAAAAAAA.....",
+      ".AAAAADADADACCCCCCCCCAAA..",
+      "ACEEEADDDDDAFFFFFFFFFFFCA.",
+      "ACEEEADGDGDACCCCCCCCCCFFCA",
+      "ACEEEAEEEEEABBBBBBBBBBBAA.",
+      ".AAAAAAAAAABBBBBBBBBBAA...",
+      "......ABBAAAAAAAAAAAA.....",
+      "......ABBA................",
+      ".......AA................."
+    ]
+  },
+  "skin-Shadow": {
+    "colors": {
+      "A": "1d1522",
+      "B": "43287a",
+      "C": "7d4fd0",
+      "D": "e6d2ff",
+      "E": "272232",
+      "F": "ff4fd8",
+      "G": "d3b5ff"
+    },
+    "rows": [
+      ".......AA.................",
+      "......ABCA................",
+      "......ACCAAAAAAAAAAAA.....",
+      ".AAAAACDDDCCCCCCCCCCCAAA..",
+      "ACEEEEDDAFDGGGGGGGGGGGGCA.",
+      "ACEEEEDFAFDCCCCCCCCCCCGGCA",
+      "ACEEEEBDDDBBBBBBBBBBBBBAA.",
+      ".AAAAABBBBBBBBBBBBBBBAA...",
+      "......ABBAAAAAAAAAAAA.....",
+      "......ABBA................",
+      ".......AA................."
+    ]
+  },
+  "skin-Sunfire": {
+    "colors": {
+      "A": "1d1522",
+      "B": "f08a1c",
+      "C": "ffc93a",
+      "D": "f0a21c",
+      "E": "ffdf5a",
+      "F": "1f6f9c",
+      "G": "fffbe0"
+    },
+    "rows": [
+      "........AA................",
+      ".......ABBA...............",
+      ".......ABBA...............",
+      ".....A.ABBA.A.............",
+      "....ABAACCAABA............",
+      ".AAAACCAACCCCAAAA.........",
+      "ABBBACADEACCCABBBA........",
+      ".ABCCCAEEAAAAAAAAAAAA.....",
+      ".AAAAAEEEEEEEEEEEEEEEAAA..",
+      "AEFFFFEEDGGGGGGGGGGGGGGEA.",
+      "AEFFFFEEDEEEEEEEEEEEEEGGEA",
+      "AEFFFFDEDDDDDDDDDDDDDDDAA.",
+      ".AAAAADDDDDDDDDDDDDDDAA...",
+      ".ABCCCADDAAAAAAAAAAAA.....",
+      "ABBBACADDACCCABBBA........",
+      ".AAAACCAACCCCAAAA.........",
+      "....ABAACCAABA............",
+      ".....A.ABBA.A.............",
+      ".......ABBA...............",
+      ".......ABBA...............",
+      "........AA................"
+    ]
+  },
+  "skin-Tide": {
+    "colors": {
+      "A": "1d1522",
+      "B": "f2fffb",
+      "C": "6fe9dc",
+      "D": "1f94ae",
+      "E": "1f8fa3",
+      "F": "5fe0d2",
+      "G": "6b4a2c",
+      "H": "e0fff6"
+    },
+    "rows": [
+      "...................AAAA....",
+      "........A........AABBBBAA..",
+      ".......ABA......ABBCCCCBBA.",
+      "......ABCBA....AABCCCAACCBA",
+      "......ACDCBA..ABBCCCDAAACBA",
+      ".....ABAADCBAABCBCCDDABBBA.",
+      ".....AAEFADCBBCDBCCDDBCCBA.",
+      ".....AAFFAAAAAAAAAAAADDDCA.",
+      ".AAAAAFFFFFFFFFFFFFFFAAADBA",
+      "AFGGGGFFEHHHHHHHHHHHHHHFACA",
+      "AFGGGGFFEFFFFFFFFFFFFFHHFAA",
+      "AFGGGGEFEEEEEEEEEEEEEEEAADA",
+      ".AAAAAEEEEEEEEEEEEEEEAA..A.",
+      "......AEEAAAAAAAAAAAA......",
+      "......AEEA.................",
+      ".......AA.................."
+    ]
+  }
+}

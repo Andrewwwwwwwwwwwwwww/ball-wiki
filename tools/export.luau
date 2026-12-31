@@ -13,6 +13,8 @@ local Guilds, Items, Journey, Launch = shared("Guilds"), shared("Items"), shared
 local Paid, Research, Session, Shop = shared("Paid"), shared("Research"), shared("Session"), shared("Shop")
 local Skins, Stages, Stats, Traits = shared("Skins"), shared("Stages"), shared("Stats"), shared("Traits")
 local Vip, Wars, Wings = shared("Vip"), shared("Wars"), shared("Wings")
+local Colossus, Errands, Forge, Gifts = shared("Colossus"), shared("Errands"), shared("Forge"), shared("Gifts")
+local Race, Relics, SkinArt, Sprites = shared("Race"), shared("Relics"), shared("SkinArt"), shared("Sprites")
 
 local function name(at)
 	return at[1] .. "-" .. at[2]
@@ -41,38 +43,66 @@ local function fresh(changes)
 	return data
 end
 
+-- weapons lie down in a fight and stand up on cards
+local function icon(sprite)
+	return if Sprites.Art["Icon" .. sprite] then "Icon" .. sprite else sprite
+end
+
 local out = { version = process.args[1] or shared("Version") }
 
 -- the road
 out.worlds = {}
 for index, world in Stages.Worlds do
-	local boss = Stages.Bosses[index]
+	local boss, middle = Stages.Bosses[index], Stages.Middle[index]
 	local last = Stages.index(index, world.stages)
+	local half = Stages.index(index, Stages.MiddleAt)
 	table.insert(out.worlds, {
 		name = world.name,
 		stages = world.stages,
-		boss = boss.name,
-		art = boss.art,
-		at = index .. "-" .. world.stages,
-		bossHp = Stages.wave(last, Stages.Waves)[1].hp,
-		coins = Stages.reward(last).coins,
-		keys = Stages.reward(last).keys,
+		twist = Stages.Twists[index] or "",
+		rarity = math.min(index, Items.Drawn),
+		first = gives(Stages.reward(Stages.index(index, 1))),
+		boss = {
+			name = boss.name,
+			art = boss.art,
+			at = name({ index, world.stages }),
+			hp = Stages.wave(last, Stages.Waves)[1].hp,
+			gives = gives(Stages.reward(last)),
+		},
+		middle = if middle
+			then {
+				name = middle.name,
+				art = middle.art,
+				at = name({ index, Stages.MiddleAt }),
+				hp = Stages.wave(half, Stages.Waves)[1].hp,
+				gives = gives(Stages.reward(half)),
+			}
+			else nil,
 	})
 end
-local plain, finale = Stages.reward(2), Stages.reward(Stages.count())
 out.road = {
 	waves = Stages.Waves,
 	stages = Stages.count(),
-	keys = plain.keys,
-	bossKeys = finale.keys,
+	keys = Stages.reward(2).keys,
 	checkpoint = Stages.Checkpoint,
+	middle = Stages.MiddleAt,
+	endlessAt = name(Stages.Endless.stage),
 	endlessBoss = Stages.Endless.boss,
-	endless = gives(Stages.reward(Stages.count() + 1)),
-	endlessBossPays = gives(Stages.reward(Stages.count() + Stages.Endless.boss)),
+	endless = gives(Stages.roadReward(1)),
+	endlessBossPays = gives(Stages.roadReward(Stages.Endless.boss)),
 	firstCoins = Stages.reward(1).coins,
-	lastCoins = Stages.reward(Stages.count() - 1).coins,
+	lastCoins = Stages.reward(Stages.index(6, 1) - 1).coins,
 }
-assert(Stages.reward(Stages.count() - 1).keys == plain.keys)
+out.crowns = {}
+for crown, harder in Stages.Crown.harder do
+	table.insert(out.crowns, {
+		art = ({ "CrownOne", "CrownTwo", "CrownThree" })[crown],
+		bonus = round(Stages.Crown.bonus * crown * 100),
+		chest = Chest.top(crown),
+		rarity = Items.Drawn + crown,
+		harder = harder,
+	})
+end
 
 -- what opens when
 local opens = {
@@ -95,6 +125,12 @@ open(Research.Stage, "Research")
 open(Wings.Stage, "Wings")
 open(Traits.Stage, "Fan traits")
 open(Items.Bag[1], "The bag")
+open(Items.Bag[2], "A second place in the bag")
+open(Gifts.Stage, "Gifts for playing")
+open(Errands.Stage, "Errands")
+open(Stages.Endless.stage, "The Endless Race")
+open(Forge.Stage, "The Forge")
+open(Relics.Stage, "The Boss Rush")
 for _, id in Dungeons.Order do
 	local dungeon = Dungeons.List[id]
 	open(dungeon.stage, "Dungeon: " .. dungeon.name)
@@ -141,13 +177,16 @@ out.gear = {}
 for _, slot in Items.Slots do
 	local rows = {}
 	for rarity in Items.Rarities do
+		if rarity > Items.Drawn then
+			break
+		end
 		local kinds = if slot == "Weapon" then #Items.Weapons[rarity] else 1
 		for kind = 1, kinds do
 			local item = { slot = slot, rarity = rarity, kind = kind, level = 1 }
 			local top = { slot = slot, rarity = rarity, kind = kind, level = Items.MaxLevel }
 			table.insert(rows, {
 				name = Items.name(item),
-				art = Items.sprite(item),
+				art = icon(Items.sprite(item)),
 				rarity = rarity,
 				ranged = slot == "Weapon" and Items.weapon(item).ranged,
 				value = round(Items.value(item), 1),
@@ -160,10 +199,12 @@ end
 local bottom, top = Items.levelRange(0)
 local low = Items.levelRange(1000)
 out.levels = { most = Items.MaxLevel, firstLow = bottom, firstTop = top, spread = Items.MaxLevel - low }
+out.crownless = Items.Drawn
 out.base = { damage = Stats.BaseDamage, health = Stats.BaseHealth }
 
 -- chest
 out.chest = {}
+out.chestTop = Chest.top(0)
 for level, each in Chest.Levels do
 	out.chest[level] = { cost = each.cost, minutes = each.minutes, odds = each.odds }
 end
@@ -176,9 +217,30 @@ for _, id in Classes.Order do
 	local class = Classes.List[id]
 	local skills, passives = {}, {}
 	for _, skill in class.skills do
+		-- what the skill deals, as a share of your damage
+		local function part(share)
+			local whole = if skill.id == "Holy" or skill.id == "Vanish" then 1 + share else share
+			return round(whole * 100) .. "%"
+		end
+		local function says(value)
+			return value
+		end
+		local said = {
+			passives = 0,
+			hit = function(share)
+				return part(share) .. " of your"
+			end,
+			normal = "100%",
+			mark = says,
+		}
+		local listed = { passives = 0, hit = part, normal = "100%", mark = says }
 		local rows = {}
 		for _, line in skill.lines do
-			table.insert(rows, { name = line[1], unit = line[3], values = Classes.row(skill, line) })
+			table.insert(rows, {
+				name = line[1],
+				unit = if line[3] == "hit" then "" else line[3],
+				values = Classes.row(skill, line, listed),
+			})
 		end
 		table.insert(skills, {
 			name = skill.name,
@@ -186,8 +248,8 @@ for _, id in Classes.Order do
 			level = skill.level,
 			rest = skill.cooldown,
 			needs = skill.needs or "",
-			first = Classes.words(skill, 1),
-			last = Classes.words(skill, Classes.SkillLevels),
+			first = Classes.words(skill, 1, said),
+			last = Classes.words(skill, Classes.SkillLevels, said),
 			top = skill.top,
 			rows = rows,
 		})
@@ -197,7 +259,8 @@ for _, id in Classes.Order do
 	end
 	table.insert(out.classes, {
 		name = class.name,
-		art = class.weapon,
+		art = icon(class.weapon),
+		sprite = "Class" .. id,
 		damage = class.damage,
 		health = class.health,
 		needs = Classes.needs(id) or "",
@@ -205,8 +268,8 @@ for _, id in Classes.Order do
 		passives = passives,
 	})
 end
-out.classLevels = { most = Classes.MaxLevel, books = Classes.Books, welcome = Classes.WelcomeBooks, stage = Session.StageExp, reset = Classes.ResetCost, costs = {} }
-for _, level in { 1, 10, 20, 30, 40, 50, 60, 75, 90, 99 } do
+out.classLevels = { most = Classes.MaxLevel, top = Classes.top(math.huge), world = Classes.WorldLevels, books = Classes.Books, welcome = Classes.WelcomeBooks, stage = Session.StageExp, reset = Classes.ResetCost, costs = {} }
+for _, level in { 1, 10, 20, 30, 40, 50, 60, 75, 90, 99, 109, 119, 129, 139, 149 } do
 	table.insert(out.classLevels.costs, { level = level, cost = Classes.cost(level), spent = Classes.spent(level) })
 end
 
@@ -248,7 +311,7 @@ out.fanDraws = {
 out.traits = { stage = name(Traits.Stage), welcome = Traits.Welcome, costs = Traits.Costs, kinds = {}, levels = {} }
 for _, kind in Traits.Kinds do
 	local ranges = {}
-	for rarity in Items.Rarities do
+	for rarity in Traits.Odds[1] do
 		local from, to = Traits.range(kind.id, rarity)
 		ranges[rarity] = { round(from * 100, 2), round(to * 100, 2) }
 	end
@@ -416,7 +479,7 @@ for index, league in Duels.Leagues do
 end
 local from = 1
 for _, prize in Duels.Prizes do
-	table.insert(out.duels.prizes, { from = from, to = prize.to, gives = gives(Duels.prize(1, prize.to)) })
+	table.insert(out.duels.prizes, { from = from, to = prize.to, gives = gives(Duels.prize(1, prize.to, true)) })
 	from = prize.to + 1
 end
 
@@ -426,19 +489,96 @@ out.guilds = {
 	places = Guilds.Places,
 	cost = Guilds.Cost,
 	gift = { exp = Guilds.GiftExp, coins = Guilds.GiftCoins, gems = Guilds.GiftGems, scrolls = Guilds.GiftScrolls, most = Guilds.MostGiven },
-	boss = { seconds = Guilds.Seconds, coins = Guilds.FightCoins, exp = Guilds.FightExp },
+	boss = {
+		seconds = Colossus.Seconds,
+		coins = Guilds.FightCoins,
+		exp = Guilds.FightExp,
+		layers = Colossus.Layers,
+		points = Colossus.Points,
+		harder = round((Colossus.Harder - 1) * 100),
+	},
 	levels = {},
 	loot = Guilds.Loot,
 	wares = {},
 	away = Guilds.LeaderAway // 86400,
+	quiet = Guilds.Quiet // 86400,
 }
 for level, buff in Guilds.Buffs do
 	table.insert(out.guilds.levels, { level = level, buff = buff.words, cost = Guilds.Levels[level] or 0 })
 end
 for _, ware in Guilds.Wares do
-	table.insert(out.guilds.wares, { name = ware.name, icon = ware.icon, level = ware.level, cost = ware.cost })
+	table.insert(out.guilds.wares, { name = ware.name, icon = ware.icon, level = ware.level, cost = ware.cost, forge = ware.forge == true })
 end
 out.wars = { players = Wars.Players, attacks = Wars.Attacks, star = Wars.StarCoins, loot = Wars.Loot }
+
+-- the Endless Race
+out.race = {
+	keep = round(Race.Keep * 100),
+	shown = Race.Shown,
+	stage = gives(Race.Stage),
+	boss = gives(Race.Boss),
+	prizes = {},
+}
+do
+	local first = 1
+	for _, prize in Race.Prizes do
+		table.insert(out.race.prizes, {
+			from = first,
+			to = if prize.to == math.huge then 0 else prize.to,
+			gives = { keys = prize.keys, gems = prize.gems, feathers = prize.feathers },
+		})
+		first = prize.to + 1
+	end
+end
+
+-- errands and gifts
+out.errands = {
+	stage = name(Errands.Stage),
+	many = Errands.Many,
+	days = Errands.Days,
+	pays = Errands.Pay,
+	chest = Errands.Chest,
+	list = {},
+}
+for _, errand in Errands.List do
+	table.insert(out.errands.list, { words = errand.words, icon = errand.icon })
+end
+out.gifts = { stage = name(Gifts.Stage), steps = Gifts.Steps, keys = 0 }
+for _, step in Gifts.Steps do
+	out.gifts.keys += step.keys
+end
+
+-- the Forge, and the relics of the Boss Rush
+local function steps(levels, cost)
+	local rows, spent = {}, 0
+	for level = 0, levels[#levels] do
+		if table.find(levels, level) then
+			table.insert(rows, { level = level, cost = cost(level), spent = spent })
+		end
+		spent += cost(level) or 0
+	end
+	return rows
+end
+out.forge = {
+	stage = name(Forge.Stage),
+	most = Forge.Most,
+	per = round(Forge.Per * 100),
+	costs = steps({ 0, 10, 25, 50, 75, 99 }, Forge.cost),
+}
+out.relics = {
+	stage = name(Relics.Stage),
+	most = Relics.Most,
+	per = round(Relics.Per * 100, 1),
+	list = {},
+	costs = steps({ 0, 1, 2, 5, 10, 15, 19 }, Relics.cost),
+	all = 0,
+}
+for level = 0, Relics.Most - 1 do
+	out.relics.all += Relics.cost(level)
+end
+for index, relic in Relics.List do
+	table.insert(out.relics.list, { name = relic.name, icon = relic.icon, boss = Stages.Bosses[index].name, world = index })
+end
 
 -- shop
 out.shop = {
@@ -513,13 +653,8 @@ end
 -- journey
 out.journey = {}
 for index, step in Journey.Steps do
-	local past = Stages.endless(step.stage)
 	local world, stage = Stages.at(step.stage)
-	out.journey[index] = {
-		at = if past then "Endless " .. past else world .. "-" .. stage,
-		free = step.free,
-		pass = step.pass,
-	}
+	out.journey[index] = { at = world .. "-" .. stage, free = step.free, pass = step.pass }
 end
 
 -- looks
@@ -531,21 +666,59 @@ for _, kind in Balls.Kinds do
 			name = option.name,
 			cost = option.cost,
 			hex = option.hex or "",
-			art = option.art or "",
+			art = option.art or (if kind == "costume" and option.id ~= "None" then "Costume" .. option.id else ""),
+			swap = if kind == "costume" then Sprites.Costumes[option.id] else nil,
 			member = option.member == true,
 		})
 	end
 end
+-- a sword in every skin, with what grows on it; the drawings are only for tools/sprites.py
+local LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
+local function drawn(skin)
+	local made = SkinArt.of("KnightBlade", skin)
+	local letters, colors, count = {}, {}, 0
+	local rows, left, right, top, bottom = {}, math.huge, 0, math.huge, 0
+	for y, row in made.rows do
+		local cells = {}
+		for x = 1, #row do
+			local key = string.sub(row, x, x)
+			if key == "." and made.back[1] then
+				key = string.sub(made.back[1][y], x, x)
+			end
+			if key ~= "." then
+				local hex = made.swap[key] or Sprites.Palettes[1][key] or Sprites.Colors[key]
+				if not letters[hex] then
+					count += 1
+					letters[hex] = string.sub(LETTERS, count, count)
+					colors[letters[hex]] = hex
+				end
+				key = letters[hex]
+				left, right, top, bottom = math.min(left, x), math.max(right, x), math.min(top, y), math.max(bottom, y)
+			end
+			cells[x] = key
+		end
+		rows[y] = table.concat(cells)
+	end
+	assert(count <= #LETTERS)
+	local cut = {}
+	for y = top, bottom do
+		table.insert(cut, string.sub(rows[y], left, right))
+	end
+	return { rows = cut, colors = colors }
+end
 out.skins = {}
+local drawings = {}
 for _, skin in Skins.List do
 	table.insert(out.skins, {
 		name = skin.name,
+		line = skin.line,
 		goal = skin.goal,
 		art = "skin-" .. skin.name,
-		swap = Skins.colors(skin.name, "KnightBlade") or {},
 		member = skin.member == true,
 	})
+	drawings["skin-" .. skin.name] = drawn(skin.name)
 end
+fs.writeFile("src/data/skins.json", serde.encode("json", drawings, true) .. "\n")
 
 out.badges = {}
 for _, badge in shared("Badges").List do
@@ -564,7 +737,7 @@ do
 		hours = day.minutes / 60,
 		keysHour = hour.keys,
 		coinsFirst = hour.coins,
-		coinsLast = away(Stages.count(), 60).coins,
+		coinsLast = away(Stages.index(6, 1) - 1, 60).coins,
 	}
 end
 

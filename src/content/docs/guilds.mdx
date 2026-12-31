@@ -17,7 +17,7 @@ Guilds open at **{game.guilds.stage}**. A guild has room for {game.guilds.places
 
 Some guilds ask for a certain **power**. The list shows it, for example as "Needs 50k", and in red if you are not there yet. Guilds that would take you come first.
 
-A guild has a leader, officers and members. Officers can let people in and remove members. When a leader has not played for {game.guilds.away} days, somebody who still plays takes over.
+A guild has a leader, officers and members. Officers can let people in and remove members. When a leader has not played for {game.guilds.away} days, somebody who still plays takes over. A guild where nobody has played for {game.guilds.quiet} days closes.
 
 ### For leaders: power to join
 
@@ -50,7 +50,9 @@ One player can give up to {num(game.guilds.gift.most)} guild exp a day. The guil
 
 ## The Colossus
 
-A giant that nobody can beat. Once a day you hit it for {game.guilds.boss.seconds} seconds, and your damage turns into points for the whole guild. You get {game.guilds.boss.coins} guild coins for every fight.
+A giant of stone that is **always as strong as you are**. Once a day you hit it for {game.guilds.boss.seconds} seconds. It wears {game.guilds.boss.layers} layers of stone, and each one you break is worth {game.guilds.boss.points} points for the whole guild. Every layer is {game.guilds.boss.harder}% harder than the last, and one that is only half broken counts half.
+
+One fight brings {game.guilds.boss.layers * game.guilds.boss.points} points at most. Because the stone grows with you, a new player can bring as much as a strong one. Good skills and perks make the difference. You also get {game.guilds.boss.coins} guild coins for every fight.
 
 The points count from Monday to Sunday. On Monday every member can pick up the loot. Only the highest line your guild reached counts:
 
@@ -59,11 +61,11 @@ The points count from Monday to Sunday. On Monday every member can pick up the l
 	<tbody>{game.guilds.loot.map(({ points, ...loot }) => <tr><td class="n"><b>{num(points)}</b></td><td><Pay gives={loot} coin="guild coins" /></td></tr>)}</tbody>
 </table></div>
 
-Points grow slower than damage, so everybody's hits help, not just those of the strongest.
+The ore is only for members who have opened [the Forge](/forge/).
 
 ## The guild shop
 
-Everything is there once a day. The better things need a higher guild level.
+Everything is there once a day. The better things need a higher guild level, and ore shows up once you have opened [the Forge](/forge/).
 
 <div class="scroll"><table>
 	<thead><tr><th></th><th>Item</th><th class="n">Guild level</th><th class="n">Guild coins</th></tr></thead>

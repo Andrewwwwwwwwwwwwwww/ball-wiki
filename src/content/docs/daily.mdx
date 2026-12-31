@@ -14,11 +14,39 @@ New days start at midnight in New York, which is 9 PM in Los Angeles. If you onl
 	<div class="line"><span class="art"><Px art="Gift" size={2.5} /></span><p><b>Daily gift:</b> <Pay gives={game.shop.gift} /> for free, in the Shop under Daily</p></div>
 	<div class="line"><span class="art"><Px art="Medal" size={2.5} /></span><p><b>VIP points</b> for visiting, for everybody. They bring free days of <a href="/vip/">VIP</a>.</p></div>
 	<div class="line"><span class="art"><Px art="Ticket" size={2.5} /></span><p><b>Dungeons:</b> {game.dungeons.tickets} tickets for <a href="/dungeons/">each one</a>, and again after 12 hours. Sweep the ones you do not want to fight.</p></div>
+	<div class="line"><span class="art"><Px art="Hourglass" size={2.5} /></span><p><b>Gifts for playing:</b> up to {num(game.gifts.keys)} <a href="#gifts-for-playing">keys</a> for an hour in the game.</p></div>
+	<div class="line"><span class="art"><Px art="Errand" size={2.5} /></span><p><b>Errands:</b> {game.errands.many} small <a href="#errands">tasks</a>, and a chest for doing them often.</p></div>
 	<div class="line"><span class="art"><Px art="DuelTicket" size={2.5} /></span><p><b>Duels:</b> {game.duels.tickets} tickets for <a href="/pvp/">PvP</a>, your best source of Class Exp.</p></div>
 	<div class="line"><span class="art"><Px art="GuildCoin" size={3} /></span><p><b>Guild:</b> the free gift for the temple, one fight against the Colossus, and the <a href="/guilds/">guild shop</a>.</p></div>
+	<div class="line"><span class="art"><Px art="Dust" size={3} /></span><p><b>Boss Rush:</b> from {game.relics.stage} on, 1 dust from every <a href="/bossrush/">boss</a> you have beaten.</p></div>
 </div>
 
 <LaunchWeek />
+
+## Gifts for playing
+
+From **{game.gifts.stage}** on you get keys for the time you play, {num(game.gifts.keys)} a day altogether. They wait behind the button with the hourglass, next to your offline rewards.
+
+<div class="scroll tight"><table>
+	<thead><tr><th>Minutes today</th>{game.gifts.steps.map((step) => <th class="n">{step.minutes}</th>)}</tr></thead>
+	<tbody><tr><td>Keys</td>{game.gifts.steps.map((step) => <td class="n">{step.keys}</td>)}</tr></tbody>
+</table></div>
+
+Only time in the game counts, and you do not have to play it all at once.
+
+## Errands
+
+From **{game.errands.stage}** on there are {game.errands.many} small tasks every day, behind the button with the scroll. Each one pays <Pay gives={game.errands.pays} />.
+
+Opening items and winning dungeon fights come up nearly every day, the others change:
+
+<div class="cards small">{game.errands.list.map((errand) => (
+	<div class="tile plain"><span class="art"><Px art={errand.icon} size={3} /></span><small>{errand.words}</small></div>
+))}</div>
+
+You only get tasks that you can finish that day. Rewards you forget to take come by themselves the next day.
+
+**The chest of the week:** finish all {game.errands.many} on {game.errands.days} days of a week and you can open a chest with <Pay gives={game.errands.chest} />. The days do not have to be in a row. A new week starts on Sunday at 9 PM in Los Angeles.
 
 ## Smith's Chest
 
@@ -45,6 +73,8 @@ Inside is one kind of prize: keys, coins or gems, and later also fan tokens, ski
 ## Every week
 
 - The **PvP season** ends on Monday, and your reward is waiting.
+- The **[Endless Race](/race/)** starts over at the same time, and its prize is waiting too.
+- The **[chest for errands](#errands)** can be earned again.
 - The **Colossus loot** of your guild is ready on Monday.
 - The **weekly offers** in the Shop are new on Monday.
 - **Guild wars** start on Monday and Thursday.

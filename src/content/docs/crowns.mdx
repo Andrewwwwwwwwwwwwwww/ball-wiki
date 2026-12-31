@@ -1,0 +1,33 @@
+---
+title: Crowns
+description: What happens after the last boss, what each crown gives, and what you keep.
+---
+
+import Px from '~/components/Px.astro';
+import Rarity from '~/components/Rarity.astro';
+import { game } from '~/lib/game';
+
+Beat King Eclipse at **10-30** and you are crowned. The road starts again at 1-1, much harder than before, and you keep everything you have.
+
+There are three crowns, one for each time you beat the whole road:
+
+<div class="cards">{game.crowns.map((crown, index) => (
+	<div class="tile plain">
+		<span class="art"><Px art={crown.art} size={3} /></span>
+		<b>Crown {'I'.repeat(index + 1)}</b>
+		<small>+{crown.bonus}% damage and health</small>
+		<small>Chest levels up to {crown.chest}</small>
+		<small><Rarity of={crown.rarity} /></small>
+	</div>
+))}</div>
+
+- **Damage and health:** every crown adds 10%, for good.
+- **Chest:** every crown opens four more [chest levels](/chest/#with-a-crown).
+- **Gear:** each crown has a rarity of its own, four times as strong as the one before.
+- **Everybody sees it:** your ball wears its crown, and the first one opens the Eclipse [weapon skin](/look/#weapon-skins).
+
+## The road with a crown
+
+It has the same worlds, bosses and rules. The first stages are about as hard as 10-30 was, and it goes up from there. At the end of the road with Crown I, enemies are about {game.crowns[0].harder} times as strong as at 10-30. With Crown II and Crown III it is {game.crowns[1].harder} times more again.
+
+Every stage pays like one in World 10. What you have unlocked stays unlocked.

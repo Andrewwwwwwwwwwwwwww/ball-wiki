@@ -1,0 +1,34 @@
+---
+title: The Forge
+description: Make your gear slots stronger for good, what it costs, and where ore comes from.
+---
+
+import Px from '~/components/Px.astro';
+import Pay from '~/components/Pay.astro';
+import { game, num } from '~/lib/game';
+
+export const vein = game.dungeons.list.find((each) => each.id === 'OreVein');
+
+The Forge opens at **{game.forge.stage}** in Upgrades. It makes a **slot** stronger, not an item: every level adds {game.forge.per}% to whatever you wear there, for good. You can change your gear as often as you like and lose nothing.
+
+All eight slots have levels of their own, up to {game.forge.most}. At the top that is +{game.forge.most * game.forge.per}%.
+
+## What it costs
+
+Ore, a little more for every level:
+
+<div class="scroll"><table>
+	<thead><tr><th>From level</th><th class="n">Next level costs</th><th class="n">Spent so far</th></tr></thead>
+	<tbody>{game.forge.costs.map((row) => <tr><td><b>{row.level}</b></td><td class="n"><Px art="Ore" size={1} /> {num(row.cost)}</td><td class="n">{num(row.spent)}</td></tr>)}</tbody>
+</table></div>
+
+**Forge the lowest** spends your ore for you, always on the slot with the lowest level. That is the cheapest one.
+
+## Where ore comes from
+
+- The [Ore Vein](/dungeons/#ore-vein), a dungeon that opens together with the Forge. It pays {vein.levels[0].gives.ore} ore at level 1 and {vein.levels.at(-1).gives.ore} at level {vein.levels.at(-1).level}.
+- The [guild shop](/guilds/#the-guild-shop), once a day
+- The weekly loot of the [Colossus](/guilds/#the-colossus)
+- The [season rewards](/pvp/#season-rewards) in PvP
+
+You only get ore once you have opened the Forge.
