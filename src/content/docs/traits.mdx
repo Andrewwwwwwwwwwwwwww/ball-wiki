@@ -5,12 +5,12 @@ description: What traits do, what each one can roll, chances at every trait leve
 
 import { game, num, percent, rarities } from '~/lib/game';
 
-Traits are extra bonuses for a fan. They count while the fan has a seat. They open at **{game.traits.stage}**, and you get {game.traits.welcome} crystal balls to start with. More come from the [Seer's Tent](/dungeons/#seers-tent).
+Traits are extra bonuses for a fan. They count while the fan has a seat. They open at **{game.traits.stage}**, and you get {game.traits.welcome} crystal balls to start with. That is enough for a first roll and one change with one trait locked. More come from the [Seer's Tent](/dungeons/#seers-tent).
 
 ## How it works
 
 1. Tap a fan and change its traits. Every place gets a new random trait.
-2. **Lock** the ones you like. They stay when you change the others, but every lock makes it more expensive.
+2. **Lock** the ones you like. They stay when you change the others, and every lock adds {game.traits.costs[1] - game.traits.costs[0]} crystal balls to the price.
 3. Everything you spend raises the **trait level**, which counts for all fans. Higher levels bring more places and better chances.
 
 A fan never has the same trait twice.
