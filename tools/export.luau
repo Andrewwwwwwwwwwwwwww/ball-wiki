@@ -515,6 +515,10 @@ out.wars = { players = Wars.Players, attacks = Wars.Attacks, star = Wars.StarCoi
 -- the Endless Race
 out.race = {
 	keep = round(Race.Keep * 100),
+	daily = Race.ends(Race.OneRun - 1),
+	behind = Race.Behind,
+	returns = Race.Returns,
+	distance = Race.Distance,
 	shown = Race.Shown,
 	stage = gives(Race.Stage),
 	boss = gives(Race.Boss),

@@ -1,0 +1,10 @@
+---
+interface Props { ends: number }
+const ends = Astro.props.ends * 1000;
+---
+{Date.now() < ends && <div data-until={ends}><slot /></div>}
+<script>
+	for (const block of document.querySelectorAll<HTMLElement>('[data-until]')) {
+		block.hidden = Date.now() > Number(block.dataset.until);
+	}
+</script>

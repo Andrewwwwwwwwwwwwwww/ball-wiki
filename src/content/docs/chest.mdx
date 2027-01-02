@@ -11,6 +11,11 @@ export const parts = [['Levels 1 to 15', 1, 15], ['Levels 16 to 25', 16, 25], ['
 	return { title, levels, shown: rarities.map((_, index) => index).filter((index) => levels.some((each) => each.odds[index] > 0)) };
 });
 
+export const firsts = rarities.slice(4, 10).map((name, index) => {
+	const at = game.chest.findIndex((each) => each.odds[index + 4] > 0);
+	return { name, level: at + 1, chance: game.chest[at].odds[index + 4] };
+});
+
 Every item comes out of your chest, and one key opens it once. The higher the level of the chest, the better the items. The highest level is {game.chestTop}, and every [crown](/crowns/) opens four more.
 
 ## Chances at every level
@@ -24,6 +29,8 @@ Every item comes out of your chest, and one key opens it once. The higher the le
 		</table></div>
 	</>
 ))}
+
+New rarities start small: {firsts.slice(0, -1).map((each) => `${each.name} at level ${each.level}`).join(', ')} and {firsts.at(-1).name} at level {firsts.at(-1).level}, each with {percent(firsts[0].chance)}.
 
 Crown I opens levels 36 to 39, Crown II opens 40 to 43, and Crown III opens 44 to 47.
 

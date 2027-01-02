@@ -1,19 +1,12 @@
 ---
 import Px from './Px.astro';
+import Until from './Until.astro';
 import { game } from '../lib/game';
-const ends = game.launch.ends * 1000;
 ---
-{Date.now() < ends && (
-	<div data-until={ends}>
-		<h2 id="launch-week">Launch week</h2>
-		<p>Until <b>January 5, 2027, 6:30 AM UTC</b> these are on for everybody:</p>
-		<div class="lines">{game.launch.bonuses.map((bonus) => (
-			<div class="line"><span class="art"><Px art={bonus.icon} size={2.5} /></span><p>{bonus.words}</p></div>
-		))}</div>
-	</div>
-)}
-<script>
-	for (const block of document.querySelectorAll<HTMLElement>('[data-until]')) {
-		block.hidden = Date.now() > Number(block.dataset.until);
-	}
-</script>
+<Until ends={game.launch.ends}>
+	<h2 id="launch-week">Launch week</h2>
+	<p>Until <b>January 5, 2027, 6:30 AM UTC</b> these are on for everybody:</p>
+	<div class="lines">{game.launch.bonuses.map((bonus) => (
+		<div class="line"><span class="art"><Px art={bonus.icon} size={2.5} /></span><p>{bonus.words}</p></div>
+	))}</div>
+</Until>
