@@ -568,7 +568,7 @@ end
 out.forge = {
 	stage = name(Forge.Stage),
 	most = Forge.Most,
-	per = round(Forge.Per * 100),
+	per = round(Forge.Per * 100, 2),
 	costs = steps({ 0, 10, 25, 50, 75, 99 }, Forge.cost),
 }
 out.relics = {
