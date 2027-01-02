@@ -593,18 +593,66 @@ out.shop = {
 		first = Shop.ChestFirstWait // 60,
 		hours = Shop.ChestWait // 3600,
 		hammers = Shop.Hammers,
-		chances = {},
+		rarities = {},
 		times = Shop.ChestPrize,
 		keys = {},
-		gems = {},
+		kinds = {},
+		early = {},
+		late = {},
+		oneIn = round(1 / Shop.Legendary),
+		legendary = Shop.prize("", #Shop.ChestPrize + 1, fresh()).gems,
 	},
 }
-for index, chance in Shop.HitChance do
-	out.shop.smith.chances[index] = round(chance * 100)
-end
-for rarity in Shop.ChestPrize do
-	out.shop.smith.keys[rarity] = Shop.prize("keys", rarity, 1).keys
-	out.shop.smith.gems[rarity] = Shop.prize("gems", rarity, 1).gems
+do
+	local smith = out.shop.smith
+	local function prizes(kind, best)
+		local amounts = {}
+		for rarity in Shop.ChestPrize do
+			amounts[rarity] = Shop.prize(kind, rarity, fresh({ best = best }))[kind]
+		end
+		return amounts
+	end
+	-- where a chest stands after all hammers
+	local ends = { 1 }
+	for _ = 1, Shop.Hammers do
+		local after = {}
+		for rarity, share in ends do
+			local up = Shop.HitChance[rarity] or 0
+			after[rarity] = (after[rarity] or 0) + share * (1 - up)
+			if up > 0 then
+				after[rarity + 1] = (after[rarity + 1] or 0) + share * up
+			end
+		end
+		ends = after
+	end
+	for rarity, share in ends do
+		smith.rarities[rarity] = {
+			hit = if rarity > 1 then round(Shop.HitChance[rarity - 1] * 100, 2) else 0,
+			ends = round(share * 100, if share < 0.01 then 2 else 1),
+		}
+	end
+	for world in Stages.Worlds do
+		smith.keys[world] = prizes("keys", Stages.index(world, 1))
+	end
+	local last, seen = Shop.chestKinds(Stages.count()), {}
+	for index = 1, 3 do
+		smith.early[index] = round(Shop.chestKinds(Shop.ChestStage)[index].chance * 100, 1)
+		smith.late[index] = round(last[index].chance * 100, 1)
+	end
+	for best = Shop.ChestStage, Stages.count() do
+		local now = Shop.chestKinds(best)
+		if not smith.settled and math.abs(now[1].chance - last[1].chance) < 1e-9 then
+			smith.settled = name({ Stages.at(best) })
+		end
+		for _, each in now do
+			if not seen[each.kind] then
+				seen[each.kind] = true
+				if each.kind ~= "keys" and each.kind ~= "coins" then
+					table.insert(smith.kinds, { kind = each.kind, at = name({ Stages.at(best) }), amounts = prizes(each.kind, best) })
+				end
+			end
+		end
+	end
 end
 for _, offer in Shop.Offers do
 	table.insert(out.shop.offers, {

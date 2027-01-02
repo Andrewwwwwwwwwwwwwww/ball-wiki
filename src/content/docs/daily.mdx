@@ -6,7 +6,9 @@ description: A checklist of everything that comes back every day, every twelve h
 import Px from '~/components/Px.astro';
 import Pay from '~/components/Pay.astro';
 import LaunchWeek from '~/components/LaunchWeek.astro';
-import { game, num, rarities } from '~/lib/game';
+import { game, kinds, num, percent, rarities } from '~/lib/game';
+
+export const smith = game.shop.smith;
 
 New days start at midnight in New York, which is 9 PM in Los Angeles. If you only have a few minutes, do these:
 
@@ -55,20 +57,26 @@ A free chest, every {game.shop.smith.hours} hours. It shows up at **{game.shop.s
 It starts out Common, and you hit it with {game.shop.smith.hammers} hammers. Every hit can raise it by one rarity:
 
 <div class="scroll"><table>
-	<thead><tr><th>From</th><th class="n">Chance per hammer</th></tr></thead>
-	<tbody>{game.shop.smith.chances.map((chance, index) => <tr><td>{rarities[index]} to {rarities[index + 1]}</td><td class="n">{chance}%</td></tr>)}</tbody>
+	<thead><tr><th>Rarity</th><th class="n">Chance per hammer</th><th class="n">Chests that end here</th></tr></thead>
+	<tbody>{smith.rarities.map((row, index) => <tr><td>{rarities[index]}</td><td class="n">{percent(row.hit)}</td><td class="n">{row.ends}%</td></tr>)}</tbody>
 </table></div>
 
-Inside is one kind of prize: keys, coins or gems, and later also fan tokens, skill books, shards, potions or feathers. The rarity decides how much:
+For a **Legendary** chest, all {smith.hammers} hammers have to raise it. That is one chest in {num(smith.oneIn)}, and it always holds {smith.legendary} gems.
+
+Every other chest holds one of these prizes, and the rarity decides how much:
 
 <div class="scroll"><table>
-	<thead><tr><th></th>{rarities.slice(0, 4).map((name) => <th class="n">{name}</th>)}</tr></thead>
+	<thead><tr><th>Prize</th><th>From</th>{rarities.slice(0, 4).map((name) => <th class="n">{name}</th>)}</tr></thead>
 	<tbody>
-		<tr><td>Amount</td>{game.shop.smith.times.map((times) => <td class="n">x{times}</td>)}</tr>
-		<tr><td>Keys, for example</td>{game.shop.smith.keys.map((keys) => <td class="n">{keys}</td>)}</tr>
-		<tr><td>Gems, for example</td>{game.shop.smith.gems.map((gems) => <td class="n">{gems}</td>)}</tr>
+		{[1, 5, 10].map((world) => <tr><td><Px art="Key" size={1} /> keys</td><td>{world === 1 ? smith.at : `World ${world}`}</td>{smith.keys[world - 1].map((keys) => <td class="n">{num(keys)}</td>)}</tr>)}
+		<tr><td><Px art="Coin" size={1} /> coins</td><td>{smith.at}</td>{smith.times.map((times) => <td class="n">{times * 10} items</td>)}</tr>
+		{smith.kinds.map((row) => <tr><td><Px art={kinds[row.kind][0]} size={1} /> {kinds[row.kind][1]}</td><td>{row.at}</td>{row.amounts.map((amount) => <td class="n">{num(amount)}</td>)}</tr>)}
 	</tbody>
 </table></div>
+
+- **Keys** grow with every world you reach: {smith.keys[1][0] - smith.keys[0][0]} more in a Common chest, up to {smith.keys[1][3] - smith.keys[0][3]} more in an Epic one.
+- **Coins** are what that many of your items sell for on average. A Common chest never holds less than 60 coins, plus 4 for every stage you have reached.
+- **Chances:** at first {smith.early[0]}% of the chests hold keys, {smith.early[1]}% coins and {smith.early[2]}% gems. The other prizes take a share as they open up. From {smith.settled} on it stays at {smith.late[0]}% keys, {smith.late[1]}% coins and {smith.late[2]}% gems, and the others share the rest evenly.
 
 ## Every week
 
